@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { federaciones } from '@/lib/datos'
+import { entregas, federaciones } from '@/lib/datos'
 
 export const metadata: Metadata = {
   title: 'Isabella Villaseñor AI',
@@ -287,6 +287,60 @@ export default function IsabellaPage() {
                 </li>
               ))}
             </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* ENTREGA v1.0 */}
+      <section className="border-b border-linea">
+        <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
+          <div className="grid gap-10 lg:grid-cols-[1fr_1fr]">
+            <div>
+              <p className="rotulo text-teal">Entrega técnica v1.0 · {entregas.meta.fecha}</p>
+              <h2 className="mt-3 text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
+                Lo que la entrega añade a Isabella y lo que deja pendiente
+              </h2>
+              <p className="mt-4 text-sm leading-relaxed text-muted-foreground text-pretty">
+                {entregas.aplicaA.isabella}
+              </p>
+              <Link
+                href="/entregas"
+                className="mt-6 inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-teal hover:text-foreground"
+              >
+                Ver inventario y verificación <span aria-hidden="true">→</span>
+              </Link>
+            </div>
+            <div className="border border-linea bg-background p-6">
+              <p className="rotulo">Superficie verificada en local</p>
+              <dl className="mt-4 grid gap-4">
+                <div className="border-b border-linea pb-4">
+                  <dt className="font-mono text-[11px] uppercase tracking-[0.14em] text-teal">
+                    Skills · 3
+                  </dt>
+                  <dd className="mt-2 text-sm leading-relaxed text-plata">
+                    echo · extractive_summary · keywords. Deterministas, sin red y con{' '}
+                    <code className="font-mono text-[12px]">model_used: false</code>.
+                  </dd>
+                </div>
+                <div className="border-b border-linea pb-4">
+                  <dt className="font-mono text-[11px] uppercase tracking-[0.14em] text-teal">
+                    Tools · 3
+                  </dt>
+                  <dd className="mt-2 text-sm leading-relaxed text-plata">
+                    sha256 · word_count · json_validate. Registro local sin acceso a red ni efectos.
+                  </dd>
+                </div>
+                <div>
+                  <dt className="font-mono text-[11px] uppercase tracking-[0.14em] text-oro">
+                    Pendiente declarado
+                  </dt>
+                  <dd className="mt-2 text-sm leading-relaxed text-muted-foreground">
+                    Runtime cognitivo real de Isabella AI Genesis, RAG híbrido y memoria avanzada. La
+                    entrega no sustituye al motor cognitivo nativo del monorepo.
+                  </dd>
+                </div>
+              </dl>
+            </div>
           </div>
         </div>
       </section>

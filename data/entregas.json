@@ -1,0 +1,201 @@
+{
+  "meta": {
+    "titulo": "Entregas técnicas recibidas",
+    "entrega": "TAMV ONLINE NETWORK — Entrega de código, APIs, skills, tools e infraestructura",
+    "fecha": "2026-12-26",
+    "corte": "2026-12-26",
+    "regla": "especificado ≠ implementado ≠ probado ≠ en producción",
+    "dictamen": "El ZIP es una base técnica funcional y comprobada parcialmente, no una sustitución completa de los repositorios ni una certificación de que TAMV e Isabella estén preparados para producción.",
+    "avisoSeguridad": "La autenticación es un token administrativo de demostración y no debe exponerse a Internet.",
+    "nota": "Inventario trazable de los dos paquetes Python recibidos el 2026-12-26, con URL de descarga, SHA-256, lo que la entrega declara, lo que el hub pudo reproducir y lo que queda sin comprobar. El código no se porta a rutas de Next.js ni se despliega: sólo se registra como evidencia."
+  },
+  "verificacion": {
+    "fecha": "2026-12-26",
+    "entorno": "Sandbox del hub · Python 3.13.17 · fastapi 0.168.5 · pytest 9.2.0 · numpy 2.5.5",
+    "metodo": "Descarga directa de los dos ZIP, SHA-256, extracción, compilación sintáctica (compileall), pytest, regeneración de OpenAPI y servidor uvicorn en 127.0.0.1 con scripts/smoke.sh y peticiones curl.",
+    "nota": "La reproducción confirma sólo lo que se ejecutó. No se construyó la imagen Docker ni se evaluó la seguridad de producción."
+  },
+  "paquetes": [
+    {
+      "id": "tamv-enterprise-delivery",
+      "titulo": "TAMV Enterprise: paquete de implementación v1.0",
+      "nombreArchivo": "TAMV Enterprise_ paquete de implementación v1.0 (ZIP)",
+      "url": "https://blobs.vusercontent.net/blob/TAMV%20Enterprise_%20paquete%20de%20implementaci%C3%B3n%20v1.0%20%28ZIP%29-JkMHOATE4Jkwk30if9vr6GXhh9L9mB.zip",
+      "zip": "TAMV_ENTERPRISE_DELIVERY",
+      "sha256": "705e14ddb2642c98c7260fa1728dff8018285f4c8d8d40ae1d591bd1d65216e9",
+      "bytes": 18624,
+      "archivos": 26,
+      "version": "1.0.0",
+      "lenguaje": "Python · FastAPI · SQLite",
+      "resumen": "Núcleo ejecutable de referencia con 16 endpoints HTTP, 3 skills ejecutables, 3 herramientas ejecutables, persistencia SQLite, contrato OpenAPI, ledger local, Docker, CI y una prueba de integración.",
+      "contenido": [
+        "app/ · main.py, core.py, governance.py, skills.py, tools.py (173 líneas en total)",
+        "contracts/openapi.json · 15 rutas, 16 operaciones, 7 esquemas",
+        "skills/ · echo.json, extractive_summary.json, keywords.json",
+        "tools/registry.json · sha256, word_count, json_validate",
+        "docs/ · ARCHITECTURE.md, API.md, IMPLEMENTATION.md, ROADMAP.md",
+        "tests/test_system.py · 1 prueba de integración",
+        "scripts/ · export_openapi.py, start.sh, smoke.sh",
+        "Dockerfile, compose.yaml, .github/workflows/ci.yml, requirements.txt, .env.example"
+      ],
+      "declaradoValidado": [
+        "Compilación sintáctica Python correcta",
+        "Generación OpenAPI correcta",
+        "1 prueba automatizada de integración aprobada",
+        "Integridad del ZIP correcta"
+      ],
+      "declaradoNoComprobado": ["Despliegue Docker", "Seguridad de producción"],
+      "verificadoHub": [
+        {
+          "hecho": "Integridad y SHA-256 del ZIP",
+          "resultado": "ZIP íntegro; 26 archivos; sha256 705e14dd…5216e9"
+        },
+        {
+          "hecho": "compileall de app, scripts y tests",
+          "resultado": "Sin errores de sintaxis"
+        },
+        {
+          "hecho": "pytest -q",
+          "resultado": "1 passed (TestClient en proceso)"
+        },
+        {
+          "hecho": "scripts/export_openapi.py",
+          "resultado": "Regenera contracts/openapi.json idéntico al entregado"
+        },
+        {
+          "hecho": "Contrato OpenAPI",
+          "resultado": "15 rutas y 16 operaciones"
+        },
+        {
+          "hecho": "uvicorn local + scripts/smoke.sh",
+          "resultado": "/health y /v1/bookpi/verify responden; /v1/rdm/records y /v1/tools sin token → 401"
+        },
+        {
+          "hecho": "Escritura y lectura en servidor local",
+          "resultado": "Alta de expediente 201; skills keywords y extractive_summary; tool word_count; consentimiento; /v1/bookpi/verify valid=true tras 3–5 eventos"
+        },
+        {
+          "hecho": "Gobernanza",
+          "resultado": "/v1/governance/evaluate responde DENIED o PERMITTED, pero es informativa y no bloquea mutaciones"
+        }
+      ],
+      "noVerificado": [
+        "Despliegue Docker o docker compose",
+        "Seguridad de producción",
+        "Autenticación multiusuario, roles verificados o aislamiento de permisos",
+        "Aplicación obligatoria de CROWN a cada operación",
+        "Heptafederación, HAAL, Hyper Core Turbo, runtimes duales y MD-X4 federado",
+        "Inmutabilidad o anclaje externo del ledger"
+      ],
+      "avisos": [
+        "La autenticación es un único token administrativo de demostración: no debe exponerse a Internet.",
+        "El rol que recibe /v1/governance/evaluate es un dato de prueba, no un rol verificado.",
+        "La cadena BookPI es local y no es inmutable frente a administradores de la base."
+      ],
+      "nivel": 2,
+      "nivelNota": "Probado local (E2) únicamente en la superficie ejecutada: API, skills, tools y ledger local sobre SQLite. No es E3: no hay despliegue ni seguridad de producción verificados.",
+      "aplicaA": ["md-x4-md-x5", "isabella-villasenor-ai", "bookpi"]
+    },
+    {
+      "id": "tamv-sonic-engine",
+      "titulo": "tamv-sonic-engine 0.1.0",
+      "nombreArchivo": "Descargar biblioteca Python completa (.ZIP)",
+      "url": "https://blobs.vusercontent.net/blob/Descargar%20biblioteca%20Python%20completa%20%28.ZIP%29-tYsmkGN7V5eftlq2U9k90KI3ZSwcX4.zip",
+      "zip": "tamv_sonic_engine",
+      "sha256": "45322a30b8e6cb9d6fd1c5108bb88104c55c3592180688fa9bb42d5edfec6cd9",
+      "bytes": 19408,
+      "archivos": 15,
+      "archivosFuente": 6,
+      "version": "0.1.0",
+      "lenguaje": "Python · numpy · soundfile",
+      "resumen": "Biblioteca Python local para orquestar motores de generación musical. Registra 5 backends (transformers, diffusers, audiocraft, stabletools, magenta) con 4 adaptadores de importación diferida y contrato WAV común; Magenta lanza NotImplementedError.",
+      "contenido": [
+        "tamv_sonic/core.py · SonicEngine, GenerationRequest, validación, 4 adaptadores y exportación WAV + JSON",
+        "tamv_sonic/cli.py · comando tamv-sonic",
+        "tests/test_core.py · 4 pruebas",
+        "pyproject.toml · extras transformers, diffusers, audiocraft, stabletools, magenta y test",
+        "README.md · limitaciones declaradas",
+        "El ZIP también incluye 9 archivos de caché (.pytest_cache y __pycache__) del entorno del autor"
+      ],
+      "declaradoValidado": [
+        "Compilación sintáctica Python correcta",
+        "Integridad del ZIP correcta"
+      ],
+      "declaradoNoComprobado": [
+        "Generación real con modelos y pesos (no incluidos)",
+        "Compatibilidad entre versiones de dependencias opcionales",
+        "Despliegue"
+      ],
+      "verificadoHub": [
+        {
+          "hecho": "Integridad y SHA-256 del ZIP",
+          "resultado": "ZIP íntegro; 15 entradas (6 archivos fuente y 9 de caché); sha256 45322a30…fec6cd9"
+        },
+        {
+          "hecho": "compileall de tamv_sonic y tests",
+          "resultado": "Sin errores de sintaxis"
+        },
+        {
+          "hecho": "pytest -q",
+          "resultado": "4 passed: backends, validación, exportación WAV/JSON y Magenta explícito"
+        },
+        {
+          "hecho": "Caché incluida en el ZIP",
+          "resultado": ".pytest_cache/v/cache/lastfailed vacío y 4 nodeids de una ejecución previa (cpython-312, pytest 9.2.0)"
+        }
+      ],
+      "noVerificado": [
+        "Generación de audio con transformers, diffusers, audiocraft o stabletools (requiere torch, pesos y cómputo)",
+        "CLI con un backend real",
+        "Licencias de modelos y pesos",
+        "Calidad o duración del audio producido"
+      ],
+      "avisos": [
+        "No incluye pesos de modelos ni garantiza compatibilidad entre versiones de dependencias opcionales.",
+        "Magenta RealTime está registrado pero su adaptador no existe; no se simula generación en vivo.",
+        "El registro JSON es trazabilidad básica, no auditoría criptográfica firmada."
+      ],
+      "nivel": 1,
+      "nivelNota": "En código con pruebas automatizadas (E1 según la escala del hub): las 4 pruebas unitarias pasan, pero ningún backend se ejecutó contra modelos reales y no hay recorrido de extremo a extremo ni despliegue.",
+      "aplicaA": ["kaos-audio-3d"]
+    }
+  ],
+  "pendientes": [
+    "Runtime cognitivo real de Isabella AI Genesis",
+    "Heptafederación con sus siete dominios",
+    "Runtimes multimodales duales",
+    "Hyper Core Turbo",
+    "HAAL",
+    "MD-X4 como orquestador federado real",
+    "Gobernanza CROWN aplicada obligatoriamente a cada operación",
+    "Autenticación multiusuario y aislamiento de permisos",
+    "RAG híbrido y memoria avanzada",
+    "Integración productiva con Supabase",
+    "LATIDO-G con observabilidad distribuida",
+    "BookPI con preservación criptográfica externa",
+    "Frontend completo de TAMV Online Network",
+    "Integraciones XR, multimedia, territoriales y ciencia abierta"
+  ],
+  "aplicaA": {
+    "proyectos": [
+      {
+        "slug": "md-x4-md-x5",
+        "nota": "El paquete v1.0 sólo aporta un catálogo de rutas (GET /v1/mdx4/routes con federation_runtime: not_implemented); MD-X4 como orquestador federado real sigue pendiente."
+      },
+      {
+        "slug": "isabella-villasenor-ai",
+        "nota": "La entrega aporta 3 skills deterministas (echo, extractive_summary, keywords) y 3 tools locales; sin runtime cognitivo, LLM, RAG ni memoria."
+      },
+      {
+        "slug": "bookpi",
+        "nota": "La entrega incluye un ledger local SHA-256 en SQLite con verificación de integridad; sin anclaje externo, firma ni inmutabilidad."
+      },
+      {
+        "slug": "kaos-audio-3d",
+        "nota": "La entrega incluye tamv-sonic-engine 0.1.0, biblioteca local para orquestar motores de música; 4 adaptadores, Magenta pendiente y sin pesos de modelos."
+      }
+    ],
+    "federaciones": "El paquete v1.0 no implementa la heptafederación: expone seis dominios en un catálogo de rutas y declara federation_runtime: not_implemented. La propia entrega lista la heptafederación, HAAL, Hyper Core Turbo y los runtimes duales entre los pendientes.",
+    "isabella": "La Isabella de la entrega v1.0 es determinista y sin modelo: 3 skills y 3 tools con model_used: false. El runtime cognitivo real de Isabella AI Genesis, el RAG híbrido y la memoria avanzada quedan declarados como pendientes."
+  }
+}

@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server'
-import { ecosistema, federaciones, funciones, perfil, totales } from '@/lib/datos'
+import { ecosistema, entregas, federaciones, funciones, perfil, totales } from '@/lib/datos'
 import { CAPAS } from '@/lib/unificacion'
 
 export const dynamic = 'force-static'
@@ -27,6 +27,28 @@ export async function GET() {
       corte: funciones.meta.corte,
       total: funciones.meta.total,
       porEstado: funciones.meta.conteo,
+    },
+    entregas: {
+      entrega: entregas.meta.entrega,
+      fecha: entregas.meta.fecha,
+      dictamen: entregas.meta.dictamen,
+      avisoSeguridad: entregas.meta.avisoSeguridad,
+      paquetes: entregas.paquetes.map((p) => ({
+        id: p.id,
+        titulo: p.titulo,
+        version: p.version,
+        lenguaje: p.lenguaje,
+        url: p.url,
+        sha256: p.sha256,
+        bytes: p.bytes,
+        archivos: p.archivos,
+        nivel: p.nivel,
+        nivelNota: p.nivelNota,
+        declaradoNoComprobado: p.declaradoNoComprobado,
+        noVerificado: p.noVerificado,
+        aplicaA: p.aplicaA,
+      })),
+      pendientes: entregas.pendientes,
     },
     perfil: {
       login: perfil.usuario.login,

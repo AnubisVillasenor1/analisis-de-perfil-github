@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { Barras } from '@/components/barras'
 import { ReposExplorador } from '@/components/repos-explorador'
-import { perfil } from '@/lib/datos'
+import { perfil, totales } from '@/lib/datos'
 
 export const metadata: Metadata = {
   title: 'Análisis del perfil',
@@ -28,8 +28,7 @@ const HALLAZGOS = [
   },
   {
     titulo: 'La evidencia funciona como interfaz',
-    texto:
-      'El repositorio prohíbe confundir estados: especificado, en código, probado y en producción son categorías distintas y se etiquetan. De 57 funciones registradas, 43 están construidas y sólo 8 se declaran comprobadas en servidor local. La rúbrica operativa se puntúa en 54/100.',
+    texto: `El repositorio prohíbe confundir estados: especificado, en código, probado y en producción son categorías distintas y se etiquetan. De ${totales.funciones} funciones registradas, ${totales.funcionesConstruidas} están construidas y sólo ${totales.funcionesLocales} se declaran comprobadas en servidor local. La rúbrica operativa se puntúa en 54/100.`,
   },
   {
     titulo: 'Riesgo: concentración y solapamiento',

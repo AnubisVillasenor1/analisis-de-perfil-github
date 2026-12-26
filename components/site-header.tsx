@@ -10,6 +10,7 @@ const NAV = [
   { href: '/ecosistema', etiqueta: 'Ecosistema' },
   { href: '/federaciones', etiqueta: 'Federaciones' },
   { href: '/isabella', etiqueta: 'Isabella' },
+  { href: '/entregas', etiqueta: 'Entregas' },
   { href: '/estado', etiqueta: 'Estado' },
 ]
 

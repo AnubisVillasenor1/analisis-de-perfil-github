@@ -3,14 +3,15 @@
   "titulo": "Registro versionado de funciones",
   "fuente": "README.md · bloque functional-status",
   "fuenteUrl": "https://github.com/OsoPanda1/desarrollo-tamv-online-network#estado-funcional-según-el-registro-versionado",
-  "corte": "2026-12-24",
-  "total": 57,
+  "corte": "2026-12-26",
+  "total": 66,
+  "nota": "Incluye 57 funciones del bloque functional-status del README (corte 2026-12-24) y 9 funciones de la entrega técnica del 2026-12-26 verificada en local. Las filas de la entrega llevan su propia evidencia y no elevan el nivel de ninguna otra.",
   "conteo": {
-   "Comprobada en un servidor local": 8,
-   "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo": 18,
+   "Comprobada en un servidor local": 11,
+   "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo": 21,
    "No implementada": 7,
    "Implementada, requiere configurar un servicio externo": 17,
-   "Parcial": 7
+   "Parcial": 10
   }
  },
  "funciones": [
@@ -355,6 +356,60 @@
    "funcion": "Motor cognitivo nativo: Choice/Noul/Score, proveedor GGUF local por CLI y hash de decisión verificable",
    "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
    "evidencia": "`lib/isabella/cognitive/engine.ts; lib/isabella/cognitive/llama-provider.ts; scripts/isabella-cognitive-decide.mjs; tests/isabella-cognitive-hardening.test.mjs`"
+  },
+  {
+   "area": "Plataforma",
+   "funcion": "Entrega v1.0: API HTTP de referencia TAMV Enterprise con 16 operaciones FastAPI/OpenAPI y persistencia SQLite",
+   "estado": "Comprobada en un servidor local",
+   "evidencia": "Entrega 2026-12-26 · TAMV_ENTERPRISE_DELIVERY · pytest -q (1 prueba de integración reproducida); uvicorn local + scripts/smoke.sh; /openapi.json. Token admin de demostración: no exponer a Internet"
+  },
+  {
+   "area": "Isabella",
+   "funcion": "Entrega v1.0: skills deterministas echo, extractive_summary y keywords (sin LLM, RAG ni memoria)",
+   "estado": "Comprobada en un servidor local",
+   "evidencia": "Entrega 2026-12-26 · app/skills.py; skills/*.json; echo en prueba de integración; keywords y extractive_summary en servidor local; model_used=false"
+  },
+  {
+   "area": "Evidencia",
+   "funcion": "Entrega v1.0: ledger BookPI local con cadena SHA-256 en SQLite y verificación de integridad",
+   "estado": "Comprobada en un servidor local",
+   "evidencia": "Entrega 2026-12-26 · app/core.py; /v1/bookpi/verify valid=true en servidor local; sin anclaje externo ni inmutabilidad frente a administradores de la base"
+  },
+  {
+   "area": "Isabella",
+   "funcion": "Entrega v1.0: herramientas locales sha256, word_count y json_validate (sin red ni efectos)",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "Entrega 2026-12-26 · app/tools.py; tools/registry.json; word_count ejecutada en servidor local; registro sin acceso a red"
+  },
+  {
+   "area": "Plataforma",
+   "funcion": "Entrega v1.0: RDM-TOS y consentimiento de demostración en SQLite con auditoría encadenada",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "Entrega 2026-12-26 · app/main.py; app/core.py; prueba de integración reproducida (alta y consulta de expediente; consentimiento no vinculante)"
+  },
+  {
+   "area": "Isabella",
+   "funcion": "Entrega v1.0: tamv-sonic-engine 0.1.0, orquestación local de motores musicales (4 adaptadores, Magenta pendiente)",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "Entrega 2026-12-26 · tamv_sonic_engine · 4 pruebas pytest aprobadas al reproducir; requiere modelos y pesos externos; sin pesos incluidos"
+  },
+  {
+   "area": "Gobernanza",
+   "funcion": "Entrega v1.0: evaluación estática de políticas CROWN informativa, sin enforcement sobre mutaciones",
+   "estado": "Parcial",
+   "evidencia": "Entrega 2026-12-26 · app/governance.py; /v1/governance/evaluate devuelve allowed/denied pero no se aplica a las escrituras; el rol es dato de prueba"
+  },
+  {
+   "area": "Infraestructura",
+   "funcion": "Entrega v1.0: MD-X4 como catálogo de rutas y LATIDO-G como contadores SQLite (federación no implementada)",
+   "estado": "Parcial",
+   "evidencia": "Entrega 2026-12-26 · GET /v1/mdx4/routes → federation_runtime: not_implemented; /v1/latido/metrics → metrics_type: database_counts_only; sin HAAL ni observabilidad distribuida"
+  },
+  {
+   "area": "Infraestructura",
+   "funcion": "Entrega v1.0: empaquetado con Dockerfile, compose.yaml, CI de GitHub Actions y scripts (Docker no ejecutado)",
+   "estado": "Parcial",
+   "evidencia": "Entrega 2026-12-26 · Dockerfile; compose.yaml; .github/workflows/ci.yml; scripts/start.sh, smoke.sh; despliegue Docker declarado como no comprobado"
   }
  ]
 }

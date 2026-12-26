@@ -1,10 +1,12 @@
 import ecosistemaJson from '@/data/ecosistema.json'
+import entregasJson from '@/data/entregas.json'
 import federacionesJson from '@/data/federaciones.json'
 import funcionesJson from '@/data/funciones.json'
 import perfilJson from '@/data/perfil.json'
-import type { Ecosistema, Federaciones, Funciones, Madurez, Perfil } from './tipos'
+import type { Ecosistema, Entregas, Federaciones, Funciones, Madurez, Perfil } from './tipos'
 
 export const ecosistema = ecosistemaJson as Ecosistema
+export const entregas = entregasJson as Entregas
 export const federaciones = federacionesJson as Federaciones
 export const funciones = funcionesJson as Funciones
 export const perfil = perfilJson as Perfil
@@ -79,6 +81,14 @@ export function proyectoPorSlug(slug: string) {
   return ecosistema.proyectos.find((p) => p.slug === slug)
 }
 
+export function entregaPorId(id: string) {
+  return entregas.paquetes.find((p) => p.id === id)
+}
+
+export function entregaDeProyecto(slug: string) {
+  return entregas.aplicaA.proyectos.find((p) => p.slug === slug)
+}
+
 export const fundador = ecosistema.fundador
 
 export const totales = {
@@ -91,4 +101,6 @@ export const totales = {
   subsistemas: federaciones.subsistemas.length,
   subsistemasParciales: federaciones.subsistemas.filter((s) => s.estado === 'partial').length,
   subsistemasEspecificados: federaciones.subsistemas.filter((s) => s.estado === 'specified').length,
+  entregas: entregas.paquetes.length,
+  entregasEnProduccion: entregas.paquetes.filter((p) => p.nivel >= 3).length,
 }

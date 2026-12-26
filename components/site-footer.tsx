@@ -45,6 +45,11 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
+              <Link href="/entregas" className="text-plata hover:text-teal">
+                Entregas técnicas
+              </Link>
+            </li>
+            <li>
               <Link href="/estado" className="text-plata hover:text-teal">
                 Estado y evidencia
               </Link>

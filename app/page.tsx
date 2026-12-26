@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { Constelacion } from '@/components/constelacion'
 import { EscalaEvidencia } from '@/components/evidencia'
-import { ecosistema, federaciones, fundador, perfil, totales } from '@/lib/datos'
+import { ecosistema, entregas, federaciones, fundador, perfil, totales } from '@/lib/datos'
 import { CAPAS, RUBRICA } from '@/lib/unificacion'
 
 const proyectosPorSlug = new Map(ecosistema.proyectos.map((p) => [p.slug, p]))
@@ -22,6 +22,11 @@ const ACTA = [
     clave: 'Subsistemas TRKI',
     valor: String(totales.subsistemas),
     nota: `0 completos · ${totales.subsistemasParciales} parciales · ${totales.subsistemasEspecificados} especificados`,
+  },
+  {
+    clave: 'Entregas técnicas',
+    valor: String(entregas.paquetes.length),
+    nota: `paquetes Python del ${entregas.meta.fecha} · verificados en local, ninguno en producción`,
   },
   {
     clave: 'Federaciones',

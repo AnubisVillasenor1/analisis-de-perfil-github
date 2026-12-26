@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: '%s · TAMV ONLINE NETWORK',
   },
   description:
-    'Hub unificado del ecosistema TAMV a partir del perfil público de GitHub OsoPanda1: 27 proyectos, 7 federaciones, 24 subsistemas TRKI y 57 funciones con su nivel de evidencia.',
+    'Hub unificado del ecosistema TAMV a partir del perfil público de GitHub OsoPanda1: 27 proyectos, 7 federaciones, 24 subsistemas TRKI, 66 funciones con su nivel de evidencia y 2 entregas técnicas verificadas en local.',
   generator: 'v0.app',
   keywords: [
     'TAMV Online Network',
