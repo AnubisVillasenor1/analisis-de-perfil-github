@@ -1,0 +1,360 @@
+{
+ "meta": {
+  "titulo": "Registro versionado de funciones",
+  "fuente": "README.md · bloque functional-status",
+  "fuenteUrl": "https://github.com/OsoPanda1/desarrollo-tamv-online-network#estado-funcional-según-el-registro-versionado",
+  "corte": "2026-12-24",
+  "total": 57,
+  "conteo": {
+   "Comprobada en un servidor local": 8,
+   "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo": 18,
+   "No implementada": 7,
+   "Implementada, requiere configurar un servicio externo": 17,
+   "Parcial": 7
+  }
+ },
+ "funciones": [
+  {
+   "area": "Comunidad",
+   "funcion": "Foro: publicar, responder, reaccionar, encuestas, eventos, citas",
+   "estado": "Comprobada en un servidor local",
+   "evidencia": "`pnpm smoke:forum`"
+  },
+  {
+   "area": "Comunidad",
+   "funcion": "Foro: niveles de confianza, reportes, moderación y silencios",
+   "estado": "Comprobada en un servidor local",
+   "evidencia": "`pnpm smoke:forum`"
+  },
+  {
+   "area": "Comunidad",
+   "funcion": "Exportación de los datos propios del foro",
+   "estado": "Comprobada en un servidor local",
+   "evidencia": "`pnpm smoke:forum`"
+  },
+  {
+   "area": "Comunidad",
+   "funcion": "Solicitud de incorporación de miembros con decisión humana",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "`tests/`"
+  },
+  {
+   "area": "Cuentas",
+   "funcion": "Registro, inicio de sesión y sesión por rol",
+   "estado": "Comprobada en un servidor local",
+   "evidencia": "`pnpm smoke:forum`"
+  },
+  {
+   "area": "Cuentas",
+   "funcion": "Recuperación de contraseña y verificación de correo",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "`tests/account-settings-recovery-contract.test.mjs; tests/auth-runtime-config.test.mjs; tests/auth-mail.test.mjs`"
+  },
+  {
+   "area": "Cuentas",
+   "funcion": "Eliminación de la cuenta por la propia persona",
+   "estado": "No implementada",
+   "evidencia": "`app/api/account`"
+  },
+  {
+   "area": "Isabella",
+   "funcion": "Preguntas y respuestas locales con fuentes",
+   "estado": "Comprobada en un servidor local",
+   "evidencia": "`tests/isabella-answer.test.mjs, pnpm smoke:forum`"
+  },
+  {
+   "area": "Isabella",
+   "funcion": "Búsqueda léxica en el corpus",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "`tests/isabella-public-search.test.mjs`"
+  },
+  {
+   "area": "Isabella",
+   "funcion": "Evaluación gobernada de operaciones (Razón de Estado Digital)",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "`tests/isabella-federation-nanolize.test.mjs`"
+  },
+  {
+   "area": "Isabella",
+   "funcion": "Nanolize: verificar reducciones de código",
+   "estado": "Comprobada en un servidor local",
+   "evidencia": "`pnpm nanolize examples/nanolize/forum-offset`"
+  },
+  {
+   "area": "Isabella",
+   "funcion": "Chat generativo con modelo externo",
+   "estado": "Implementada, requiere configurar un servicio externo",
+   "evidencia": "`app/api/isabella/chat`"
+  },
+  {
+   "area": "Isabella",
+   "funcion": "Guía generativa de la web",
+   "estado": "Implementada, requiere configurar un servicio externo",
+   "evidencia": "`app/api/assistant`"
+  },
+  {
+   "area": "Isabella",
+   "funcion": "Modelo de lenguaje propio entrenado",
+   "estado": "No implementada",
+   "evidencia": "`data/isabella/capabilities.json`"
+  },
+  {
+   "area": "Isabella ML",
+   "funcion": "ML nativo: entrenamiento supervisado con consentimiento verificado",
+   "estado": "Implementada, requiere configurar un servicio externo",
+   "evidencia": "`app/api/v1/isabella/ml/train; tests/isabella-native-ml.test.mjs; tests/isabella-native-ml-api-contract.test.mjs`"
+  },
+  {
+   "area": "Isabella ML",
+   "funcion": "ML nativo: aprobación humana y registro de artefactos",
+   "estado": "Implementada, requiere configurar un servicio externo",
+   "evidencia": "`app/api/v1/isabella/ml/models/[id]/approve; tests/isabella-native-ml.test.mjs`"
+  },
+  {
+   "area": "Isabella ML",
+   "funcion": "MLOps: registro gobernado con AIBOM SPDX 3.0 firmado Ed25519",
+   "estado": "Implementada, requiere configurar un servicio externo",
+   "evidencia": "`app/api/v1/isabella/ml/registry; lib/isabella/aibom-generator.ts; tests/isabella-aibom.test.mjs; tests/isabella-mlops-governance.test.mjs`"
+  },
+  {
+   "area": "Isabella ML",
+   "funcion": "MLOps: promoción con quórum heptafederado F1–F7",
+   "estado": "Implementada, requiere configurar un servicio externo",
+   "evidencia": "`app/api/v1/isabella/ml/models/[id]/promote; scripts/isabella-hepta-vote.mjs; tests/isabella-hepta-vote.test.mjs`"
+  },
+  {
+   "area": "Isabella ML",
+   "funcion": "MLOps: detección de drift KS/PSI/MMD y cuarentena automática",
+   "estado": "Implementada, requiere configurar un servicio externo",
+   "evidencia": "`app/api/v1/isabella/ml/drift; lib/isabella/drift-detector.ts; tests/isabella-mlops-governance.test.mjs; tests/isabella-mlops-runtime.test.mjs`"
+  },
+  {
+   "area": "Isabella ML",
+   "funcion": "MLOps: cola durable con leases, fencing y dead-letter",
+   "estado": "Implementada, requiere configurar un servicio externo",
+   "evidencia": "`app/api/v1/isabella/ml/jobs; lib/isabella/mlops-worker.ts; tests/isabella-ml-worker.test.mjs`"
+  },
+  {
+   "area": "Isabella ML",
+   "funcion": "MLOps: inferencia gobernada con ecuación ALLOW y recibos encadenados",
+   "estado": "Implementada, requiere configurar un servicio externo",
+   "evidencia": "`app/api/v1/isabella/ml/predict; lib/isabella/policy-evaluator.ts; tests/isabella-mlops-runtime.test.mjs`"
+  },
+  {
+   "area": "Isabella ML",
+   "funcion": "MLOps: worker durable de trabajos ML",
+   "estado": "Implementada, requiere configurar un servicio externo",
+   "evidencia": "`scripts/isabella-ml-worker.mjs; tests/isabella-ml-worker.test.mjs`"
+  },
+  {
+   "area": "Isabella ML",
+   "funcion": "MLOps: compuerta SVP de ejecución y auditoría AST",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "`lib/isabella/svp-execution-gate.ts; tests/isabella-svp-gate.test.mjs; tests/isabella-static-audit.test.mjs`"
+  },
+  {
+   "area": "Isabella ML",
+   "funcion": "ILWP: marca de agua criptográfica de documentos y verificación",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "`lib/isabella/watermark.ts; scripts/isabella-watermark.mjs; tests/isabella-mlops-runtime.test.mjs`"
+  },
+  {
+   "area": "Isabella ML",
+   "funcion": "MSR v2: inferencia gobernada de Isabella",
+   "estado": "Implementada, requiere configurar un servicio externo",
+   "evidencia": "`app/api/v2/msr/isabella; tests/isabella-mlops-runtime.test.mjs`"
+  },
+  {
+   "area": "Isabella ML",
+   "funcion": "MSR v2: verificación de documentos con marca de agua ILWP",
+   "estado": "Implementada, requiere configurar un servicio externo",
+   "evidencia": "`app/api/v2/msr/verify-document; tests/isabella-mlops-runtime.test.mjs`"
+  },
+  {
+   "area": "Investigación",
+   "funcion": "Propuestas, revisión editorial, apelación y publicaciones",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "`tests/`"
+  },
+  {
+   "area": "Investigación",
+   "funcion": "Perfiles de investigación y catálogo de proyectos",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "`tests/`"
+  },
+  {
+   "area": "Investigación",
+   "funcion": "Enciclopedia y base de conocimiento",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "`tests/encyclopedia-*.test.mjs`"
+  },
+  {
+   "area": "Investigación",
+   "funcion": "Vinculación ORCID",
+   "estado": "Implementada, requiere configurar un servicio externo",
+   "evidencia": "`app/api/v1/orcid`"
+  },
+  {
+   "area": "Investigación",
+   "funcion": "Puente MCP con alphaXiv",
+   "estado": "Implementada, requiere configurar un servicio externo",
+   "evidencia": "`services/isabella`"
+  },
+  {
+   "area": "Investigación",
+   "funcion": "Emisión de DOI",
+   "estado": "No implementada",
+   "evidencia": "`docs/community/foro-tamv.md`"
+  },
+  {
+   "area": "Evidencia",
+   "funcion": "Recibos verificables MSR v2 y vectores",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "`pnpm msr:v2:vectors:check`"
+  },
+  {
+   "area": "Evidencia",
+   "funcion": "TAMV PAT (anclas multimodales)",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "`tests/`"
+  },
+  {
+   "area": "Evidencia",
+   "funcion": "Anclaje externo con sello de tiempo",
+   "estado": "No implementada",
+   "evidencia": "`docs/`"
+  },
+  {
+   "area": "Plataforma",
+   "funcion": "Páginas públicas, incluso sin base de datos",
+   "estado": "Comprobada en un servidor local",
+   "evidencia": "`pnpm smoke:pages`"
+  },
+  {
+   "area": "Plataforma",
+   "funcion": "Creación de una base nueva y migraciones",
+   "estado": "Comprobada en un servidor local",
+   "evidencia": "`pnpm db:bootstrap`"
+  },
+  {
+   "area": "Plataforma",
+   "funcion": "Logros e insignias",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "`tests/`"
+  },
+  {
+   "area": "Plataforma",
+   "funcion": "Mapa territorial HCU",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "`tests/`"
+  },
+  {
+   "area": "Plataforma",
+   "funcion": "Colaboración gobernada sobre GitHub",
+   "estado": "Implementada, requiere configurar un servicio externo",
+   "evidencia": "`app/api/v1/collaboration`"
+  },
+  {
+   "area": "Plataforma",
+   "funcion": "TAMV Pass (identidad firmada)",
+   "estado": "Implementada, requiere configurar un servicio externo",
+   "evidencia": "`app/api/tamv-pass`"
+  },
+  {
+   "area": "Plataforma",
+   "funcion": "Membresías y cobro con Stripe (desactivado)",
+   "estado": "Implementada, requiere configurar un servicio externo",
+   "evidencia": "`app/api/billing`"
+  },
+  {
+   "area": "Plataforma",
+   "funcion": "Social Relay",
+   "estado": "Parcial",
+   "evidencia": "`app/api/social-relay`"
+  },
+  {
+   "area": "Plataforma",
+   "funcion": "Motor de evolución",
+   "estado": "Parcial",
+   "evidencia": "`lib/evolution-engine`"
+  },
+  {
+   "area": "Plataforma",
+   "funcion": "Correo y notificaciones push",
+   "estado": "No implementada",
+   "evidencia": "`docs/community/foro-tamv.md`"
+  },
+  {
+   "area": "Infraestructura",
+   "funcion": "Criptografía poscuántica",
+   "estado": "No implementada",
+   "evidencia": "`docs/isabella/heptafederacion.md`"
+  },
+  {
+   "area": "Infraestructura",
+   "funcion": "Federación distribuida, consenso, Kafka y Kubernetes",
+   "estado": "No implementada",
+   "evidencia": "`docs/isabella/heptafederacion.md`"
+  },
+  {
+   "area": "Evidencia",
+   "funcion": "MSR-F: votos Ed25519, bloqueo de equívocos y certificados por quórum",
+   "estado": "Parcial",
+   "evidencia": "`lib/msr/v2/federation-runtime.ts; app/api/v2/msr/federation/votes; app/api/v2/msr/federation/certificates`"
+  },
+  {
+   "area": "Evidencia",
+   "funcion": "MSR-F: anclaje HWM monotónico y rechazo N5",
+   "estado": "Parcial",
+   "evidencia": "`migrations/0035_msr_v2_hwm_heads.sql; app/api/v2/msr/federation/watermarks`"
+  },
+  {
+   "area": "Infraestructura",
+   "funcion": "Estado federativo persistido y consulta autenticada F1–F7",
+   "estado": "Parcial",
+   "evidencia": "`app/api/v2/msr/federation/status; migrations/0032_msr_federated_quorum.sql`"
+  },
+  {
+   "area": "Conocimiento",
+   "funcion": "Archivo documental consultable (índice, búsqueda, duplicados y candidatos canónicos)",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "`app/archivo/page.tsx; app/api/public/document-archive; tests/document-archive.test.mjs`"
+  },
+  {
+   "area": "Conocimiento",
+   "funcion": "Atlas vivo: clasificación de repositorios, relaciones y deuda canónica",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "`lib/atlas/*; app/api/public/atlas-live; app/atlas; tests/live-atlas.test.mjs`"
+  },
+  {
+   "area": "Infraestructura",
+   "funcion": "Instantánea del orquestador (configuración IA, evidencia federada, economía)",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "`lib/operations/orchestrator-snapshot.ts; app/api/v1/observability/orchestrator; tests/orchestrator-snapshot.test.mjs`"
+  },
+  {
+   "area": "Conocimiento",
+   "funcion": "Atlas Cognitivo: hipergrafo interactivo y simulación de escenarios 2026–2050",
+   "estado": "Parcial",
+   "evidencia": "`app/atlas-cognitivo/page.tsx; components/knowledge/atlas-cognitivo-client.tsx; PR #85`"
+  },
+  {
+   "area": "Evidencia",
+   "funcion": "BookPI: registro de evidencias con digest SHA-256 y adaptador PostgreSQL append-only (runtime pendiente)",
+   "estado": "Parcial",
+   "evidencia": "`lib/isabella/cognitive/bookpi-evidence-registry.ts; lib/isabella/cognitive/bookpi-postgres-store.ts; migrations/0065_bookpi_evidence_registry.sql; tests/isabella-bookpi-tina-governance.test.mjs`"
+  },
+  {
+   "area": "Gobernanza",
+   "funcion": "TINA: política determinista fail-closed, clasificación de acciones y traza hash",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "`lib/isabella/cognitive/tina-policy.ts; lib/isabella/cognitive/tina-router.ts; tests/isabella-bookpi-tina-governance.test.mjs`"
+  },
+  {
+   "area": "Isabella",
+   "funcion": "Motor cognitivo nativo: Choice/Noul/Score, proveedor GGUF local por CLI y hash de decisión verificable",
+   "estado": "Implementada con pruebas automatizadas, sin recorrido de extremo a extremo",
+   "evidencia": "`lib/isabella/cognitive/engine.ts; lib/isabella/cognitive/llama-provider.ts; scripts/isabella-cognitive-decide.mjs; tests/isabella-cognitive-hardening.test.mjs`"
+  }
+ ]
+}

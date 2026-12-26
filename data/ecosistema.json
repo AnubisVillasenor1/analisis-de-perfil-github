@@ -1,0 +1,413 @@
+{
+ "meta": {
+  "titulo": "Catálogo unificado del ecosistema TAMV",
+  "fuente": "OsoPanda1/desarrollo-tamv-online-network · data/seed/hub-content.json",
+  "fuenteUrl": "https://github.com/OsoPanda1/desarrollo-tamv-online-network/blob/main/data/seed/hub-content.json",
+  "corte": "2026-11-23",
+  "nota": "Fuente tipada de la Fase 0 del portado del hub TAMV (2026-11-23). La aplicación de esta semilla a la base de datos está PENDIENTE: no hay DATABASE_URL en este entorno y no se ejecutó ninguna escritura contra la DB. Las etiquetas de madurez (core / active / alpha) son las del propio hub HTML, no pruebas de despliegue, certificación ni validación externa; las cifras que aparecen dentro de las descripciones (por ejemplo, capas o pruebas reportadas) son declaraciones del material del hub, no mediciones verificadas. Los correos personales del registro ORCID no se publican; el único canal de contacto publicable es anubiscastillo@visitarealdelmonte.online.",
+  "total": 27,
+  "madurez": {
+   "core": 2,
+   "active": 6,
+   "alpha": 19
+  }
+ },
+ "proyectos": [
+  {
+   "slug": "md-x4-md-x5",
+   "titulo": "MD-X4 / MD-X5",
+   "subtitulo": "Kernel · Núcleo heptafederado",
+   "descripcion": "El motor civilizatorio de TAMV: organiza seguridad, memoria y gobernanza en 7 federaciones orquestadas por el Bus Constitucional YUN. MD-X5 figura como evolución proyectada (2026–2027), no como kernel existente. Según la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), el dominio funcional de MD-X4 es Render XR / Metaverso y su responsabilidad técnica es el motor de renderizado con pipelines hexagonales y LOD (Level of Detail) dinámico.",
+   "limites": "La documentación describe una arquitectura de referencia. Esta presentación no afirma un kernel desplegado, una red federada operativa ni una auditoría técnica independiente. MD-X5 se presenta como evolución proyectada (2026–2027), no como kernel existente; los documentos describen una auditoría inicial de MD-X4 de severidad CRÍTICA con remediaciones declaradas, sin afirmar despliegue en producción. La hoja de especificaciones lista MD-X4 con Fuentes citadas por la hoja, no documentos leídos: database3.docx, database2.docx y tesis_tamv2026.docx. Su columna de algoritmo en la hoja es inferida y no se porta; su impacto económico declarado no se porta como cifra.",
+   "madurez": "core",
+   "categoria": "architecture",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "isabella-villasenor-ai",
+   "titulo": "Isabella Villaseñor AI",
+   "subtitulo": "TINA · V6 Génesis · CCI",
+   "descripcion": "Infraestructura Cognitiva Constitucional: una IA federada, ética y air-gapped que acompaña, interpreta y media. TINA — Trusted Intelligence, Native & Adaptive — es su nombre operativo. Según la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), su dominio funcional es Inteligencia Artificial y Ética / Alianza (F7) y su responsabilidad técnica es la de asistente emocional multimodal y kernel de supervisión ética, que protege la soberanía de datos y la orquestación de contexto.",
+   "limites": "Las capacidades descritas en los materiales son objetivos y especificaciones del proyecto. No se presenta aquí una certificación, una auditoría de seguridad o un servicio productivo verificado. La hoja de especificaciones la lista con Fuentes citadas por la hoja, no documentos leídos: database1.docx, tamvfederada3.docx, ROOT CANON, Manifiesto y TAMV789.docx. Su columna de algoritmo en la hoja es inferida y no se porta; su impacto económico declarado no se porta como cifra.",
+   "madurez": "active",
+   "categoria": "ai",
+   "urlFuente": "https://github.com/OsoPanda1/isabella-ai-tina",
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "tamv-os",
+   "titulo": "TAMV OS",
+   "subtitulo": "Sistema Operativo Civilizatorio",
+   "descripcion": "No es una app ni una plataforma: es la capa estructural sobre la que pueden existir aplicaciones, universidades, metaversos y nodos territoriales completos.",
+   "limites": "Sin documentación en el corpus de Drive leído: ningún documento de los 20 leídos menciona un producto llamado «TAMV OS»; esta ficha es contenido del hub. Se presenta como documento maestro de arquitectura e integración (v2026.09-MASTER); su alcance operativo no está verificado por el corpus de Drive.",
+   "madurez": "active",
+   "categoria": "architecture",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "utamv-campus-online",
+   "titulo": "UTAMV Campus Online",
+   "subtitulo": "Universidad TAMV",
+   "descripcion": "La Academia y Red de Ciencia Abierta del ecosistema. Su AI Academic Core prohíbe fraude académico y diagnósticos sin base, y obliga a acompañar según la Taxonomía de Bloom.",
+   "limites": "No se afirma reconocimiento oficial, RVOE, acreditación, equivalencia de estudios ni emisión de títulos oficiales. Siguiendo el Documento Canónico §7.3, UTAMV distingue la formación no formal, los certificados internos y las microcredenciales de los títulos oficiales regulados.",
+   "madurez": "active",
+   "categoria": "academia",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "rdm-digital-hub",
+   "titulo": "RDM Digital Hub",
+   "subtitulo": "Real del Monte Digital · Nodo Cero",
+   "descripcion": "El laboratorio territorial donde todo se prueba primero: economía circular y phygital para que el metaverso amplifique la realidad de Real del Monte en lugar de sustituirla. El Manifiesto declara el Nodo Cero activado formalmente el 30 de julio de 2026. Según la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), su dominio funcional es Gestión Territorial y su responsabilidad técnica es el Sistema Operativo Territorial (SOT) para digitalización urbana integral.",
+   "limites": "La referencia al Nodo Cero expresa el origen y la visión del proyecto. No implica una infraestructura territorial desplegada o un servicio público activo. Se registran dos hechos en tensión: el Manifiesto declara la activación formal el 30 de julio de 2026, y los informes Genesis v4.3.3 (§6.2) descartaron el módulo `apps/rdm-hub` en el monorepo Genesis por incompatibilidad y redundancia. La hoja de especificaciones lista RDM Digital con Fuentes citadas por la hoja, no documentos leídos: tesis_tamv2026.docx. Su columna de algoritmo en la hoja es inferida y no se porta; su impacto económico declarado no se porta como cifra.",
+   "madurez": "active",
+   "categoria": "territory",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "atlas-transcendence",
+   "titulo": "Atlas Transcendence",
+   "subtitulo": "Metasistema de ingestión",
+   "descripcion": "El subsuelo lógico de TAMV liberado para terceros: cualquier proyecto que se construya sobre Atlas hereda identidad, gobernanza, seguridad e IA bajo un canon declarado.",
+   "limites": "El nombre «Atlas Transcendence» es del hub y no aparece en el corpus de Drive leído; su contenido corresponde a Atlas V4 / Atlas Ω∞ según la fuente. Proyecto en fase Alpha (jun 2026) publicado como manifiesto y compendio de arquitectura; su validación operativa declarada es RDM Digital Hub.",
+   "madurez": "alpha",
+   "categoria": "architecture",
+   "urlFuente": "https://zenodo.org/records/20802425",
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "litle",
+   "titulo": "LITLE",
+   "subtitulo": "Marco de interconexión federada · solo mención",
+   "descripcion": "Mencionado en Drive solo por su nombre como «marco de interconexión federada», sin definición, arquitectura, estado ni responsable. No se presenta aquí como estándar de certificación.",
+   "limites": "Drive menciona LITLE solo por su nombre, sin definición ni especificación en el corpus leído. No es un estándar de certificación con 9 dimensiones: esa caracterización no está en Drive. Su adopción como norma regional no es un reconocimiento externo vigente.",
+   "madurez": "alpha",
+   "categoria": "academia",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "bookpi",
+   "titulo": "BookPI",
+   "subtitulo": "Protocolo de autoría e integridad",
+   "descripcion": "Autoría e integridad como objetivo arquitectónico: marcas de tiempo con encadenamiento de hashes. BookPI + MD-X4 registran cómo circulan los datos y bajo qué reglas se ejecuta cada decisión. Según la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), su dominio funcional es Educación / Gobernanza / Auditoría y su responsabilidad técnica es el sistema de certificaciones inmutables y registro de auditoría forense para actos administrativos.",
+   "limites": "La inmutabilidad es un objetivo arquitectónico, no una propiedad demostrada. Las afirmaciones de inmutabilidad o integridad requieren implementación reproducible y revisión externa. La descripción no equivale a una garantía criptográfica. La hoja de especificaciones lo lista con Fuentes citadas por la hoja, no documentos leídos: tamvfederada3.docx, ROOT CANON, TAMV789.docx, unodos.docx, database3.docx y database2.docx. Su columna de algoritmo en la hoja es inferida y no se porta; su impacto económico declarado no se porta como cifra.",
+   "madurez": "core",
+   "categoria": "architecture",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "tamv-creator-intelligence",
+   "titulo": "TAMV Creator Intelligence",
+   "subtitulo": "tamv-pack · OS para creadores",
+   "descripcion": "Sistema operativo para creadores con skills gobernadas e integridad verificable, pensado para integrarse en plataformas abiertas sin perder la atribución de origen. La hoja «Habilidades Públicas de TAMV Creator Intelligence» (mod. 15 nov 2026) lista 4 habilidades públicas v3: tamv-creator-os (Creador: identidad, estrategia, contenido, lanzamientos, comunidad, educación y soporte), tamv-audio-intelligence (Audio: música, voz característica local, DSP, video, visuales, mezcla y masterización), tamv-growth-engine (Crecimiento: SEO, AI SEO, contenido, conversión, monetización ética, email y analítica) y tamv-sovereign-platform (Plataforma: gobernanza, seguridad, integridad, SLSA, datos, Skills Bridge y operación en Vercel). Las 4 figuran con estado «Contrato publicado, en desarrollo, no release certificado / UNSIGNED_RELEASE_PENDING». La hoja declara 4 habilidades públicas v3 sobre 37 contratos internos, revisión creativa con supervisión humana, políticas NIST CSF 2.0 en HyperCore, kernel de evidencia TAMV Genesis y sello criptográfico fail-closed (SHA-256 + Ed25519): «La IA propone; el humano decide».",
+   "limites": "La hoja de cálculo es la única documentación de Creator Intelligence en Drive y se leyó el 23 nov 2026 tras conectar Google Sheets; esto corrige la nota anterior, que decía que no se había podido leer. Ningún release se presenta como certificado: las 4 skills figuran como UNSIGNED_RELEASE_PENDING. La cifra de 37 contratos internos es una declaración de la hoja, no una verificación independiente. Fuente citada por la hoja: GitHub AnubisVillasenor1/tamv-creator-intelligence. Las integraciones concretas dependen de cada plataforma abierta.",
+   "madurez": "active",
+   "categoria": "ai",
+   "urlFuente": "https://github.com/AnubisVillasenor1/tamv-creator-intelligence",
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "play-and-go",
+   "titulo": "Play & Go",
+   "subtitulo": "Educación y producción musical",
+   "descripcion": "Plataforma educativa y estudio de producción musical que procesa audio en local — sin depender de servidores externos — con análisis espectral real.",
+   "limites": "Sin documentación en el corpus de Drive leído: ningún documento de los 20 leídos menciona Play & Go; esta ficha es contenido del hub.",
+   "madurez": "active",
+   "categoria": "academia",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "xclusive",
+   "titulo": "Xclusive",
+   "subtitulo": "Economía de creadores",
+   "descripcion": "Economía de creadores construida fail-closed: si algo no se puede verificar, no se ejecuta. Consentimiento con hash y derechos ARCO ejecutables, no prometidos.",
+   "limites": "Sin documentación en el corpus de Drive leído: ningún documento de los 20 leídos menciona Xclusive; esta ficha es contenido del hub. Presentado en nivel de arquitectura; la ejecución de derechos ARCO se describe como diseño del sistema.",
+   "madurez": "alpha",
+   "categoria": "architecture",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "isabellacore-kec",
+   "titulo": "IsabellaCore / KEC",
+   "subtitulo": "Orquestación, Gobernanza y Seguridad",
+   "descripcion": "Dominio funcional: Orquestación, Gobernanza y Seguridad. Responsabilidad técnica según la hoja de especificaciones: enrutamiento de intenciones, firewall ético y control de autenticación reforzada para acciones de máximo riesgo.",
+   "limites": "Registro nuevo a partir de la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), sin documentación adicional. La columna de algoritmo de la hoja es inferida y no se porta como especificación verificada; el impacto económico declarado en la hoja no se porta como cifra. Fuentes citadas por la hoja, no documentos leídos: «UNIFICA TODO PARA QUE CREES UNA VERSION MAS FUTURI.txt», tamvfederada3.docx, ROOT CANON, TAMV789.docx y «enfocate!! me enfadan las fallas no quiero fallas...». La madurez se registra como alpha, el valor más conservador, porque la hoja no indica estado de madurez.",
+   "madurez": "alpha",
+   "categoria": "ai",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "phoenix-protocol",
+   "titulo": "Phoenix Protocol (Protocolo Fénix)",
+   "subtitulo": "DreamSpaces / NFTs / Seguridad",
+   "descripcion": "Dominio funcional: DreamSpaces / NFTs / Seguridad. Responsabilidad técnica según la hoja de especificaciones: rescate, custodia y gestión de activos huérfanos; orquestación de consenso y resiliencia ante colapsos de red.",
+   "limites": "Registro nuevo a partir de la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), sin documentación adicional. La columna de algoritmo de la hoja es inferida y no se porta como especificación verificada; el impacto económico declarado en la hoja no se porta como cifra. Fuentes citadas por la hoja, no documentos leídos: «UNIFICA TODO PARA QUE CREES UNA VERSION MAS FUTURI.txt», tamvfederada3.docx, ROOT CANON y TAMV789.docx. La madurez se registra como alpha, el valor más conservador, porque la hoja no indica estado de madurez.",
+   "madurez": "alpha",
+   "categoria": "architecture",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "synapse-ai",
+   "titulo": "Synapse AI",
+   "subtitulo": "Conciertos Sensoriales / Experiencias XR",
+   "descripcion": "Dominio funcional: Conciertos Sensoriales / Experiencias XR. Responsabilidad técnica según la hoja de especificaciones: sincronizador perceptivo que ajusta el timeline local para eliminar micro-latencias y lag en eventos masivos.",
+   "limites": "Registro nuevo a partir de la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), sin documentación adicional. La columna de algoritmo de la hoja es inferida y no se porta como especificación verificada; el impacto económico declarado en la hoja no se porta como cifra. Fuentes citadas por la hoja, no documentos leídos: «UNIFICA TODO PARA QUE CREES UNA VERSION MAS FUTURI.txt», tamvfederada3.docx y «enfocate!! me enfadan las fallas no quiero fallas...». La madurez se registra como alpha, el valor más conservador, porque la hoja no indica estado de madurez.",
+   "madurez": "alpha",
+   "categoria": "ai",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "oracle-sentinel-economy",
+   "titulo": "Oracle Sentinel Economy",
+   "subtitulo": "Economía / Banco TAMV",
+   "descripcion": "Dominio funcional: Economía / Banco TAMV. Responsabilidad técnica según la hoja de especificaciones: monitor anti-manipulación que detecta anomalías en transacciones TCEP/TAU y vigilancia de mercado.",
+   "limites": "Registro nuevo a partir de la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), sin documentación adicional. La columna de algoritmo de la hoja es inferida y no se porta como especificación verificada; el impacto económico declarado en la hoja no se porta como cifra. Fuentes citadas por la hoja, no documentos leídos: «UNIFICA TODO PARA QUE CREES UNA VERSION MAS FUTURI.txt» y tamvfederada3.docx. La madurez se registra como alpha, el valor más conservador, porque la hoja no indica estado de madurez.",
+   "madurez": "alpha",
+   "categoria": "architecture",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "anubis-sentinel",
+   "titulo": "Anubis Sentinel",
+   "subtitulo": "Seguridad y Privacidad",
+   "descripcion": "Dominio funcional: Seguridad y Privacidad. Responsabilidad técnica según la hoja de especificaciones: panel de control de crisis, WAF y motor de cifrado caótico para defensa activa del ecosistema.",
+   "limites": "Registro nuevo a partir de la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), sin documentación adicional. La columna de algoritmo de la hoja es inferida y no se porta como especificación verificada; el impacto económico declarado en la hoja no se porta como cifra. Fuentes citadas por la hoja, no documentos leídos: TAMV789.docx, «enfocate!! me enfadan las fallas no quiero fallas...» y unodos.docx. La madurez se registra como alpha, el valor más conservador, porque la hoja no indica estado de madurez.",
+   "madurez": "alpha",
+   "categoria": "architecture",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "dekateotl-system",
+   "titulo": "Dekateotl System",
+   "subtitulo": "Seguridad",
+   "descripcion": "Dominio funcional: Seguridad. Responsabilidad técnica según la hoja de especificaciones: orquestador de seguridad post-cuántica de 11 capas contra amenazas avanzadas.",
+   "limites": "Registro nuevo a partir de la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), sin documentación adicional. La columna de algoritmo de la hoja es inferida y no se porta como especificación verificada; el impacto económico declarado en la hoja no se porta como cifra. Fuentes citadas por la hoja, no documentos leídos: database1.docx y tamvfederada3.docx. La madurez se registra como alpha, el valor más conservador, porque la hoja no indica estado de madurez.",
+   "madurez": "alpha",
+   "categoria": "architecture",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "dreamspaces",
+   "titulo": "DreamSpaces",
+   "subtitulo": "Territorio e Interfaz (F4)",
+   "descripcion": "Dominio funcional: Territorio e Interfaz (F4). Responsabilidad técnica según la hoja de especificaciones: entornos 3D/4D personalizables para visualización de nodos y experiencias inmersivas.",
+   "limites": "Registro nuevo a partir de la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), sin documentación adicional. La columna de algoritmo de la hoja es inferida y no se porta como especificación verificada; el impacto económico declarado en la hoja no se porta como cifra. Fuentes citadas por la hoja, no documentos leídos: ROOT CANON, TAMV789.docx, «enfocate!! me enfadan las fallas no quiero fallas...» y TAMVgpt.docx. La madurez se registra como alpha, el valor más conservador, porque la hoja no indica estado de madurez.",
+   "madurez": "alpha",
+   "categoria": "architecture",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "msr-ledger",
+   "titulo": "MSR Ledger (Memoria Soberana Registral)",
+   "subtitulo": "Economía y Memoria (F2)",
+   "descripcion": "Dominio funcional: Economía y Memoria (F2). Responsabilidad técnica según la hoja de especificaciones: libro contable distribuido para el registro inmutable de transacciones y decisiones.",
+   "limites": "Registro nuevo a partir de la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), sin documentación adicional. La columna de algoritmo de la hoja es inferida y no se porta como especificación verificada; el impacto económico declarado en la hoja no se porta como cifra. Fuentes citadas por la hoja, no documentos leídos: ROOT CANON, unodos.docx y TAMVgpt.docx. La madurez se registra como alpha, el valor más conservador, porque la hoja no indica estado de madurez.",
+   "madurez": "alpha",
+   "categoria": "architecture",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "nubiwallet",
+   "titulo": "Nubiwallet",
+   "subtitulo": "Economía / Fintech",
+   "descripcion": "Dominio funcional: Economía / Fintech. Responsabilidad técnica según la hoja de especificaciones: cartera digital híbrida para gestión de activos en moneda real, cripto y TAMV Credits.",
+   "limites": "Registro nuevo a partir de la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), sin documentación adicional. La columna de algoritmo de la hoja es inferida y no se porta como especificación verificada; el impacto económico declarado en la hoja no se porta como cifra. Fuentes citadas por la hoja, no documentos leídos: TAMV789.docx, «enfocate!! me enfadan las fallas no quiero fallas...» y unodos.docx. La madurez se registra como alpha, el valor más conservador, porque la hoja no indica estado de madurez.",
+   "madurez": "alpha",
+   "categoria": "architecture",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "echo-chamber-ai",
+   "titulo": "Echo Chamber AI",
+   "subtitulo": "DreamSpaces inmersivos",
+   "descripcion": "Dominio funcional: DreamSpaces inmersivos. Responsabilidad técnica según la hoja de especificaciones: generación de vida sutil y auto-población de módulos según densidad de contenido.",
+   "limites": "Registro nuevo a partir de la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), sin documentación adicional. La columna de algoritmo de la hoja es inferida y no se porta como especificación verificada; el impacto económico declarado en la hoja no se porta como cifra. Fuentes citadas por la hoja, no documentos leídos: «UNIFICA TODO PARA QUE CREES UNA VERSION MAS FUTURI.txt». La madurez se registra como alpha, el valor más conservador, porque la hoja no indica estado de madurez.",
+   "madurez": "alpha",
+   "categoria": "ai",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "aurabid",
+   "titulo": "AuraBid",
+   "subtitulo": "Subastas NFT",
+   "descripcion": "Dominio funcional: Subastas NFT. Responsabilidad técnica según la hoja de especificaciones: gestión de ofertas off-chain con colateral micro-staked y liquidación on-chain.",
+   "limites": "Registro nuevo a partir de la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), sin documentación adicional. La columna de algoritmo de la hoja es inferida y no se porta como especificación verificada; el impacto económico declarado en la hoja no se porta como cifra. Fuentes citadas por la hoja, no documentos leídos: «UNIFICA TODO PARA QUE CREES UNA VERSION MAS FUTURI.txt». La madurez se registra como alpha, el valor más conservador, porque la hoja no indica estado de madurez.",
+   "madurez": "alpha",
+   "categoria": "architecture",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "chrysalis-ai",
+   "titulo": "Chrysalis AI",
+   "subtitulo": "Quantum Pets",
+   "descripcion": "Dominio funcional: Quantum Pets. Responsabilidad técnica según la hoja de especificaciones: evolución de necesidades y metamorfosis de mascotas digitales según el vínculo.",
+   "limites": "Registro nuevo a partir de la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), sin documentación adicional. La columna de algoritmo de la hoja es inferida y no se porta como especificación verificada; el impacto económico declarado en la hoja no se porta como cifra. Fuentes citadas por la hoja, no documentos leídos: «UNIFICA TODO PARA QUE CREES UNA VERSION MAS FUTURI.txt». La madurez se registra como alpha, el valor más conservador, porque la hoja no indica estado de madurez.",
+   "madurez": "alpha",
+   "categoria": "ai",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "synergy-guard-ai",
+   "titulo": "Synergy Guard AI",
+   "subtitulo": "Puentes Oníricos",
+   "descripcion": "Dominio funcional: Puentes Oníricos. Responsabilidad técnica según la hoja de especificaciones: verificación de intención y aval de código en contratos de colaboración.",
+   "limites": "Registro nuevo a partir de la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), sin documentación adicional. La columna de algoritmo de la hoja es inferida y no se porta como especificación verificada; el impacto económico declarado en la hoja no se porta como cifra. Fuentes citadas por la hoja, no documentos leídos: «UNIFICA TODO PARA QUE CREES UNA VERSION MAS FUTURI.txt». La madurez se registra como alpha, el valor más conservador, porque la hoja no indica estado de madurez.",
+   "madurez": "alpha",
+   "categoria": "ai",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "ember-stream",
+   "titulo": "Ember Stream",
+   "subtitulo": "Economía / Banco TAMV",
+   "descripcion": "Dominio funcional: Economía / Banco TAMV. Responsabilidad técnica según la hoja de especificaciones: programación de micro-consumos y eventos de recompra o quema de tokens.",
+   "limites": "Registro nuevo a partir de la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), sin documentación adicional. La columna de algoritmo de la hoja es inferida y no se porta como especificación verificada; el impacto económico declarado en la hoja no se porta como cifra. Fuentes citadas por la hoja, no documentos leídos: «UNIFICA TODO PARA QUE CREES UNA VERSION MAS FUTURI.txt». La madurez se registra como alpha, el valor más conservador, porque la hoja no indica estado de madurez.",
+   "madurez": "alpha",
+   "categoria": "architecture",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "omnisentinel-ai",
+   "titulo": "OmniSentinel AI",
+   "subtitulo": "Seguridad extrema",
+   "descripcion": "Dominio funcional: Seguridad extrema. Responsabilidad técnica según la hoja de especificaciones: verificación formal de código en rutas críticas y análisis semántico de Pull Requests.",
+   "limites": "Registro nuevo a partir de la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), sin documentación adicional. La columna de algoritmo de la hoja es inferida y no se porta como especificación verificada; el impacto económico declarado en la hoja no se porta como cifra. Fuentes citadas por la hoja, no documentos leídos: «UNIFICA TODO PARA QUE CREES UNA VERSION MAS FUTURI.txt». La madurez se registra como alpha, el valor más conservador, porque la hoja no indica estado de madurez.",
+   "madurez": "alpha",
+   "categoria": "ai",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  },
+  {
+   "slug": "kaos-audio-3d",
+   "titulo": "Kaos Audio 3D / Kaos Engine",
+   "subtitulo": "Multimedia / XR",
+   "descripcion": "Dominio funcional: Multimedia / XR. Responsabilidad técnica según la hoja de especificaciones: sistema de audio adaptativo basado en el estado emocional del usuario.",
+   "limites": "Registro nuevo a partir de la hoja «Especificaciones Técnicas y Financieras del Proyecto TAMV» (mod. 25 may 2026), sin documentación adicional. La columna de algoritmo de la hoja es inferida y no se porta como especificación verificada; el impacto económico declarado en la hoja no se porta como cifra. Fuentes citadas por la hoja, no documentos leídos: TAMV789.docx y «enfocate!! me enfadan las fallas no quiero fallas...». La madurez se registra como alpha, el valor más conservador, porque la hoja no indica estado de madurez.",
+   "madurez": "alpha",
+   "categoria": "ai",
+   "urlFuente": null,
+   "verificacion": "unverified"
+  }
+ ],
+ "topicos": [
+  {
+   "slug": "datos-abiertos-confiables",
+   "titulo": "Datos abiertos que se puedan confiar",
+   "area": "Ciencia abierta · datos",
+   "pregunta": "¿Qué hace que un conjunto de datos pueda reutilizarse con origen, versiones, método y licencia claros?",
+   "formato": "Dataset documentado · flujo reproducible · nota de datos",
+   "colaboradores": "Científicos, curadores de datos, bibliotecarios, desarrolladores e instituciones.",
+   "modos": [
+    "join",
+    "cocreate",
+    "publish"
+   ],
+   "estado": "open"
+  },
+  {
+   "slug": "aprender-en-red-territorio",
+   "titulo": "Aprender en red, desde cada territorio",
+   "area": "Educación · capacidades locales",
+   "pregunta": "¿Qué formatos de aprendizaje digital amplían capacidades sin borrar contextos ni prometer acreditaciones?",
+   "formato": "Secuencia didáctica · piloto de aprendizaje · evaluación participativa",
+   "colaboradores": "Educadores, estudiantes, mediadores, instituciones y organizaciones territoriales.",
+   "modos": [
+    "join",
+    "cocreate",
+    "publish"
+   ],
+   "estado": "open"
+  },
+  {
+   "slug": "gobernanza-comunidades",
+   "titulo": "Gobernanza con voz para las comunidades",
+   "area": "Gobernanza · participación",
+   "pregunta": "¿Cómo diseñar reglas claras de participación, apelación, representación y rendición de cuentas?",
+   "formato": "Estudio comparado · propuesta de gobernanza · recomendaciones",
+   "colaboradores": "Ciencias sociales, políticas públicas, derecho, comunidades y diseño cívico.",
+   "modos": [
+    "join",
+    "cocreate",
+    "publish"
+   ],
+   "estado": "open"
+  },
+  {
+   "slug": "infraestructura-reglas-compartidas",
+   "titulo": "Infraestructura bajo reglas compartidas",
+   "area": "Infraestructura · soberanía digital",
+   "pregunta": "¿Qué mínimos técnicos y de gobernanza permiten intercambiar conocimiento sin concentrar el control?",
+   "formato": "Modelo de interoperabilidad · prototipo acotado · evaluación",
+   "colaboradores": "Especialistas en arquitectura, software libre, seguridad, gobernanza y comunidades.",
+   "modos": [
+    "join",
+    "cocreate"
+   ],
+   "estado": "open"
+  },
+  {
+   "slug": "ia-rendir-cuentas",
+   "titulo": "Una IA que pueda rendir cuentas",
+   "area": "Inteligencia artificial · derechos digitales",
+   "pregunta": "¿Qué evidencia permite evaluar sistemas de IA y conservar supervisión humana en decisiones que afectan a las personas?",
+   "formato": "Protocolos de evaluación · estudios de caso · análisis crítico",
+   "colaboradores": "Investigación en IA, derecho, ética, datos, sector público y organizaciones usuarias.",
+   "modos": [
+    "join",
+    "cocreate",
+    "publish"
+   ],
+   "estado": "open"
+  },
+  {
+   "slug": "memoria-viva-autoria-territorio",
+   "titulo": "Memoria viva, autoría y territorio",
+   "area": "Memoria viva · patrimonio",
+   "pregunta": "¿Cómo documentar saberes y patrimonio local sin perder contexto, autoría ni consentimiento comunitario?",
+   "formato": "Archivo comunitario · historia oral · cartografía narrativa",
+   "colaboradores": "Colectivos locales, archivistas, historiadores, lingüistas y comunidades portadoras.",
+   "modos": [
+    "join",
+    "cocreate",
+    "publish"
+   ],
+   "estado": "open"
+  }
+ ],
+ "fundador": {
+  "nombre": "Edwin Oswaldo Castillo Trejo",
+  "rol": "CEO Fundador",
+  "afiliacion": "TAMV Online Network — Real del Monte, Hidalgo, México",
+  "orcid": "0009-0008-5050-1539",
+  "isni": "0000000531699229",
+  "lineas": [
+   "Infraestructura digital soberana",
+   "Gobernanza de inteligencia artificial",
+   "Ciencia abierta y trazabilidad académica",
+   "Identidad digital y plataformas territoriales"
+  ],
+  "verificacion": "declared"
+ }
+}
