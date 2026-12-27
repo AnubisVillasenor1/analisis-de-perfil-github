@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { Constelacion } from '@/components/constelacion'
 import { EscalaEvidencia } from '@/components/evidencia'
-import { anubis, ecosistema, federaciones, fundador, inventario, localCorpus, perfil, totales } from '@/lib/datos'
+import { anubis, ecosistema, entregas, federaciones, fundador, inventario, localCorpus, perfil, totales } from '@/lib/datos'
 import { CAPAS, RUBRICA } from '@/lib/unificacion'
 
 const proyectosPorSlug = new Map(ecosistema.proyectos.map((p) => [p.slug, p]))
