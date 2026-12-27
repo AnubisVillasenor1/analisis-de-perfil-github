@@ -1,0 +1,34 @@
+name: Isabella Native ML Governance
+
+on:
+  pull_request:
+    paths:
+      - "lib/corpus-adaptado/python/latam_aegis/native_ml_governance.py"
+      - "lib/corpus-adaptado/python/tests/test_native_ml_governance.py"
+      - "schemas/tpg-dataset-manifest.schema.json"
+      - "docs/architecture/TAMV-Isabella-NativeML-Master-v1.0.md"
+      - ".github/workflows/native-ml-governance.yml"
+  push:
+    branches: [main]
+    paths:
+      - "lib/corpus-adaptado/python/latam_aegis/native_ml_governance.py"
+      - "lib/corpus-adaptado/python/tests/test_native_ml_governance.py"
+      - "schemas/tpg-dataset-manifest.schema.json"
+      - ".github/workflows/native-ml-governance.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run standard-library unit tests
+        env:
+          PYTHONPATH: lib/corpus-adaptado/python
+        run: python -m unittest discover -s lib/corpus-adaptado/python/tests -p "test_*.py" -v
