@@ -257,7 +257,7 @@
       "descripcion": "Catálogo y referencias verificadas de Hugging Face Hub",
       "bytes": 6063,
       "sha256Origen": "22a7f7de2398a150f0b6b64c5ce398d4cfdcedecb1757bb314fbfb84172e0064",
-      "sha256Destino": "a27cecbcde2161a53c6272fb6bb832596721ddf188153f066988159290a6d7dd",
+      "sha256Destino": "06cd9f642dc99b48b3f8f2fde4260cb51cacb08f657668da8e679728a79d0a22",
       "estado": "M2-implementado-local",
       "ajusteImport": "tipo CapabilityDomain local (sin dependencia externa)"
     },
