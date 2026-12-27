@@ -9,9 +9,9 @@ import { ADAPTADOS, manifiesto, ejecutarAdaptado } from '../lib/nucleo/corpus-ad
 
 const RAIZ = resolve(fileURLToPath(new URL('..', import.meta.url)))
 
-test('manifiesto: 47 archivos adaptados e integridad SHA-256 verificable', () => {
+test('manifiesto: 58 archivos adaptados e integridad SHA-256 verificable', () => {
   const m = manifiesto()
-  assert.ok(m.total >= 47)
+  assert.ok(m.total >= 58)
   assert.equal(m.archivos.length, m.total)
   assert.equal(m.titularidad, 'Edwin Oswaldo Castillo Trejo (Anubis Villaseñor)')
   for (const a of m.archivos) {
@@ -100,7 +100,54 @@ test('SQL: catálogo de lectura y bloqueo de rutas fuera del alcance', async () 
   await assert.rejects(() => ejecutarAdaptado('archivo', { destino: '../../../package.json' }), /alcance permitido/)
 })
 
-test('registro de capacidades adaptadas: 15 entradas y sin duplicados', () => {
-  assert.equal(ADAPTADOS.length, 15)
+test('egress y PII: allow-list fail-closed y redacción de identificadores mexicanos', async () => {
+  const e = await ejecutarAdaptado('egress', {})
+  assert.equal(e.decision.allowed, true)
+  assert.equal(e.bloqueoEjemplo.allowed, false)
+  const curp = await import('../lib/corpus-adaptado/ts/pii-redactor.ts')
+  const curpValida = `GOCR800101HDFRRS0${curp.curpCheckDigit('GOCR800101HDFRRS0')}`
+  const clabeValida = `01218000123456789${curp.clabeCheckDigit('01218000123456789')}`
+  const p = await ejecutarAdaptado('pii', { texto: `CURP ${curpValida} RFC GOCR800101AB1 CLABE ${clabeValida}` })
+  assert.ok(p.detectados >= 3)
+  assert.match(p.text, /\[REDACTED/)
+})
+
+test('grafo DAG, presupuesto, SDK y ML gobernado: verificación local', async () => {
+  const g = await ejecutarAdaptado('grafo_tareas', {})
+  assert.deepEqual(g.orden, ['territorio', 'isabella', 'md-x4', 'rdm-tos', 'bookpi'])
+  await assert.rejects(
+    () => ejecutarAdaptado('grafo_tareas', { tareas: [{ id: 'a', dependsOn: ['b'] }, { id: 'b', dependsOn: ['a'] }] }),
+    /TASK_GRAPH_INVALID/,
+  )
+  const ctx = await ejecutarAdaptado('contexto_presupuesto', { maxInputTokens: 100 })
+  assert.ok(ctx.messages.length >= 1)
+  const sdk = await ejecutarAdaptado('verificador_sdk', {})
+  assert.ok(['PASS', 'INCONCLUSIVE', 'FAIL', 'BLOCKED'].includes(sdk.overall))
+  const ml = await ejecutarAdaptado('ml_gobernado', {})
+  assert.equal(ml.trabajo.status, 'DESIGNED')
+  assert.equal(ml.deriva.triggered, true)
+  assert.equal(ml.equidad.passed, true)
+})
+
+test('erasure GF256, JWT, catálogo API y HF Hub: recuperación, firma y descubrimiento', async () => {
+  const e = await ejecutarAdaptado('erasure', {})
+  assert.equal(e.integral, true)
+  assert.equal(e.shardsConservados, 6)
+  const j = await ejecutarAdaptado('jwt', {})
+  assert.equal(j.verificacion.ok, true)
+  assert.equal(j.tamperRechazado, true)
+  const c = await ejecutarAdaptado('catalogo_api', {})
+  assert.ok(c.total >= 22)
+  const h = await ejecutarAdaptado('hf_catalogo', {})
+  assert.equal(h.tareas, h.resumen.tasks)
+  assert.ok(h.referenciasVerificadas > 0)
+})
+
+test('registro de capacidades adaptadas: 25 entradas, sin duplicados y todos ejecutables', async () => {
+  assert.equal(ADAPTADOS.length, 25)
   assert.equal(new Set(ADAPTADOS.map((a) => a.id)).size, ADAPTADOS.length)
+  for (const a of ADAPTADOS) {
+    const resultado = await ejecutarAdaptado(a.id, {})
+    assert.ok(resultado && typeof resultado === 'object', a.id)
+  }
 })

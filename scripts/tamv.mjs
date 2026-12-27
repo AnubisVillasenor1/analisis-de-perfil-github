@@ -3,13 +3,13 @@
  * CLI funcional del núcleo TAMV.
  * Uso: node scripts/tamv.mjs <comando> [opciones]
  * Comandos: capacidades | verificar | topologia | contrato | gates | bookpi | reporte | aks | grillado | orx | corpus | hf | opencode
- *           adaptado | aegis | sql | gates500 | transparencia | rbac | abac | constitucion | territorio | soberania
+ *           adaptado | ejecutar | gh | egress | pii | erasure | jwt | verificador_sdk | grafo_tareas | hf_catalogo
  */
 import { existsSync, readFileSync, readdirSync, statSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
-import { diagnosticarEntorno, ejecutarCapacidad, redactarReporte, planificarAKS, preguntasGrillado, planAutoResearch, adaptadorHF, adaptadorOpenCode } from '../lib/nucleo/capacidades.mjs'
+import { diagnosticarEntorno, ejecutarCapacidad, redactarReporte, planificarAKS, preguntasGrillado, planAutoResearch, adaptadorHF, adaptadorGH, adaptadorOpenCode } from '../lib/nucleo/capacidades.mjs'
 import { crearContrato, validarContrato } from '../lib/nucleo/contratos.mjs'
 import { ejecutarCadenaCausal } from '../lib/nucleo/topologia.mjs'
 import { releaseGates } from '../lib/nucleo/gobernanza.mjs'
@@ -20,8 +20,10 @@ import { ADAPTADOS, ejecutarAdaptado, manifiesto } from '../lib/nucleo/corpus-ad
 const RAIZ = join(dirname(fileURLToPath(import.meta.url)), '..')
 const COMANDOS = [
   'capacidades', 'verificar', 'topologia', 'contrato', 'gates', 'bookpi', 'reporte', 'aks',
-  'grillado', 'orx', 'corpus', 'hf', 'opencode', 'adaptado', 'aegis', 'sql', 'gates500',
-  'transparencia', 'rbac', 'abac', 'constitucion', 'territorio', 'soberania', 'ayuda',
+  'grillado', 'orx', 'corpus', 'hf', 'gh', 'opencode', 'adaptado', 'ejecutar',
+  'aegis', 'sql', 'gates500', 'transparencia', 'rbac', 'abac', 'constitucion',
+  'territorio', 'soberania', 'egress', 'pii', 'erasure', 'jwt', 'verificador_sdk',
+  'grafo_tareas', 'contexto_presupuesto', 'ml_gobernado', 'catalogo_api', 'hf_catalogo', 'ayuda',
 ]
 
 function imprimir(datos) {
@@ -161,12 +163,23 @@ async function main() {
     case 'hf':
       imprimir(adaptadorHF(String(args.operacion || 'version')))
       return
+    case 'gh':
+      imprimir(adaptadorGH(String(args.operacion || 'version')))
+      return
     case 'opencode':
       imprimir(adaptadorOpenCode())
       return
     case 'adaptado': {
       const m = manifiesto()
       imprimir({ total: m.total, porCategoria: m.porCategoria, modulos: ADAPTADOS, aviso: m.aviso })
+      return
+    }
+    case 'ejecutar': {
+      const { accion: objetivo, json, ...resto } = args
+      let argumentosAccion = {}
+      if (json && json !== true) argumentosAccion = JSON.parse(String(json))
+      else if (Object.keys(resto).length) argumentosAccion = resto
+      imprimir(await ejecutarAdaptado(String(objetivo || 'manifiesto'), argumentosAccion))
       return
     }
     case 'aegis':
@@ -202,6 +215,36 @@ async function main() {
       return
     case 'soberania':
       imprimir(await ejecutarAdaptado('soberania_integridad', {}))
+      return
+    case 'egress':
+      imprimir(await ejecutarAdaptado('egress', { url: args.url, hosts: args.hosts ? String(args.hosts).split(',') : undefined }))
+      return
+    case 'pii':
+      imprimir(await ejecutarAdaptado('pii', { texto: args.texto }))
+      return
+    case 'erasure':
+      imprimir(await ejecutarAdaptado('erasure', { texto: args.texto }))
+      return
+    case 'jwt':
+      imprimir(await ejecutarAdaptado('jwt', {}))
+      return
+    case 'verificador_sdk':
+      imprimir(await ejecutarAdaptado('verificador_sdk', {}))
+      return
+    case 'grafo_tareas':
+      imprimir(await ejecutarAdaptado('grafo_tareas', {}))
+      return
+    case 'contexto_presupuesto':
+      imprimir(await ejecutarAdaptado('contexto_presupuesto', { maxInputTokens: Number(args.max || 1600) }))
+      return
+    case 'ml_gobernado':
+      imprimir(await ejecutarAdaptado('ml_gobernado', { tipo: args.tipo }))
+      return
+    case 'catalogo_api':
+      imprimir(await ejecutarAdaptado('catalogo_api', { dominio: args.dominio, limite: Number(args.limite || 12) }))
+      return
+    case 'hf_catalogo':
+      imprimir(await ejecutarAdaptado('hf_catalogo', { tarea: args.tarea }))
       return
     default:
       imprimir({ error: `Comando desconocido: ${comando}`, comandos: COMANDOS })

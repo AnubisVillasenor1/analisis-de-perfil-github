@@ -2,11 +2,11 @@
   "titularidad": "Edwin Oswaldo Castillo Trejo (Anubis Villaseñor)",
   "reglaEvidencia": "especificado != implementado != probado != en producción; copy local = M2, tests locales = M3",
   "aviso": "Código incorporado desde el corpus local con procedencia verificable. No se atribuyen despliegues productivos ni titularidad de terceros.",
-  "total": 48,
+  "total": 58,
   "porCategoria": {
     "python": 15,
     "sql": 18,
-    "typescript": 15
+    "typescript": 25
   },
   "archivos": [
     {
@@ -159,6 +159,107 @@
       "sha256Origen": "edb10e15903e0fc34120a846df0bc878e198e16624725a8dc9b1e76ac147a5b4",
       "sha256Destino": "3bc51dedd813706451d6ce0e92e3c6b63a07ff37733514e75da4655dd701611e",
       "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/security/egress-policy.ts",
+      "destino": "lib/corpus-adaptado/ts/egress-policy.ts",
+      "categoria": "typescript",
+      "descripcion": "Política de egress con allow-list y clasificación de direcciones",
+      "bytes": 17531,
+      "sha256Origen": "fc37a602ceaa6c66a2304651253680a0c7a1374ea5ae261d1603d5acc4e27c4d",
+      "sha256Destino": "3e394672dffaae621e23967c83f98f777fd0b66be8cb0dfca708fcc1ebb14b81",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/privacy/pii-redactor.ts",
+      "destino": "lib/corpus-adaptado/ts/pii-redactor.ts",
+      "categoria": "typescript",
+      "descripcion": "Detección y redacción de PII mexicana (CURP, RFC, CLABE, tarjeta)",
+      "bytes": 6405,
+      "sha256Origen": "847ed4080e8b0679f85cca1df38ae21c07cef3de158641eedd9e07b944818d29",
+      "sha256Destino": "13666ed9f029c84d6f8072a40e82ce04f79665545825ebec0d24addadaa2f682",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/governance/verifier.ts",
+      "destino": "lib/corpus-adaptado/ts/verifier.ts",
+      "categoria": "typescript",
+      "descripcion": "Verificador de aplicación del SDK con hallazgos",
+      "bytes": 6928,
+      "sha256Origen": "5d8b9800c26d0908abdf178211b8d77188ac82e1699a471281b48d07a2da32c5",
+      "sha256Destino": "03b1d339e4029b1d47192384e800dcb94b2e58cba54dc8724cd1fab98f834a65",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/pipeline/task-graph.ts",
+      "destino": "lib/corpus-adaptado/ts/task-graph.ts",
+      "categoria": "typescript",
+      "descripcion": "Grafo de tareas con validación DAG y ejecución acotada",
+      "bytes": 8055,
+      "sha256Origen": "8b531acec89f08f44c83ea5be805068545378d547e0e63c83d478ac1c21d2c13",
+      "sha256Destino": "d8a58f86031f8bfe8d4d5bed61f5bb96403273abc907f88c9ccc339bc3c73ba3",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/inference/context-budget.ts",
+      "destino": "lib/corpus-adaptado/ts/context-budget.ts",
+      "categoria": "typescript",
+      "descripcion": "Presupuesto de contexto y tokens",
+      "bytes": 14005,
+      "sha256Origen": "d1cb6d973bb75561953476564af1e17be4aaac3962d0473e5e773f7f55b51344",
+      "sha256Destino": "6c46e1b75bb0d47914179299c6cd8df79d4fa9586ea1a8195d8f6a1df17065d9",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/lib/lib/native-ml/governed-ml.ts",
+      "destino": "lib/corpus-adaptado/ts/governed-ml.ts",
+      "categoria": "typescript",
+      "descripcion": "Trabajos ML gobernados, deriva y equidad",
+      "bytes": 6953,
+      "sha256Origen": "39cd636856b1b117fd51c662d61084ce58a4105fede0a6666b3deef7546ed0d0",
+      "sha256Destino": "375527830c561665641ddf9e582b69ffdf26f57d0ca1cbdbead4627c552b8883",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/lib/lib/api-catalog.ts",
+      "destino": "lib/corpus-adaptado/ts/api-catalog.ts",
+      "categoria": "typescript",
+      "descripcion": "Catálogo de métodos API y estado de contrato",
+      "bytes": 8451,
+      "sha256Origen": "61d4d6b99f1f9a1ab01107fae848884b16b57d00bc960cc9ecca147e37bbe28e",
+      "sha256Destino": "481bf90a13fe3b935d32522e0b5488d61c7395b86b465935e1de5307fdf11833",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/terminus/erasure-code.ts",
+      "destino": "lib/corpus-adaptado/ts/erasure-code.ts",
+      "categoria": "typescript",
+      "descripcion": "Codificación de borrado GF256 6/9",
+      "bytes": 6868,
+      "sha256Origen": "ef0f6e120bd08818ddc9d8dd18137197a4269a0344c7d79824638c9488bcfc4a",
+      "sha256Destino": "ad7ae0c3a152e169b6291fef24b71755d4599f0e9da7834afc2848768600ca50",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/lib/lib/jwt-verifier.ts",
+      "destino": "lib/corpus-adaptado/ts/jwt-verifier.ts",
+      "categoria": "typescript",
+      "descripcion": "Firma y verificación JWT HS256/RS256",
+      "bytes": 7825,
+      "sha256Origen": "fb4ab128a11e86beeae572d3514d2bbde74b05c07e84427221da6f0b56f001c2",
+      "sha256Destino": "946c71a6dc2a215d74d27895dcf485be776040319dd626ea741c219067388022",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/hf-hub/catalog.ts",
+      "destino": "lib/corpus-adaptado/ts/hf-hub-catalog.ts",
+      "categoria": "typescript",
+      "descripcion": "Catálogo y referencias verificadas de Hugging Face Hub",
+      "bytes": 6063,
+      "sha256Origen": "22a7f7de2398a150f0b6b64c5ce398d4cfdcedecb1757bb314fbfb84172e0064",
+      "sha256Destino": "a27cecbcde2161a53c6272fb6bb832596721ddf188153f066988159290a6d7dd",
+      "estado": "M2-implementado-local",
+      "ajusteImport": "tipo CapabilityDomain local (sin dependencia externa)"
     },
     {
       "origen": "isabella-anubis/ige-omega/migrations/0001_create_memory.sql",

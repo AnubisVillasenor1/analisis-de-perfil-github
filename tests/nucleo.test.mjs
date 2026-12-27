@@ -13,7 +13,7 @@ import { ejecutarCadenaCausal, TOPOLOGIA } from '../lib/nucleo/topologia.mjs'
 import {
   COMPONENTES, diagnosticarEntorno, ejecutarCapacidad, redactarReporte,
   evaluarSkillCandidato, planificarAKS, preguntasGrillado, planAutoResearch,
-  planNavegacion, adaptadorHF,
+  planNavegacion, adaptadorHF, adaptadorGH, estaInstalado,
 } from '../lib/nucleo/capacidades.mjs'
 
 const CLAVE = 'clave-de-prueba-unitaria'
@@ -174,7 +174,7 @@ test('Topología causal: cadena completa y aviso de evidencia', async () => {
 
 test('Componentes y skills: registro, redacción, AKS, orx, find-skills y allow-list', () => {
   const diag = diagnosticarEntorno()
-  assert.equal(diag.total, 9)
+  assert.equal(diag.total, 10)
   assert.equal(diag.componentes.length, COMPONENTES.length)
   const rep = redactarReporte({ area: 'cli', sintoma: 'fallo', token: 'ghp_abcdef123456789' })
   assert.equal(rep.cuerpo.includes('[REDACTADO]'), true)
@@ -190,4 +190,21 @@ test('Componentes y skills: registro, redacción, AKS, orx, find-skills y allow-
   assert.equal(planNavegacion({ tabID: 'tab-1' }).tabIDRequerido, 'tab-1')
   assert.equal(ejecutarCapacidad('inexistente').ok, false)
   assert.equal(adaptadorHF('comando_peligroso').ok, false)
+  assert.equal(adaptadorGH('push --force').ok, false)
+})
+
+test('CLI reales hf/gh: ejecución allow-listada y rechazo de operaciones fuera de catálogo', () => {
+  if (estaInstalado('hf')) {
+    const r = adaptadorHF('version')
+    assert.equal(r.ok, true)
+    assert.match(r.stdout, /\d+\.\d+\.\d+/)
+  }
+  if (estaInstalado('gh')) {
+    const r = adaptadorGH('version')
+    assert.equal(r.ok, true)
+    assert.match(r.stdout, /gh version/)
+    const usuario = adaptadorGH('usuario')
+    assert.equal(usuario.ok, true)
+    assert.match(usuario.stdout.trim(), /AnubisVillasenor1/)
+  }
 })

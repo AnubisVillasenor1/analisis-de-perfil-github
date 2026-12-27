@@ -42,7 +42,7 @@ no se inventan esquemas, código interno ni despliegues.
 | `data/anubis.json` | API pública de GitHub del usuario `AnubisVillasenor1` | 2026-12-26 |
 | `data/inventario.json` | Inventario literal, especificación funcional y plan de unificación proporcionados por el titular | 2026-12-26 |
 | `data/local.json` | Inventario de 763 archivos y carpetas locales de soporte en `C:\Users\tamvo\Downloads` | 2026-12-26 |
-| `data/corpus-adaptado.json` | Manifiesto con procedencia y SHA-256 de 48 archivos funcionales incorporados del corpus local | 2026-12-26 |
+| `data/corpus-adaptado.json` | Manifiesto con procedencia y SHA-256 de 58 archivos funcionales incorporados del corpus local | 2026-12-26 |
 
 Regla editorial del hub: **especificado ≠ implementado ≠ probado ≠ en producción**.
 El nivel más alto que se atribuye es «probado local»; ninguna pieza se declara en producción.
@@ -51,7 +51,7 @@ Cuando un dato no aparece en la fuente se marca literalmente como `NO CONSTA EN 
 ## Núcleo funcional ejecutable
 
 El hub incorpora un núcleo propio (`lib/nucleo/*.mjs`) con estado efímero en memoria del proceso
-y 48 archivos reales del corpus local (`lib/corpus-adaptado/`), verificados por
+y 58 archivos reales del corpus local (`lib/corpus-adaptado/`), verificados por
 `data/corpus-adaptado.json` (origen, destino y SHA-256 de cada copia):
 
 - **Núcleo propio (10 módulos):** protocolo canónico y firma HMAC-SHA256; contratos MD-X4 con
@@ -61,12 +61,14 @@ y 48 archivos reales del corpus local (`lib/corpus-adaptado/`), verificados por
   grafo causal encadenado e integridad; `createPermitGovernance` y release gates; cadena causal
   Territorio → Isabella → MD-X4 → RDM-TOS → MSR/BookPI; adaptadores allow-list de herramientas
   y skills; y contrato de evidencia.
-- **Corpus adaptado (15 módulos ejecutables):** deployment gates fail-closed, matriz de 500 gates
+- **Corpus adaptado (25 módulos ejecutables):** deployment gates fail-closed, matriz de 500 gates
   evidence-gated, paquetes territoriales, SHA-256, Transparency Log RFC 9162 con pruebas de
   inclusión y consistencia, ledger encadenado SHA3-512, divulgación L0–L4, evaluación
   constitucional, RBAC, ABAC, payload canónico BlockPI, escala M0–M5, sobre PBKDF2-SHA384 +
-  HMAC-SHA384, pipeline Python AEGIS (allow-list `latam_aegis.run_pipeline`, 8 KB máximo) y
-  catálogo de 18 migraciones SQL en modo lectura.
+  HMAC-SHA384, pipeline Python AEGIS (allow-list `latam_aegis.run_pipeline`, 8 KB máximo),
+  catálogo de 18 migraciones SQL en modo lectura, política de egress, redacción de PII mexicana,
+  verificador Agent SDK, grafo DAG de tareas, presupuesto de contexto, ML gobernado, catálogo de
+  métodos API, codificación de borrado GF256 6/9, JWT HS256/RS256 y catálogo de Hugging Face Hub.
 
 La regla `especificado ≠ implementado ≠ probado ≠ en producción` se aplica también al código:
 los módulos adaptados acreditan **M2 implementado-local** y, con `pnpm test`, **M3 probado-local**.
@@ -80,10 +82,10 @@ de origen como metadato histórico, sin conferir titularidad a terceras personas
 - `components/` — cabecera, pie, escala de evidencia, constelación, exploradores, tabla de funciones, consola del núcleo
 - `lib/datos.ts`, `lib/tipos.ts`, `lib/unificacion.ts` — carga tipada, contratos y rúbrica documental
 - `lib/nucleo/` — módulos funcionales ejecutables y declaraciones `.d.mts`
-- `lib/corpus-adaptado/` — 15 TypeScript, 15 Python y 18 SQL incorporados con procedencia
+- `lib/corpus-adaptado/` — 25 TypeScript, 15 Python y 18 SQL incorporados con procedencia
 - `scripts/tamv.mjs` — CLI funcional (`pnpm tamv <comando>`)
 - `scripts/sincronizar-corpus.py` — regenera las copias y el manifiesto SHA-256
-- `tests/` — 20 pruebas `node --test` sobre el núcleo y el corpus adaptado
+- `tests/` — 24 pruebas `node --test` sobre el núcleo, CLI reales y el corpus adaptado
 - `data/` — los ocho conjuntos de datos unificados
 
 ## Desarrollo
@@ -96,12 +98,12 @@ pnpm dev
 | Comando | Qué hace |
 | --- | --- |
 | `pnpm typecheck` | `tsc --noEmit` |
-| `pnpm test` | 20 pruebas del núcleo y del corpus adaptado |
+| `pnpm test` | 24 pruebas del núcleo, allow-list reales y del corpus adaptado |
 | `pnpm build` | Compilación de producción de Next.js |
 | `pnpm verificar` | Auditoría de datasets y detección de mojibake |
 | `pnpm capacidades` | Diagnóstico de herramientas y allow-list |
 | `pnpm corpus:sync` | Re-sincroniza el corpus adaptado y su manifiesto |
-| `pnpm tamv <comando>` | CLI: `ayuda`, `topologia`, `contrato`, `gates`, `adaptado`, `aegis`, `sql`, `gates500`, `transparencia`, `rbac`, `abac`, `constitucion`, `territorio`, `soberania`, `capacidades`, `verificar`, `reporte`, `aks`, `orx`, `grillado`, `corpus`, `hf`, `opencode` |
+| `pnpm tamv <comando>` | CLI: `ayuda`, `topologia`, `contrato`, `gates`, `adaptado`, `ejecutar`, `aegis`, `sql`, `gates500`, `transparencia`, `rbac`, `abac`, `constitucion`, `territorio`, `soberania`, `egress`, `pii`, `erasure`, `jwt`, `verificador_sdk`, `grafo_tareas`, `contexto_presupuesto`, `ml_gobernado`, `catalogo_api`, `hf_catalogo`, `capacidades`, `verificar`, `reporte`, `aks`, `orx`, `grillado`, `corpus`, `hf`, `gh`, `opencode` |
 
 ## Notas
 

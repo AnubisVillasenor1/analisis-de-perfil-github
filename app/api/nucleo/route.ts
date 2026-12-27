@@ -3,7 +3,7 @@ import { AVISO_EVIDENCIA, CONTRATO_EVIDENCIA, NO_CONSTA, TITULARIDAD } from '@/l
 import { instantanea } from '@/lib/nucleo/estado.mjs'
 import { TOPOLOGIA } from '@/lib/nucleo/topologia.mjs'
 import { COMPONENTES } from '@/lib/nucleo/capacidades.mjs'
-import { ADAPTADOS } from '@/lib/nucleo/corpus-adaptado.mjs'
+import { ADAPTADOS, manifiesto } from '@/lib/nucleo/corpus-adaptado.mjs'
 
 export const dynamic = 'force-dynamic'
 
@@ -26,7 +26,7 @@ export async function GET() {
       { id: 'capacidades', spec: 'Tools y skills', functions: COMPONENTES.map((c) => c.id) },
       { id: 'estado', spec: 'Memoria efímera', functions: ['instantanea', 'reiniciar'] },
       { id: 'evidencia', spec: 'Rule of evidence', functions: ['evaluar_afirmacion', 'declarar'] },
-      { id: 'adaptado', spec: 'Corpus local funcional (48 archivos)', functions: ADAPTADOS.map((a) => a.id) },
+      { id: 'adaptado', spec: `Corpus local funcional (${manifiesto().total} archivos)`, functions: ADAPTADOS.map((a) => a.id) },
     ],
     estadoActual: instantanea(),
     uso: 'GET /api/nucleo/[modulo] para consultar; POST /api/nucleo/[modulo] con { "accion": "..." } para ejecutar.',

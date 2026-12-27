@@ -24,6 +24,8 @@ const ACCIONES: Accion[] = [
   { id: 'gobernanza:gates', modulo: 'gobernanza', etiqueta: 'Release gates', descripcion: 'Bloqueo de publicación sin evidencia', ejemplo: '{}' },
   { id: 'gobernanza:permiso', modulo: 'gobernanza', etiqueta: 'Evaluar permiso', descripcion: 'Comodín y auditoría', ejemplo: '{"rol":"auditor","accion":"expedientes:leer","recurso":"rdm-tos:Real del Monte"}' },
   { id: 'capacidades:diagnostico', modulo: 'capacidades', etiqueta: 'Diagnóstico de herramientas', descripcion: 'Detecta binarios disponibles y allow-list', ejemplo: '{}' },
+  { id: 'capacidades:hf', modulo: 'capacidades', etiqueta: 'Hugging Face CLI real', descripcion: 'Ejecuta hf allow-listado (version, whoami, modelos…)', ejemplo: '{"operacion":"version"}' },
+  { id: 'capacidades:gh', modulo: 'capacidades', etiqueta: 'GitHub CLI real', descripcion: 'Ejecuta gh allow-listado de solo lectura', ejemplo: '{"operacion":"usuario"}' },
   { id: 'capacidades:aks', modulo: 'capacidades', etiqueta: 'Plan AKS / AI Runway', descripcion: 'Verificación de clúster y GPU sin despliegue', ejemplo: '{}' },
   { id: 'capacidades:orx', modulo: 'capacidades', etiqueta: 'Plan AutoResearch', descripcion: 'Diseño de experimento sin ejecución remota', ejemplo: '{"gpuDisponible":0}' },
   { id: 'capacidades:reporte', modulo: 'capacidades', etiqueta: 'Redactar reporte', descripcion: 'Plantilla reproducible de incidentes', ejemplo: '{"area":"nucleo","sintoma":"verificación local"}' },
@@ -39,6 +41,16 @@ const ACCIONES: Accion[] = [
   { id: 'adaptado:soberania_integridad', modulo: 'adaptado', etiqueta: 'Sobre de integridad', descripcion: 'PBKDF2-SHA384 + HMAC-SHA384', ejemplo: '{}' },
   { id: 'adaptado:aegis', modulo: 'adaptado', etiqueta: 'Motor AEGIS Python', descripcion: 'Pipeline real allow-listado, entrada acotada', ejemplo: '{"event_id":"evt-consola-0001","event_type":"api_request","actor":"edwin","source":"consola","action":"leer","resource_class":"expediente"}' },
   { id: 'adaptado:sql', modulo: 'adaptado', etiqueta: 'Catálogo SQL', descripcion: '18 migraciones reales en modo lectura', ejemplo: '{"limite":10}' },
+  { id: 'adaptado:egress', modulo: 'adaptado', etiqueta: 'Política de egress', descripcion: 'Allow-list HTTPS y bloqueo de red privada', ejemplo: '{"url":"https://huggingface.co/api/models"}' },
+  { id: 'adaptado:pii', modulo: 'adaptado', etiqueta: 'Redacción de PII', descripcion: 'CURP, RFC y CLABE con dígito verificador', ejemplo: '{"texto":"Entrega de expediente con RFC GOCR800101AB1"}' },
+  { id: 'adaptado:verificador_sdk', modulo: 'adaptado', etiqueta: 'Verificador Agent SDK', descripcion: 'Hallazgos PASS / INCONCLUSIVE / FAIL', ejemplo: '{}' },
+  { id: 'adaptado:grafo_tareas', modulo: 'adaptado', etiqueta: 'Grafo DAG de tareas', descripcion: 'Orden topológico y rechazo de ciclos', ejemplo: '{}' },
+  { id: 'adaptado:contexto_presupuesto', modulo: 'adaptado', etiqueta: 'Presupuesto de contexto', descripcion: 'Estimación y compresión de conversación', ejemplo: '{"maxInputTokens":600}' },
+  { id: 'adaptado:ml_gobernado', modulo: 'adaptado', etiqueta: 'ML gobernado', descripcion: 'Controles, deriva y equidad', ejemplo: '{"tipo":"supervised"}' },
+  { id: 'adaptado:catalogo_api', modulo: 'adaptado', etiqueta: 'Catálogo de métodos API', descripcion: '22 métodos documentados por dominio', ejemplo: '{"limite":8}' },
+  { id: 'adaptado:erasure', modulo: 'adaptado', etiqueta: 'Codificación GF256 6/9', descripcion: 'Recuperación con 3 fragmentos perdidos', ejemplo: '{"texto":"TAMV · recuperación verificable"}' },
+  { id: 'adaptado:jwt', modulo: 'adaptado', etiqueta: 'JWT HS256', descripcion: 'Firma, verificación y rechazo de alteración', ejemplo: '{}' },
+  { id: 'adaptado:hf_catalogo', modulo: 'adaptado', etiqueta: 'Catálogo Hugging Face', descripcion: 'Tareas y referencias verificadas sin descargas', ejemplo: '{"tarea":"text-generation"}' },
 ]
 
 const GRUPOS = ['Todos', 'Núcleo TAMV', 'Corpus adaptado']
@@ -250,7 +262,7 @@ export function NucleoConsola() {
             <div className="border border-linea bg-panel p-4">
               <h3 className="rotulo">Código real adaptado ({archivos.length})</h3>
               <p className="mt-2 text-[12px] leading-relaxed text-muted-foreground">
-                15 módulos TypeScript, 18 migraciones SQL y 15 archivos del motor Python AEGIS,
+                25 módulos TypeScript, 18 migraciones SQL y 15 archivos del motor Python AEGIS,
                 incorporados con procedencia y SHA-256 verificable.
               </p>
               <div className="mt-3 max-h-40 space-y-1 overflow-auto">

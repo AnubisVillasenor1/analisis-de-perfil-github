@@ -8,7 +8,7 @@ export const dynamic = 'force-dynamic'
 export const metadata: Metadata = {
   title: 'Núcleo ejecutable',
   description:
-    'Consola funcional del núcleo TAMV: contratos MD-X4, federación, RDM-TOS, ISA-API, MSR/BookPI, gobernanza y 47 archivos de código real adaptados del corpus local.',
+    'Consola funcional del núcleo TAMV: contratos MD-X4, federación, RDM-TOS, ISA-API, MSR/BookPI, gobernanza y 58 archivos de código real adaptados del corpus local.',
 }
 
 export default function NucleoPage() {

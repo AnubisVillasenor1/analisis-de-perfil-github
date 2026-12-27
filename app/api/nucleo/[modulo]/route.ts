@@ -11,7 +11,7 @@ import { ejecutarCadenaCausal, TOPOLOGIA } from '@/lib/nucleo/topologia.mjs'
 import {
   COMPONENTES, diagnosticarEntorno, ejecutarCapacidad, redactarReporte,
   evaluarSkillCandidato, planificarAKS, preguntasGrillado, planAutoResearch,
-  planNavegacion, adaptadorHF, adaptadorOpenCode, registrarCapacidad,
+  planNavegacion, adaptadorHF, adaptadorGH, adaptadorOpenCode, registrarCapacidad,
 } from '@/lib/nucleo/capacidades.mjs'
 import { ADAPTADOS, manifiesto, ejecutarAdaptado } from '@/lib/nucleo/corpus-adaptado.mjs'
 
@@ -207,6 +207,7 @@ export async function POST(req: Request, ctx: Ctx) {
           orx: () => planAutoResearch(args),
           navegacion: () => planNavegacion(args),
           hf: () => adaptadorHF(args.operacion || 'version'),
+          gh: () => adaptadorGH(args.operacion || 'version'),
           opencode: () => adaptadorOpenCode(args.operacion || 'version'),
           registrar: () => registrarCapacidad(args),
         }

@@ -31,6 +31,16 @@ TS = [
     ("isabella-anubis/src/lib/lib/bookpi/types.ts", "ts/lib-bookpi-types.ts", "Tipos canónicos BlockPI"),
     ("tamv-creator-intelligence-skill/core/governance/contracts.ts", "ts/governance-contracts.ts", "Contratos de madurez y evidencia TAMV"),
     ("_zip-tci/tamv-creator-intelligence-main/tamv-pack/core/tamv-sovereign-core.ts", "ts/sovereign-core.ts", "Sobre PBKDF2-SHA384 + HMAC-SHA384"),
+    ("isabella-anubis/src/security/egress-policy.ts", "ts/egress-policy.ts", "Política de egress con allow-list y clasificación de direcciones"),
+    ("isabella-anubis/src/privacy/pii-redactor.ts", "ts/pii-redactor.ts", "Detección y redacción de PII mexicana (CURP, RFC, CLABE, tarjeta)"),
+    ("isabella-anubis/src/governance/verifier.ts", "ts/verifier.ts", "Verificador de aplicación del SDK con hallazgos"),
+    ("isabella-anubis/src/pipeline/task-graph.ts", "ts/task-graph.ts", "Grafo de tareas con validación DAG y ejecución acotada"),
+    ("isabella-anubis/src/inference/context-budget.ts", "ts/context-budget.ts", "Presupuesto de contexto y tokens"),
+    ("isabella-anubis/src/lib/lib/native-ml/governed-ml.ts", "ts/governed-ml.ts", "Trabajos ML gobernados, deriva y equidad"),
+    ("isabella-anubis/src/lib/lib/api-catalog.ts", "ts/api-catalog.ts", "Catálogo de métodos API y estado de contrato"),
+    ("isabella-anubis/src/terminus/erasure-code.ts", "ts/erasure-code.ts", "Codificación de borrado GF256 6/9"),
+    ("isabella-anubis/src/lib/lib/jwt-verifier.ts", "ts/jwt-verifier.ts", "Firma y verificación JWT HS256/RS256"),
+    ("isabella-anubis/src/hf-hub/catalog.ts", "ts/hf-hub-catalog.ts", "Catálogo y referencias verificadas de Hugging Face Hub"),
 ]
 
 SQL_DIRS = [
@@ -88,6 +98,14 @@ def main() -> None:
             destino.write_text(t, encoding="utf-8")
             reg["sha256Destino"] = sha256(destino.read_bytes())
             reg["ajusteImport"] = "./types -> ./lib-bookpi-types"
+        if dst == "ts/hf-hub-catalog.ts":
+            t = destino.read_text(encoding="utf-8").replace(
+                "import type { CapabilityDomain } from '../capabilities';",
+                "type CapabilityDomain = string;",
+            )
+            destino.write_text(t, encoding="utf-8")
+            reg["sha256Destino"] = sha256(destino.read_bytes())
+            reg["ajusteImport"] = "tipo CapabilityDomain local (sin dependencia externa)"
         registros.append(reg)
 
     for carpeta in SQL_DIRS:

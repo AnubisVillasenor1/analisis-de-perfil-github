@@ -10,5 +10,6 @@ export function preguntasGrillado(afirmacion: string): Record<string, any>
 export function planAutoResearch(args?: any): Record<string, any>
 export function planNavegacion(args?: any): Record<string, any>
 export function adaptadorHF(operacion?: string): Record<string, any>
+export function adaptadorGH(operacion?: string): Record<string, any>
 export function adaptadorOpenCode(operacion?: string): Record<string, any>
 export function registrarCapacidad(args: any): Record<string, any>
