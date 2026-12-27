@@ -83,7 +83,7 @@ export default function EcosistemaPage() {
         <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
           <div className="grid gap-8 border border-linea bg-panel p-8 md:grid-cols-[1fr_1fr] md:gap-12">
             <div>
-              <p className="rotulo">Perfil de investigación asociado</p>
+              <p className="rotulo">Titular exclusivo y fundador</p>
               <h2 className="mt-4 text-2xl font-semibold tracking-tight">{fundador.nombre}</h2>
               <p className="mt-1 text-sm text-teal">
                 {fundador.rol} · {fundador.afiliacion}

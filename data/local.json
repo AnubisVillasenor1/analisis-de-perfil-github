@@ -1,0 +1,6185 @@
+{
+  "base": "C:\\Users\\tamvo\\Downloads",
+  "count": 763,
+  "byExt": {
+    "<dir>": 31,
+    ".pdf": 79,
+    ".m4a": 6,
+    ".jpg": 86,
+    ".mp3": 17,
+    ".md": 59,
+    ".patch": 6,
+    ".sql": 3,
+    ".jpeg": 9,
+    ".mp4": 36,
+    ".pyc": 27,
+    ".zip": 58,
+    ".txt": 27,
+    ".py": 47,
+    ".docx": 68,
+    ".webp": 13,
+    ".png": 51,
+    ".mov": 1,
+    ".woff2": 2,
+    ".json": 23,
+    ".html": 17,
+    ".bib": 11,
+    ".csv": 6,
+    ".ris": 7,
+    ".download": 2,
+    "<none>": 9,
+    ".lnk": 2,
+    ".ini": 1,
+    ".yml": 3,
+    ".xml": 4,
+    ".ts": 20,
+    ".mjs": 4,
+    ".wav": 1,
+    ".tsx": 2,
+    ".exe": 5,
+    ".tex": 1,
+    ".c": 5,
+    ".h": 2,
+    ".pptx": 1,
+    ".toml": 1,
+    ".pkl": 1,
+    ".avif": 2,
+    ".sha256": 3,
+    ".bundle": 1,
+    ".crdownload": 1,
+    ".apk": 1,
+    ".srt": 1
+  },
+  "items": [
+    {
+      "name": ".qoder-office-docx-locks",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 0,
+      "mtime": 1795830003.9106176,
+      "categoria": "Carpeta"
+    },
+    {
+      "name": "_audit-tci",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 409214202,
+      "mtime": 1794875898.8050816,
+      "categoria": "Trabajo/soporte"
+    },
+    {
+      "name": "_local-text",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 182557,
+      "mtime": 1794606312.280087,
+      "categoria": "Trabajo/soporte"
+    },
+    {
+      "name": "_zip-tci",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 731099,
+      "mtime": 1794606219.369435,
+      "categoria": "Trabajo/soporte"
+    },
+    {
+      "name": "AEGIS-VAULT-PROPUESTA",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 462432,
+      "mtime": 1795061707.435328,
+      "categoria": "Carpeta"
+    },
+    {
+      "name": "analisis-de-perfil-github",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 674086,
+      "mtime": 1798322376.3363504,
+      "categoria": "Hub de unificación"
+    },
+    {
+      "name": "background",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 645718126,
+      "mtime": 1793979141.4875202,
+      "categoria": "Carpeta"
+    },
+    {
+      "name": "compilacion-isabella",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 39763016,
+      "mtime": 1798102209.5624862,
+      "categoria": "Proyecto Isabella"
+    },
+    {
+      "name": "desarrollo-tamv-online-network",
+      "kind": "dir",
+      "ext": "",
+      "bytes": -1,
+      "mtime": 1798103034.663263,
+      "categoria": "Proyecto TAMV"
+    },
+    {
+      "name": "Edwin Oswaldo Castillo Trejo (@tamvonline) · AI Lounge_files",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 4494992,
+      "mtime": 1795159056.995318,
+      "categoria": "Proyecto TAMV"
+    },
+    {
+      "name": "Facebook_files",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 45589511,
+      "mtime": 1796979403.6760154,
+      "categoria": "Carpeta"
+    },
+    {
+      "name": "Generar imagen evolutiva_files",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 4078758,
+      "mtime": 1794217352.2955213,
+      "categoria": "Carpeta"
+    },
+    {
+      "name": "isabella-anubis",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 1619934353,
+      "mtime": 1794479313.6385708,
+      "categoria": "Proyecto Isabella"
+    },
+    {
+      "name": "isabella-audit",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 109175363,
+      "mtime": 1794230526.454386,
+      "categoria": "Proyecto Isabella"
+    },
+    {
+      "name": "isabella-gov-evolution",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 26189,
+      "mtime": 1795512088.4333146,
+      "categoria": "Proyecto Isabella"
+    },
+    {
+      "name": "isabella-oso",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 1648259772,
+      "mtime": 1797846090.299957,
+      "categoria": "Proyecto Isabella"
+    },
+    {
+      "name": "isabella-terminus-v6",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 1562107727,
+      "mtime": 1797492838.439039,
+      "categoria": "Proyecto Isabella"
+    },
+    {
+      "name": "isabella-wip-backup-2026-11-12",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 411622,
+      "mtime": 1794478391.6083124,
+      "categoria": "Proyecto Isabella"
+    },
+    {
+      "name": "rdm digital",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 115166246,
+      "mtime": 1786647933.7004387,
+      "categoria": "Proyecto TAMV"
+    },
+    {
+      "name": "respaldo-tamv-online-network",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 2216506,
+      "mtime": 1793789414.4172523,
+      "categoria": "Proyecto TAMV"
+    },
+    {
+      "name": "tamv-ahp",
+      "kind": "dir",
+      "ext": "",
+      "bytes": -1,
+      "mtime": 1797567418.4106367,
+      "categoria": "Proyecto TAMV"
+    },
+    {
+      "name": "tamv-creator-intelligence",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 433045644,
+      "mtime": 1797398410.464558,
+      "categoria": "Proyecto TAMV"
+    },
+    {
+      "name": "tamv-creator-intelligence-skill",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 108450,
+      "mtime": 1794802763.0245464,
+      "categoria": "Proyecto TAMV"
+    },
+    {
+      "name": "tamv-debt-reduction",
+      "kind": "dir",
+      "ext": "",
+      "bytes": -1,
+      "mtime": 1798003669.57635,
+      "categoria": "Proyecto TAMV"
+    },
+    {
+      "name": "tamv-fed-registry",
+      "kind": "dir",
+      "ext": "",
+      "bytes": -1,
+      "mtime": 1797570121.7393215,
+      "categoria": "Proyecto TAMV"
+    },
+    {
+      "name": "tamv-main-audit",
+      "kind": "dir",
+      "ext": "",
+      "bytes": -1,
+      "mtime": 1797561712.6246915,
+      "categoria": "Proyecto TAMV"
+    },
+    {
+      "name": "tamv-onex-native",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 17846,
+      "mtime": 1795511824.9928372,
+      "categoria": "Proyecto TAMV"
+    },
+    {
+      "name": "tamv-recovery",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 8579,
+      "mtime": 1795458041.0528283,
+      "categoria": "Proyecto TAMV"
+    },
+    {
+      "name": "tamvonline-weboficial-com",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 3876139875,
+      "mtime": 1793969790.171853,
+      "categoria": "Proyecto TAMV"
+    },
+    {
+      "name": "ugc-con-estilo",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 2123985,
+      "mtime": 1796585208.7993493,
+      "categoria": "Proyecto TAMV"
+    },
+    {
+      "name": "xclusive-by-TAMV-Online-main",
+      "kind": "dir",
+      "ext": "",
+      "bytes": 15377371,
+      "mtime": 1794876592.5779972,
+      "categoria": "Proyecto TAMV"
+    },
+    {
+      "name": "$μ$Smith An Agentic Factory for the Fastest Specialized LLM Serving Engines.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 888606,
+      "mtime": 1796916492.663659,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "(Audio) 20261206_21_23_54_230.m4a",
+      "kind": "file",
+      "ext": ".m4a",
+      "bytes": 13806344,
+      "mtime": 1796614938.9267304,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "-4916174246410037955_121.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 102414,
+      "mtime": 1797953769.102795,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "-4916174246410037960_120.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 39102,
+      "mtime": 1797953752.6080792,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "-4929678224884083509_121.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 107177,
+      "mtime": 1794493558.621436,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "-4940921375523187944_120.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 45877,
+      "mtime": 1794740148.023205,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "-4943044575426096196_121.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 84569,
+      "mtime": 1794931249.481537,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "-4965488008635722985_121.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 85718,
+      "mtime": 1794930840.075604,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "-4988271311197416242_120.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 82724,
+      "mtime": 1795496228.0459268,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "-4990455233347955852_120.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 70803,
+      "mtime": 1794544141.0320072,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "-5150372130091805821_120 (1).jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 74871,
+      "mtime": 1794628059.2004468,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "-5183822400544943287_121.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 90816,
+      "mtime": 1794739488.3052275,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "0.mp3",
+      "kind": "file",
+      "ext": ".mp3",
+      "bytes": 8707874,
+      "mtime": 1797484152.2810686,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "00-INDICE.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 2390,
+      "mtime": 1798121236.920063,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "0001-feat-hcu-add-HCU-core-pipeline-spec-claims-linter-AP.patch",
+      "kind": "file",
+      "ext": ".patch",
+      "bytes": 244657,
+      "mtime": 1795145202.306816,
+      "categoria": "Parche / diff"
+    },
+    {
+      "name": "0001-feat-im-genes-de-marca-y-audios-de-gu-a-descripci-n- (1).patch",
+      "kind": "file",
+      "ext": ".patch",
+      "bytes": 1696251,
+      "mtime": 1797827032.1363742,
+      "categoria": "Parche / diff"
+    },
+    {
+      "name": "0001-feat-im-genes-de-marca-y-audios-de-gu-a-descripci-n-.patch",
+      "kind": "file",
+      "ext": ".patch",
+      "bytes": 1696251,
+      "mtime": 1797664083.5457525,
+      "categoria": "Parche / diff"
+    },
+    {
+      "name": "0029_msr_v2_definitivo.sql",
+      "kind": "file",
+      "ext": ".sql",
+      "bytes": 9347,
+      "mtime": 1797133989.5181682,
+      "categoria": "Base de datos (SQL)"
+    },
+    {
+      "name": "0030_msr_v2_federated_quorum.sql",
+      "kind": "file",
+      "ext": ".sql",
+      "bytes": 6005,
+      "mtime": 1797133208.199968,
+      "categoria": "Base de datos (SQL)"
+    },
+    {
+      "name": "01-CONCEPTUAL-FILOSOFICO.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 6343,
+      "mtime": 1798121229.864244,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "01_ONTOLOGIA_TERRITORIO_Y_ARQUITECTURA_HEPTAFEDERADA.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 28790,
+      "mtime": 1796371010.8419285,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "02-PROTOCOLO.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 6280,
+      "mtime": 1798121123.7505171,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "02_GOBERNANZA_DETERMINISTA_LATAMV_Y_CROWN.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 13484,
+      "mtime": 1796371015.422814,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "03-ARQUITECTURA.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 4310,
+      "mtime": 1798121205.3588407,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "03_MOTOR_COGNITIVO_ISABELLA_AI_Y_IKES.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 9522,
+      "mtime": 1796371024.8146062,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "04-API.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 2433,
+      "mtime": 1798121135.4677331,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "04052022163542720184_20230524185234.jpeg",
+      "kind": "file",
+      "ext": ".jpeg",
+      "bytes": 137736,
+      "mtime": 1798313371.0982032,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "04_CRIPTOGRAFIA_TRAZABILIDAD_TPVA_Y_BOOKPI.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 8364,
+      "mtime": 1796371029.9728446,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "05-FORMATOS-JSON.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 8928,
+      "mtime": 1798121178.09542,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "05_ACCESIBILIDAD_TAMV_PDS_Y_RESILIENCIA_ECOSISTEMICA.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 9798,
+      "mtime": 1796371036.9232311,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "06-INTEGRACION-TAMV.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 4214,
+      "mtime": 1798121142.5985374,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "06_INDICE_MAESTRO_REGISTROS_DOI_Y_COMPENDIO_BIBLIOGRAFICO.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 10217,
+      "mtime": 1796371048.2384164,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "07-SEGURIDAD.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 2504,
+      "mtime": 1798121149.9013343,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "08-PRUEBAS.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 1477,
+      "mtime": 1798121159.9600894,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "09-HOJA-DE-RUTA.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 1177,
+      "mtime": 1798121166.5887728,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "0b7876d5-d6d7-4f75-8d0b-f5d34c908b93.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 322853,
+      "mtime": 1796092863.3257601,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "0c6c32c8-947b-4f6a-b884-a7e7f1964346.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 1075118,
+      "mtime": 1796092882.8697739,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "1.mp3",
+      "kind": "file",
+      "ext": ".mp3",
+      "bytes": 8904002,
+      "mtime": 1797484200.7490761,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "107264-678173498_medium.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 1383036,
+      "mtime": 1797925908.556037,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "1114.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 178119134,
+      "mtime": 1794683911.9948134,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "1115.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 476737364,
+      "mtime": 1794814165.5353496,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "1118.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 64733360,
+      "mtime": 1795042756.120134,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "1126.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 298765650,
+      "mtime": 1795751887.9764028,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "1129 (1).mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 227213612,
+      "mtime": 1795994804.5263388,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "1129.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 29863818,
+      "mtime": 1795991378.0988183,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "1214.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 387919155,
+      "mtime": 1797307667.1087637,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "1215.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 341503079,
+      "mtime": 1797358743.1391408,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "12__init__.cpython-312.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 149,
+      "mtime": 1795511652.1537905,
+      "categoria": "Otro"
+    },
+    {
+      "name": "12crypto.cpython-312.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 2714,
+      "mtime": 1795511617.2620287,
+      "categoria": "Otro"
+    },
+    {
+      "name": "12events.cpython-312.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 6142,
+      "mtime": 1795511627.4704497,
+      "categoria": "Otro"
+    },
+    {
+      "name": "12recovery.cpython-312.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 7215,
+      "mtime": 1795511640.8727236,
+      "categoria": "Otro"
+    },
+    {
+      "name": "12tamv-onex-native.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 7920,
+      "mtime": 1795511551.0963504,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "12TEST_RESULTS.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 854,
+      "mtime": 1795511586.0798135,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "12test_tamv_onex.cpython-312.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 8260,
+      "mtime": 1795511660.2065458,
+      "categoria": "Otro"
+    },
+    {
+      "name": "13tamv-onex-native.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 7920,
+      "mtime": 1795511677.1200423,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "13TEST_RESULTS.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 854,
+      "mtime": 1795511688.524023,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "13test_tamv_onex.cpython-312.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 8260,
+      "mtime": 1795511718.8241944,
+      "categoria": "Otro"
+    },
+    {
+      "name": "13test_tamv_onex.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 3475,
+      "mtime": 1795511705.3830779,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "14af1267-f3de-4b21-bdfb-9bdb21c4258f.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 289243,
+      "mtime": 1796092894.8051114,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "14tamv-onex-native.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 7920,
+      "mtime": 1795511735.2888646,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "14TEST_RESULTS.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 854,
+      "mtime": 1795511749.327255,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "14test_tamv_onex.cpython-312.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 8260,
+      "mtime": 1795511781.8460557,
+      "categoria": "Otro"
+    },
+    {
+      "name": "14test_tamv_onex.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 3475,
+      "mtime": 1795511763.4098225,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "15__init__.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 22,
+      "mtime": 1795511894.4864311,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "15crypto.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 1167,
+      "mtime": 1795511947.635153,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "15data.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 1438,
+      "mtime": 1795511956.4816098,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "15events.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 3095,
+      "mtime": 1795511968.4274755,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "15forum.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 1354,
+      "mtime": 1795511977.2208686,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "15incidents.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 2497,
+      "mtime": 1795511986.809098,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "15interop.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 940,
+      "mtime": 1795512002.606277,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "15README.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 18475,
+      "mtime": 1795511840.809965,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "15standards.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 1329,
+      "mtime": 1795512011.5772762,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "15test_gov.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 2648,
+      "mtime": 1795512021.6179383,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "15TEST_RESULTS.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 641,
+      "mtime": 1795511849.705548,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "171558-845611823_medium.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 10694749,
+      "mtime": 1797235514.6249228,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "17158458431796954083.webp",
+      "kind": "file",
+      "ext": ".webp",
+      "bytes": 10590,
+      "mtime": 1796623116.2381482,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "17235-280035997_medium.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 4959291,
+      "mtime": 1797234825.921604,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "176896-856259089_medium.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 22929428,
+      "mtime": 1797234664.6970205,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "177217-857004279_medium.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 8854608,
+      "mtime": 1797234659.7119713,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "1README.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 12939,
+      "mtime": 1796527170.8989713,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "1requirements.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 27,
+      "mtime": 1796527187.270503,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "20261126_20_57_54_583.mp3",
+      "kind": "file",
+      "ext": ".mp3",
+      "bytes": 4383689,
+      "mtime": 1795750424.411105,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "20261206_18_54_09_926.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 45012350,
+      "mtime": 1796605101.507431,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "20c54c9a-d516-4797-86d5-1ddcc650b660.webp",
+      "kind": "file",
+      "ext": ".webp",
+      "bytes": 235800,
+      "mtime": 1795602555.6712627,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "28a30a6e-575b-48a4-81a9-4db96c8070ee.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2648055,
+      "mtime": 1796455873.1496787,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "2b17efc1-9822-4310-b9fb-9b3aa027ea62.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 1035782,
+      "mtime": 1796092561.1367116,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "2ce1b31d-9f2d-415e-bb1d-ce7ff3a228ea.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 404058,
+      "mtime": 1796092888.8848965,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "332264_medium.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 3915846,
+      "mtime": 1797235343.051236,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "359172.mov",
+      "kind": "file",
+      "ext": ".mov",
+      "bytes": 12041969,
+      "mtime": 1797923778.3578382,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "3d6613e6-530a-4212-8e1f-9cb11926fa6d.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2521920,
+      "mtime": 1796455799.712293,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "40797-426939500_medium.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 13077611,
+      "mtime": 1797925660.4519916,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "42852a9d-96b5-462d-9b1d-164f1f0361f2.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 3325110,
+      "mtime": 1796455882.8079412,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "490293620_4851377208420946_9162258111814359330_n.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 71288,
+      "mtime": 1796598884.6878679,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "4d3d1444-f38b-4cd9-87a7-173d9ac2043e.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 346720,
+      "mtime": 1797956065.496472,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "5855f0b1-302b-42f9-841d-2000885a188a.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 57135,
+      "mtime": 1796086192.9953413,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "586e57b3d60ee73a-s.p.woff2",
+      "kind": "file",
+      "ext": ".woff2",
+      "bytes": 48260,
+      "mtime": 1798308300.7468534,
+      "categoria": "Otro"
+    },
+    {
+      "name": "62cae2c0-5640-4c48-bf3b-4ac47f813165.webp",
+      "kind": "file",
+      "ext": ".webp",
+      "bytes": 268346,
+      "mtime": 1795602528.7426693,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "669e0e55-5cba-4bfc-b3f1-b86d9be00ff3.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 362377,
+      "mtime": 1796092876.732573,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "754307007_122093382585414264_5046662048824482160_n.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 151280,
+      "mtime": 1796598918.5733993,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "7f0f2581_vercel-0.49.1.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 1178135,
+      "mtime": 1796097324.7350373,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "7f739e8a-b574-49fc-b649-1a252317ed47.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 336916,
+      "mtime": 1797956081.9492195,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "7fc5043f-6c3b-4e6c-94e9-eb91d17e8c9a.webp",
+      "kind": "file",
+      "ext": ".webp",
+      "bytes": 308932,
+      "mtime": 1798094464.7264223,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "809fea15-d642-4e86-95e9-0822a0c352ba.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 64303,
+      "mtime": 1797953859.5566082,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "831aff1f-e702-40dd-ac75-039d760efef8 (1).png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 3577374,
+      "mtime": 1797897464.1240914,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "831aff1f-e702-40dd-ac75-039d760efef8.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 3577374,
+      "mtime": 1797482365.4225066,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "85429-588675545_medium.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 2360372,
+      "mtime": 1797925803.3607974,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "864002785_29306165462334532_5347671870937562173_n.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 147244,
+      "mtime": 1794570915.6714292,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "894058804_1486993463340120_3260719391249199764_n.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 225850,
+      "mtime": 1794523144.156297,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "894974325_993331979878550_2123111554135338035_n.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 170592,
+      "mtime": 1794523486.8743253,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "898370453_122114338611330705_6502809101528477922_n.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 18779,
+      "mtime": 1794721485.7095737,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "8e04b070-ea5c-49f2-ac26-49f0d64a13ad.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 3421320,
+      "mtime": 1796455845.9231288,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "901975666_1902554681113801_5594529277618326112_n.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 193249,
+      "mtime": 1794523497.3341668,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "902437452_1114018318020570_965239216037797904_n.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 255404,
+      "mtime": 1794523477.0210602,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "912123531_1558136059668445_6452452086758539328_n.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 64644,
+      "mtime": 1796598964.5768063,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "926124733_122319953654231292_2951974639184195291_n.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 12802,
+      "mtime": 1795669702.17581,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "927675931_122122140357326866_7486276171661787091_n.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 136615,
+      "mtime": 1796362254.9031076,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "94c06ff2-bedb-48f3-992a-f87e07d8cdf3.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 3628717,
+      "mtime": 1797897593.6014752,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "9776975889785355409.webp",
+      "kind": "file",
+      "ext": ".webp",
+      "bytes": 12566,
+      "mtime": 1796623134.1141477,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "_4940921375523187944_120.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 43782,
+      "mtime": 1794740188.7536578,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "__Descargar TAMV Hyper Core Turbo_ MVP Funcional (.zip)__.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 5379,
+      "mtime": 1797836601.9337606,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "__init2__.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 0,
+      "mtime": 1795511602.0500052,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "__init__.cpython-312.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 179,
+      "mtime": 1795511525.2158096,
+      "categoria": "Otro"
+    },
+    {
+      "name": "__init__.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 22,
+      "mtime": 1795511478.3077793,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "_anubis_repos.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 5222,
+      "mtime": 1798322808.4753964,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "_dirs.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 914,
+      "mtime": 1798322790.18634,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "_docs.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 34851,
+      "mtime": 1798322790.1878524,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "_ris_ingest.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 5283,
+      "mtime": 1797999267.6255424,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "a2794231-fc32-44f1-ad5c-7892fea96e68 (1).jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 42635,
+      "mtime": 1797953890.5977664,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "acercatuecosistema.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 806873,
+      "mtime": 1794969915.2125754,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "ACFrOgAabBevExbCjWb9FjeTZa9T4HJH2ELMl5S7diXY-L-Z4BvccH-qwfYNKlZmQ7t1S8p7gM0KdppQHI-o4ASarHH1G4nAEWHGuYSrO0sVYApitJ1vuPW6yFC9hFBFiCmOUgw5RwIK3om1pVnR.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 39636,
+      "mtime": 1796115274.1569486,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "AEGIS VAULT.html",
+      "kind": "file",
+      "ext": ".html",
+      "bytes": 91549,
+      "mtime": 1795039141.3956113,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "af53c363-5631-4166-9202-47ea6784115e.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 246283,
+      "mtime": 1797956063.7598205,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "AI Governance Control Stack for Operational Stability Achieving Hardened Governance in AI Systems.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 330238,
+      "mtime": 1797331771.3633735,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "AI Governance InternationaL Evaluation Index (AGILE Index) 2025.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 19908127,
+      "mtime": 1797331889.1136377,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "AlbumArtSmall.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 729,
+      "mtime": 1791765715.6976116,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "all-papers (1).bib",
+      "kind": "file",
+      "ext": ".bib",
+      "bytes": 1302420,
+      "mtime": 1797351864.7155392,
+      "categoria": "Otro"
+    },
+    {
+      "name": "all-papers (2).bib",
+      "kind": "file",
+      "ext": ".bib",
+      "bytes": 1302420,
+      "mtime": 1797352250.7044196,
+      "categoria": "Otro"
+    },
+    {
+      "name": "all-papers (3).bib",
+      "kind": "file",
+      "ext": ".bib",
+      "bytes": 1302403,
+      "mtime": 1797536475.2381234,
+      "categoria": "Otro"
+    },
+    {
+      "name": "all-papers.bib",
+      "kind": "file",
+      "ext": ".bib",
+      "bytes": 350294,
+      "mtime": 1795887559.398376,
+      "categoria": "Otro"
+    },
+    {
+      "name": "all-papers.csv",
+      "kind": "file",
+      "ext": ".csv",
+      "bytes": 6904840,
+      "mtime": 1797352296.2434115,
+      "categoria": "Otro"
+    },
+    {
+      "name": "all-papers.ris",
+      "kind": "file",
+      "ext": ".ris",
+      "bytes": 1441893,
+      "mtime": 1797352265.7599592,
+      "categoria": "Otro"
+    },
+    {
+      "name": "Amor y odio tras el espejo roto.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 3578351,
+      "mtime": 1795988001.520672,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "An Experience Report of Large Scale Federations.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 552505,
+      "mtime": 1797359252.2627914,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "analisis total de la informacion contenida en nues.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 873932,
+      "mtime": 1796089592.049908,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "ANALISIS_PRUEBAS_v1.0.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 60247,
+      "mtime": 1797572968.2716303,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "analiza esto y procede a crear una propuesta, los.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 188582,
+      "mtime": 1795829993.6457646,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "analiza esto y procede a crear una propuesta, los.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 381597,
+      "mtime": 1796089620.8408892,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "analiza esto y procede a crear una propuesta, los.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 5920938,
+      "mtime": 1795850769.395483,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Anexo_CI_PR28_Isabella_2026-10-17.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 27521,
+      "mtime": 1795153736.5806012,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "anubis (1).mp3",
+      "kind": "file",
+      "ext": ".mp3",
+      "bytes": 6365195,
+      "mtime": 1796967084.0181875,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "anubis.mp3",
+      "kind": "file",
+      "ext": ".mp3",
+      "bytes": 7028760,
+      "mtime": 1796966883.7340503,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "Anubis_ Corona Rota, Tiempo Perdido.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 3716853,
+      "mtime": 1797482457.300652,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Anubis_ Lo Perdí Todo.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 3852759,
+      "mtime": 1797482642.0883832,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "API.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 58679,
+      "mtime": 1795153847.5337825,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "API.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 1281,
+      "mtime": 1794473696.9875972,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "APITAMVOFICIAL.docx - Acceso directo.download",
+      "kind": "file",
+      "ext": ".download",
+      "bytes": 8292,
+      "mtime": 1796636145.139306,
+      "categoria": "Otro"
+    },
+    {
+      "name": "ARCHITECTURE.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 70616,
+      "mtime": 1795153859.5065844,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "ARCHITECTURE.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 2231,
+      "mtime": 1794473706.8539498,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "archivo__init__.cpython-312.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 174,
+      "mtime": 1796618495.320215,
+      "categoria": "Otro"
+    },
+    {
+      "name": "archivo__init__.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 20,
+      "mtime": 1796618426.4948823,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "archivo_Dockerfile",
+      "kind": "file",
+      "ext": "",
+      "bytes": 318,
+      "mtime": 1796618576.8265665,
+      "categoria": "Otro"
+    },
+    {
+      "name": "archivo_requirements.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 39,
+      "mtime": 1796618509.7225683,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "Arquitectura, Gobernanza e Integración del Ecosistema TAMV Online Network e Isabella AI.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 208938,
+      "mtime": 1795444554.8618736,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Arquitectura_y_gobernanza_para_IA.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 4271659,
+      "mtime": 1794778269.6820307,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Artificial Intelligence Governance for Businesses (1).pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 4347834,
+      "mtime": 1797331809.1356032,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Artificial Intelligence Governance for Businesses.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 4347834,
+      "mtime": 1797331809.550852,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "astryx-main.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 295338894,
+      "mtime": 1794335067.7329004,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "Atlas Cognitivo TAMV.html",
+      "kind": "file",
+      "ext": ".html",
+      "bytes": 75475,
+      "mtime": 1795860628.365925,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "Atlas Cognitivo TAMV.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 538,
+      "mtime": 1795860635.8541327,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "Atlas Cognitivo TAMV2.html",
+      "kind": "file",
+      "ext": ".html",
+      "bytes": 75475,
+      "mtime": 1798050213.853023,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "Atlas Ω∞ HCU.html",
+      "kind": "file",
+      "ext": ".html",
+      "bytes": 39521,
+      "mtime": 1795066689.1586127,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "audit.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 1529,
+      "mtime": 1795511902.8298259,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "Audit_export_2026_12_24__20_39_31_UTC.csv",
+      "kind": "file",
+      "ext": ".csv",
+      "bytes": 21197,
+      "mtime": 1798144772.4766307,
+      "categoria": "Otro"
+    },
+    {
+      "name": "auditor-a-de-tamv-creator-intelligence.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 3406438,
+      "mtime": 1794626255.9976306,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "Auditoria_Integral_TAMV_Online_Network_2026-11-30.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 45006,
+      "mtime": 1796080346.4922023,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "b55be8bb-838c-4b28-9b34-5aa2ea99bf08.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2636114,
+      "mtime": 1796455891.243549,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "BANNER1.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 101442,
+      "mtime": 1794011545.1102133,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "banner2.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 95738,
+      "mtime": 1794011773.8334827,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Banners Xclusive de lujo gótico.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2139237,
+      "mtime": 1794416130.550957,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Barrio sin estrés_ A mí me vale madre (1).png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 3325110,
+      "mtime": 1796192608.3213847,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Barrio sin estrés_ A mí me vale madre.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 3325110,
+      "mtime": 1795859853.9787207,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "bb66c7e0-9700-450f-adcf-c6868b58ec14.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 618651,
+      "mtime": 1796092908.7433436,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "Bibliografia_nucleo_5_0.bib",
+      "kind": "file",
+      "ext": ".bib",
+      "bytes": 3753,
+      "mtime": 1794903089.7954483,
+      "categoria": "Otro"
+    },
+    {
+      "name": "black.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 364546,
+      "mtime": 1798068977.506027,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Blockchain Abstract Data Type.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 368030,
+      "mtime": 1797132027.4682436,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Blockchain Intelligence When Blockchain Meets Artificial Intelligence.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 827979,
+      "mtime": 1797132006.4371834,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "BrainHUD-main.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 547797,
+      "mtime": 1796521527.4330764,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "c53972ad-8278-4cbf-9f1b-b084e2cea253.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 2305068,
+      "mtime": 1796092902.3699667,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "cambios-operaciones.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 222140,
+      "mtime": 1797204729.3036754,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "canon-isabella-nextgen-latamv-2026-v1.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 360780,
+      "mtime": 1795568288.6582096,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "capabilities.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 12329,
+      "mtime": 1794947700.761973,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "capacity.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 1521,
+      "mtime": 1795511911.3736548,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "cbee0ebe-8acd-4973-95a3-c3adadc976a1.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 1114717,
+      "mtime": 1796092915.3156114,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "CEIGB-UEAI-CI-2026-11-11.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 1025015,
+      "mtime": 1795689865.0616727,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "cert-vectors.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 9235,
+      "mtime": 1797133203.3050065,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "cert-vectors_V2.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 9235,
+      "mtime": 1797133823.9291859,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "cli.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 2380,
+      "mtime": 1794947711.8049114,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "colaboraciones.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 245024,
+      "mtime": 1796597452.2667654,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Colibrí Holográfico sobre Globo Orbital.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2341795,
+      "mtime": 1795114986.3019588,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "compendio-trazabilidad.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 177093,
+      "mtime": 1794185024.8957393,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Compendio_Civilizatorio_3_0_Actualizado_2026-11-08.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 647943,
+      "mtime": 1794193409.7665727,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "compilacionbiblioteca.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 725889,
+      "mtime": 1797941480.340666,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "config.example.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 6932,
+      "mtime": 1797572898.0929973,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "config.example_1.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 4355,
+      "mtime": 1797572909.1304176,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "conftest.cpython-312-pytest-8.3.5.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 437,
+      "mtime": 1797525858.3818715,
+      "categoria": "Otro"
+    },
+    {
+      "name": "conftest.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 59,
+      "mtime": 1797525849.4076512,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "Convocatorias Enero 2027_ Red de Inteligencia.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 3082298,
+      "mtime": 1798093746.8719833,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "CORPUS-200-READINESS.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 698550,
+      "mtime": 1797827455.959508,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "create-isabella-ai-main.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 72075824,
+      "mtime": 1794450450.8534746,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "crown.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 2059,
+      "mtime": 1795511924.4722373,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "crypto.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 1338,
+      "mtime": 1795511486.7221465,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "cv-edwin-oswaldo-castillo-trejo.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 117636,
+      "mtime": 1796115746.9335523,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "d080d61d-f98a-4ad6-9bf0-0c7c5e312b82.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 831755,
+      "mtime": 1796092855.888001,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "d5a17525-47d8-4e9f-ab87-b5c4558c72e2.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 227523,
+      "mtime": 1797895222.9267795,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "dalesonidoatuidea.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 836217,
+      "mtime": 1794969740.3124566,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "DataMindMap.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 266659,
+      "mtime": 1794773935.7143774,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "ddf37dad-ebd4-46f8-aee4-219951d3d2e4.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 65932,
+      "mtime": 1796092842.8336816,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "DeepSeek LLM Scaling Open-Source Language Models with Longtermism.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 7474751,
+      "mtime": 1796986036.9442074,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "DEPLOYMENT.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 39816,
+      "mtime": 1795153869.4811437,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "DEPLOYMENT.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 1253,
+      "mtime": 1794473716.9352646,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "derived.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 1149,
+      "mtime": 1798121279.6004994,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "desarrollo-tamv-online-network-main (1).zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 12288989,
+      "mtime": 1796097034.9412894,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "desarrollo-tamv-online-network-main (2).zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 12979121,
+      "mtime": 1796381040.988743,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "desarrollo-tamv-online-network-main (3).zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 59639179,
+      "mtime": 1797329732.1709924,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "desarrollo-tamv-online-network-main (4).zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 63412279,
+      "mtime": 1797538391.6420772,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "desarrollo-tamv-online-network-main (5).zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 71774984,
+      "mtime": 1798005402.5891192,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "desarrollo-tamv-online-network-main (6).zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 72251127,
+      "mtime": 1798321649.432546,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "desarrollo-tamv-online-network-main (7).zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 144461571,
+      "mtime": 1798321643.671058,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "desarrollo-tamv-online-network-main.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 12018343,
+      "mtime": 1796079551.6061301,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "Descargar biblioteca Python completa (.ZIP).zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 19408,
+      "mtime": 1798314824.2116854,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "Descargar CATTLEYA TAMV _ Documento Maestro Unificado (.docx).docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 43300,
+      "mtime": 1798107923.2669766,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "Descargar código fuente y pruebas.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 6820,
+      "mtime": 1797944336.5042143,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "DESCARGAR DOCUMENTO WORD COMPLETO, 45 PÁGINAS.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 57919,
+      "mtime": 1797945146.817353,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "Descargar Isabella Hyper Core Turbo _ Blueprint HAAL V3.1 (Word).docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 46344,
+      "mtime": 1797943547.3905404,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "Descargar Manual Maestro en Word, 57 páginas.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 57468,
+      "mtime": 1798049764.3589683,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "Descargar TAMV AI Music Studio MVP (.zip).zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 7095,
+      "mtime": 1798154771.2030945,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "Descargar TAMV Security Baseline.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 6018,
+      "mtime": 1797843145.852672,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "Descargar Wiki TAMV completa, 17 archivos Markdown.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 27155,
+      "mtime": 1797837789.5668755,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "Descargas - Acceso directo (2).lnk",
+      "kind": "file",
+      "ext": ".lnk",
+      "bytes": 735,
+      "mtime": 1794371855.2526267,
+      "categoria": "Otro"
+    },
+    {
+      "name": "Descargas - Acceso directo.lnk",
+      "kind": "file",
+      "ext": ".lnk",
+      "bytes": 778,
+      "mtime": 1791284060.0928602,
+      "categoria": "Otro"
+    },
+    {
+      "name": "Designer (1).png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2219112,
+      "mtime": 1796085672.935558,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Designer (2).png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2673854,
+      "mtime": 1797392626.3138995,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Designer.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2021396,
+      "mtime": 1795713609.2229145,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "desktop.ini",
+      "kind": "file",
+      "ext": ".ini",
+      "bytes": 282,
+      "mtime": 1794062031.8221166,
+      "categoria": "Otro"
+    },
+    {
+      "name": "Dios, ChatGPT y yo juntos.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2636114,
+      "mtime": 1795859639.7161667,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "docker-compose.yml",
+      "kind": "file",
+      "ext": ".yml",
+      "bytes": 133,
+      "mtime": 1795511870.500575,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "docker-composev2.yml",
+      "kind": "file",
+      "ext": ".yml",
+      "bytes": 238,
+      "mtime": 1797525997.288231,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "Dockerfile",
+      "kind": "file",
+      "ext": "",
+      "bytes": 364,
+      "mtime": 1796527152.6194992,
+      "categoria": "Otro"
+    },
+    {
+      "name": "Dockerfile-update",
+      "kind": "file",
+      "ext": "",
+      "bytes": 972,
+      "mtime": 1797525967.2525816,
+      "categoria": "Otro"
+    },
+    {
+      "name": "Dockerfile_1",
+      "kind": "file",
+      "ext": "",
+      "bytes": 266,
+      "mtime": 1797572910.3812516,
+      "categoria": "Otro"
+    },
+    {
+      "name": "Document.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 259422,
+      "mtime": 1794183171.0555527,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "documentaci_n_final_consolidada_ecosistema_tamv.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 16215,
+      "mtime": 1796378103.4953754,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "Documento de Introducción Institucional - TAMV Online Network.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 164436,
+      "mtime": 1797158207.4696808,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Documento Word editable.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 43902,
+      "mtime": 1798049198.1551476,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "Documento-Cobertura.csv",
+      "kind": "file",
+      "ext": ".csv",
+      "bytes": 608,
+      "mtime": 1794473608.598821,
+      "categoria": "Otro"
+    },
+    {
+      "name": "Documento.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 385438,
+      "mtime": 1795934205.9739735,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "documento_isabella_mlops.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 83567,
+      "mtime": 1797655216.3024263,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "documento_publico_isabella_ml.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 355066,
+      "mtime": 1797658053.6882095,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Dossier_TAMV_Frontiers_final.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 43771,
+      "mtime": 1796358439.4901652,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "dreamspace-nexus-main.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 15774727,
+      "mtime": 1798108612.9132235,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "dual_md_chain.cpython-312.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 10327,
+      "mtime": 1796527244.8243225,
+      "categoria": "Otro"
+    },
+    {
+      "name": "dual_md_chain.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 4453,
+      "mtime": 1796527199.4137437,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "Dynamic Federations for 6G Cell-Free Networking Concepts and Terminology.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 2258090,
+      "mtime": 1797359288.7617192,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "eca1837d-4d3e-4bc3-8b99-115a6421f1fa.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 3072682,
+      "mtime": 1797933244.3101244,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Edwin Oswaldo Castillo Trejo (@tamvonline) · AI Lounge.html",
+      "kind": "file",
+      "ext": ".html",
+      "bytes": 471751,
+      "mtime": 1795159051.885775,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "El lado oscuro de la información.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2761773,
+      "mtime": 1795685967.6738737,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "EL-PRECIO-DE-SER-INVISIBLE-EN-TU-PROPIA-TIERRA.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 43934,
+      "mtime": 1798123741.7563837,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "ElevenLabs_2026-12-05T11_18_07_Isabella Villaseñor_gen_s50_v3.mp3",
+      "kind": "file",
+      "ext": ".mp3",
+      "bytes": 1096525,
+      "mtime": 1796469575.0363085,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "Emblema real de Camila Hidalgo-1.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2536146,
+      "mtime": 1794808969.6937716,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Emblema real de Camila Hidalgo-2.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2400918,
+      "mtime": 1794808969.6927545,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Emblema TAMV Online_ Tecnología Mexicana (1).png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2648055,
+      "mtime": 1796616367.5364316,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Emblema TAMV Online_ Tecnología Mexicana.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2648055,
+      "mtime": 1796362324.2481022,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Emblema TAMV_ Tecnología y Herencia Latinoamericana.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2547997,
+      "mtime": 1796536915.062824,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Enciclopedia_Conocimiento_Nativo_TAMV_Online_Network_V3_Canonica.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 53413,
+      "mtime": 1796185102.9869418,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "Enciclopedia_TAMV_final.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 110654,
+      "mtime": 1796358092.2876005,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "Enciclopedia_TAMV_final.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 200126,
+      "mtime": 1796358445.2167513,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "Enciclopedia_TAMV_real_final.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 181004,
+      "mtime": 1796377052.022232,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "Enciclopedia_TAMV_real_final.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 365414,
+      "mtime": 1796377063.493177,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "enciclopedia_total_del_ecosistema_tamv_codex_api_unificada_y_librer_a_nativa_isabella_ai (1).md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 109919,
+      "mtime": 1796897911.6786158,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "enciclopedia_total_del_ecosistema_tamv_codex_api_unificada_y_librer_a_nativa_isabella_ai.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 114753,
+      "mtime": 1796872359.542391,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "ENCICLOPEDIA_TOTAL_TAMV_ONLINE_NETWORK_2026.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 205794,
+      "mtime": 1796397470.6993928,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "enmicielo.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 101188450,
+      "mtime": 1796457383.0120924,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "envelope.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 2146,
+      "mtime": 1796618435.4327242,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "Estudio_de_caso_académico_TAMV_Online_Network.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 310616,
+      "mtime": 1797668307.5663383,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "events.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 3396,
+      "mtime": 1795511500.059857,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "evoluciona 1.Arquitectura de Fusión Unificada_ El.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 907790,
+      "mtime": 1794633886.8800528,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "evoluciona Servicios de Desarrollo e Integración d.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 1655543,
+      "mtime": 1798121674.9740608,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "export (1).bib",
+      "kind": "file",
+      "ext": ".bib",
+      "bytes": 630170,
+      "mtime": 1797529599.7430258,
+      "categoria": "Otro"
+    },
+    {
+      "name": "export (1).ris",
+      "kind": "file",
+      "ext": ".ris",
+      "bytes": 562774,
+      "mtime": 1797529601.9419062,
+      "categoria": "Otro"
+    },
+    {
+      "name": "export (1).xml",
+      "kind": "file",
+      "ext": ".xml",
+      "bytes": 1714778,
+      "mtime": 1797529510.0548167,
+      "categoria": "Otro"
+    },
+    {
+      "name": "export (2).bib",
+      "kind": "file",
+      "ext": ".bib",
+      "bytes": 4313,
+      "mtime": 1797536137.5923295,
+      "categoria": "Otro"
+    },
+    {
+      "name": "export (2).ris",
+      "kind": "file",
+      "ext": ".ris",
+      "bytes": 4010,
+      "mtime": 1797536129.1204152,
+      "categoria": "Otro"
+    },
+    {
+      "name": "export (2).xml",
+      "kind": "file",
+      "ext": ".xml",
+      "bytes": 31538,
+      "mtime": 1797536130.3064413,
+      "categoria": "Otro"
+    },
+    {
+      "name": "export (3).ris",
+      "kind": "file",
+      "ext": ".ris",
+      "bytes": 4010,
+      "mtime": 1797998765.2977633,
+      "categoria": "Otro"
+    },
+    {
+      "name": "export (3).xml",
+      "kind": "file",
+      "ext": ".xml",
+      "bytes": 35861,
+      "mtime": 1797536133.1402113,
+      "categoria": "Otro"
+    },
+    {
+      "name": "export (4).ris",
+      "kind": "file",
+      "ext": ".ris",
+      "bytes": 562774,
+      "mtime": 1797998875.099148,
+      "categoria": "Otro"
+    },
+    {
+      "name": "export.bib",
+      "kind": "file",
+      "ext": ".bib",
+      "bytes": 537630,
+      "mtime": 1796399274.3918934,
+      "categoria": "Otro"
+    },
+    {
+      "name": "export.ris",
+      "kind": "file",
+      "ext": ".ris",
+      "bytes": 474048,
+      "mtime": 1796460961.8650956,
+      "categoria": "Otro"
+    },
+    {
+      "name": "export.xml",
+      "kind": "file",
+      "ext": ".xml",
+      "bytes": 1665084,
+      "mtime": 1796460999.2502077,
+      "categoria": "Otro"
+    },
+    {
+      "name": "extended_pkg_data_operations_memory.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 37249,
+      "mtime": 1796098768.2512858,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "extended_pkg_lib_isabella_model_config.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 4066,
+      "mtime": 1796098741.069147,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "extended_pkg_lib_isabella_model_deepseek.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 5602,
+      "mtime": 1796098749.8103127,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "extended_pkg_lib_isabella_model_gateway.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 15751,
+      "mtime": 1796098755.221024,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "extended_pkg_lib_isabella_model_types (1).ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 3281,
+      "mtime": 1796098730.565781,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "extended_pkg_lib_isabella_model_types.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 3281,
+      "mtime": 1796098705.49666,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "extended_pkg_lib_operations_memory.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 14566,
+      "mtime": 1796098761.6865861,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "Facebook.html",
+      "kind": "file",
+      "ext": ".html",
+      "bytes": 12962025,
+      "mtime": 1796979366.08048,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "FB_IMG_1674178230575.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 31880,
+      "mtime": 1795861502.6614232,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "FB_IMG_1696792942812.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 64841,
+      "mtime": 1795813137.7200174,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "fdf7246a-ae5e-40e4-a145-87609ce31ead.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 73435,
+      "mtime": 1797953851.206716,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "fe2d40b1-84f9-4f99-b019-aab963fbf955.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 384528,
+      "mtime": 1796092869.6150088,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "federations.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 365,
+      "mtime": 1796618592.5686078,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "FedQPL A Language for Logical Query Plans over Heterogeneous Federations of RDF Data Sources (Extended Version).pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 332417,
+      "mtime": 1797359303.7377286,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Fedra Query Processing for SPARQL Federations with Divergence.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 510647,
+      "mtime": 1797359244.947904,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "fft-audio-studio.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 9385,
+      "mtime": 1793793190.24747,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "Folder.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 1305,
+      "mtime": 1791765715.700633,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "freepalestine_loverespect-notification-chime-sfx-3-598574.mp3",
+      "kind": "file",
+      "ext": ".mp3",
+      "bytes": 92928,
+      "mtime": 1797657647.4587288,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "freepalestine_loverespect-notification-chime-sfx-5-598581.mp3",
+      "kind": "file",
+      "ext": ".mp3",
+      "bytes": 92928,
+      "mtime": 1797657654.710157,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "gateway.mjs",
+      "kind": "file",
+      "ext": ".mjs",
+      "bytes": 70934,
+      "mtime": 1797572897.809016,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "gateway_1.mjs",
+      "kind": "file",
+      "ext": ".mjs",
+      "bytes": 39401,
+      "mtime": 1797572908.8419461,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "Gemini_Generated_Image (3).jpeg",
+      "kind": "file",
+      "ext": ".jpeg",
+      "bytes": 218893,
+      "mtime": 1795830723.0040455,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image (4).jpeg",
+      "kind": "file",
+      "ext": ".jpeg",
+      "bytes": 291839,
+      "mtime": 1795853074.4502141,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image (5).jpeg",
+      "kind": "file",
+      "ext": ".jpeg",
+      "bytes": 2006309,
+      "mtime": 1796182254.0399811,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image (6).jpeg",
+      "kind": "file",
+      "ext": ".jpeg",
+      "bytes": 1984207,
+      "mtime": 1796182278.6596203,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image (9).jpeg",
+      "kind": "file",
+      "ext": ".jpeg",
+      "bytes": 945470,
+      "mtime": 1796969260.6652322,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image.jpeg",
+      "kind": "file",
+      "ext": ".jpeg",
+      "bytes": 850835,
+      "mtime": 1798068036.1431394,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image_46v50v46v50v46v5.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 719616,
+      "mtime": 1795041117.261207,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image_70nssf70nssf70ns.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 322832,
+      "mtime": 1795041252.7151432,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image_7i5hr07i5hr07i5h.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 676373,
+      "mtime": 1795041178.0034037,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image_b0gxdcb0gxdcb0gx.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 904849,
+      "mtime": 1796182734.2613876,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image_f6fkw7f6fkw7f6fk.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 884239,
+      "mtime": 1794808644.844029,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image_ijpzagijpzagijpz.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 860044,
+      "mtime": 1794557826.023911,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image_m8voy3m8voy3m8vo.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 1036158,
+      "mtime": 1795831012.3677232,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image_mcyejbmcyejbmcye.jpeg",
+      "kind": "file",
+      "ext": ".jpeg",
+      "bytes": 653745,
+      "mtime": 1796455813.1153088,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image_p3tnmfp3tnmfp3tn.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 893635,
+      "mtime": 1795987917.2093072,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image_rqqrp0rqqrp0rqqr (1) (1) (1).jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 7835,
+      "mtime": 1796096908.5691154,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image_rqqrp0rqqrp0rqqr (1) (1) (2).jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 7835,
+      "mtime": 1796096914.8842626,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image_rqqrp0rqqrp0rqqr (1) (1).jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 109368,
+      "mtime": 1796096872.2013762,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image_rqqrp0rqqrp0rqqr (1).jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 186726,
+      "mtime": 1796096685.3137982,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image_rqqrp0rqqrp0rqqr.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 654763,
+      "mtime": 1796096632.6367726,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image_wmwbpxwmwbpxwmwb.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 857601,
+      "mtime": 1794570886.57804,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Gemini_Generated_Image_xbf45xxbf45xxbf4.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 825912,
+      "mtime": 1794955171.7762284,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Generar imagen evolutiva.html",
+      "kind": "file",
+      "ext": ".html",
+      "bytes": 3252730,
+      "mtime": 1794217349.597227,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "get_by_user_combo",
+      "kind": "file",
+      "ext": "",
+      "bytes": 48,
+      "mtime": 1798091893.8486855,
+      "categoria": "Otro"
+    },
+    {
+      "name": "giro-inesperado-latam-onu-2027 (1).pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 95047,
+      "mtime": 1795515888.028873,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "giro-inesperado-latam-onu-2027 (2).pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 95047,
+      "mtime": 1795516034.757299,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "giro-inesperado-latam-onu-2027.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 95047,
+      "mtime": 1795515854.232033,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "GitHub Desktop.download",
+      "kind": "file",
+      "ext": ".download",
+      "bytes": 2537,
+      "mtime": 1795057466.1228943,
+      "categoria": "Otro"
+    },
+    {
+      "name": "github-recovery-codes (1).txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 206,
+      "mtime": 1797316804.3483002,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "github-recovery-codes.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 206,
+      "mtime": 1795234133.1905067,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "Gobernanza de IA_ propuestas ONU para Isabella.html",
+      "kind": "file",
+      "ext": ".html",
+      "bytes": 42383,
+      "mtime": 1796113922.8652394,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "Gobernanza_criptográfica_para_la_inteligencia_artificial.m4a",
+      "kind": "file",
+      "ext": ".m4a",
+      "bytes": 18525632,
+      "mtime": 1795118253.6124284,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "Gobernanza_y_Soberanía_en_IA.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 5210658,
+      "mtime": 1794778450.445127,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "govcore.cpython-312.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 31063,
+      "mtime": 1794947734.1617393,
+      "categoria": "Otro"
+    },
+    {
+      "name": "govcore.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 18372,
+      "mtime": 1794947724.7752414,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "Governance Without Authorship Answering for Agent-Built Systems.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 428207,
+      "mtime": 1797331789.1611228,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "governance.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 3117,
+      "mtime": 1796618479.1236074,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "GOVERNANCE_EVOLUTION.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 23195,
+      "mtime": 1795511880.2582576,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "Grabación (2)-mejorada-v2.wav",
+      "kind": "file",
+      "ext": ".wav",
+      "bytes": 43115634,
+      "mtime": 1795994389.9356523,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "GRUPO FRONTERA, CARIN LEON, GRUPO FRIME, FUERZA REGIDA, PESO PLUMA, CRISTIAN NODAL MIX ÉXITOS 2026.mp3",
+      "kind": "file",
+      "ext": ".mp3",
+      "bytes": 50449338,
+      "mtime": 1795183493.2453575,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "hazvisiblecadadecision.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 781723,
+      "mtime": 1794969541.245095,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "hcu-pulse.patch",
+      "kind": "file",
+      "ext": ".patch",
+      "bytes": 287058,
+      "mtime": 1797897147.5843358,
+      "categoria": "Parche / diff"
+    },
+    {
+      "name": "http_api.cpython-312.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 6591,
+      "mtime": 1798121427.6758404,
+      "categoria": "Otro"
+    },
+    {
+      "name": "Human-AI Governance (HAIG) A Trust-Utility Approach.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 794304,
+      "mtime": 1797331870.8648674,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Héroe TAMV Online Network Futurista.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2222762,
+      "mtime": 1795830516.4737148,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "ilovepdf_pages-to-jpg.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 1746302,
+      "mtime": 1795516784.3094354,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "image1.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 12826,
+      "mtime": 1795041014.220744,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "IMG20240106173559.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 1287942,
+      "mtime": 1796143707.503592,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "IMG20240513120640.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 1947921,
+      "mtime": 1797356463.5378687,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "IMG20240613194133.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 3479236,
+      "mtime": 1795378022.0885315,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "IMG20240625144845.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 4007754,
+      "mtime": 1795587615.7829645,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "IMG20240625144858.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 3697100,
+      "mtime": 1795378030.7960668,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "IMG_20230122_022650492 (1).jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 80874,
+      "mtime": 1794494043.7615929,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "IMG_20230122_022650492.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 134454,
+      "mtime": 1794493891.2422695,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "IMG_20240323_182245_946.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 245785,
+      "mtime": 1795496172.790761,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "IMG_20240525_101502_240.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 231202,
+      "mtime": 1797846004.4366562,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "IMG_20250627_163721328_HDR.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 2350622,
+      "mtime": 1795587667.5784602,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "IMG_20250627_163730235_HDR.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 2976205,
+      "mtime": 1795587662.764671,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "IMG_20250712_082624944 (1).jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 3534108,
+      "mtime": 1794899663.5921721,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "IMG_20250712_082624944 (2).jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 3534108,
+      "mtime": 1795813261.762218,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "IMG_20250712_082624944 (3).jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 3534108,
+      "mtime": 1796583467.0679123,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "IMG_20250727_181135_479.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 108436,
+      "mtime": 1797845989.6412356,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "IMG_20250819_231244_002 (1).jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 74307,
+      "mtime": 1795804104.8056269,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "IMG_20250819_231244_002.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 74307,
+      "mtime": 1794544245.0048518,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "index (1).tsx",
+      "kind": "file",
+      "ext": ".tsx",
+      "bytes": 11074,
+      "mtime": 1794979225.5302093,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "index.tsx",
+      "kind": "file",
+      "ext": ".tsx",
+      "bytes": 11074,
+      "mtime": 1794970978.6526175,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "INFO1.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 641,
+      "mtime": 1795511448.5849679,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "INTEGRATION.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 1085,
+      "mtime": 1794473986.8075361,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "Inteligencia_artificial_soberana_desde_Real_del_Monte.m4a",
+      "kind": "file",
+      "ext": ".m4a",
+      "bytes": 11242322,
+      "mtime": 1797838934.7280827,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "interfaz_play_go_tamv_online_network.html",
+      "kind": "file",
+      "ext": ".html",
+      "bytes": 56942,
+      "mtime": 1794088936.179168,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "investigacion-integral (1).bib",
+      "kind": "file",
+      "ext": ".bib",
+      "bytes": 79579,
+      "mtime": 1797526657.9629214,
+      "categoria": "Otro"
+    },
+    {
+      "name": "investigacion-integral.bib",
+      "kind": "file",
+      "ext": ".bib",
+      "bytes": 75983,
+      "mtime": 1797399967.543971,
+      "categoria": "Otro"
+    },
+    {
+      "name": "ISABELLA VILLASEÑOR AI — GENESIS ∞.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 7040439,
+      "mtime": 1795511403.1784954,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "ISABELLA VILLASEÑOR AI — GENESIS ∞.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 1286839,
+      "mtime": 1796089564.7587757,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "isabella y tamv.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 98084,
+      "mtime": 1798048615.592582,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "isabella-gov-evolution.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 13193,
+      "mtime": 1795511830.6404915,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "isabella-open-model-runtime.patch",
+      "kind": "file",
+      "ext": ".patch",
+      "bytes": 10142,
+      "mtime": 1795153691.910478,
+      "categoria": "Parche / diff"
+    },
+    {
+      "name": "isabella-repo-integration-report.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 5372,
+      "mtime": 1795153761.8441396,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "ISABELLA-VERSION-TERMINUS-V6-main (1).zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 37389380,
+      "mtime": 1794225706.357335,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "ISABELLA-VERSION-TERMINUS-V6-main (2).zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 37812235,
+      "mtime": 1798102106.2561011,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "ISABELLA-VERSION-TERMINUS-V6-main.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 37104657,
+      "mtime": 1793167989.172131,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "ISABELLA_CERO_RISK_BASED_AUTOMATION_V2.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 11746,
+      "mtime": 1794474042.716745,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "ISABELLA_GENESIS_OMEGA_TAMV_DOCUMENTO_MAESTRO_TECNICO_OPERATIVO_v1.0 (1).docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 62184,
+      "mtime": 1794225757.7515512,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "ISABELLA_GENESIS_OMEGA_TAMV_DOCUMENTO_MAESTRO_TECNICO_OPERATIVO_v1.0.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 62184,
+      "mtime": 1794204810.797174,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "ISABELLA_GENESIS_OMEGA_TAMV_DOCUMENTO_MAESTRO_TECNICO_OPERATIVO_v1.0.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 9957,
+      "mtime": 1794204825.3108764,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "jpeg.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 2932416,
+      "mtime": 1796013582.8587534,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "kc-download-recovery-codes.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 469,
+      "mtime": 1796797050.945688,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "KCS2JCbtGQ8BWOgrJ_aOuF_dnCiXWH9fWTlUGTcM6c4.mp3",
+      "kind": "file",
+      "ext": ".mp3",
+      "bytes": 8244615,
+      "mtime": 1798068502.4740467,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "La_IA_mexicana_donde_el_humano_decide.m4a",
+      "kind": "file",
+      "ext": ".m4a",
+      "bytes": 7895335,
+      "mtime": 1794683473.98578,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "LATAMV Governance System by TAMV Online Network — Documentación Técnica Oficial Canónica.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 247677,
+      "mtime": 1795763612.73069,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "latamvgovernance.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 96871,
+      "mtime": 1795673884.226662,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "latamvsys.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 120536,
+      "mtime": 1796102140.640126,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "LATIDO_G_Documento_Final.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 156022,
+      "mtime": 1796618604.6137378,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "lcm.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 337,
+      "mtime": 1795447487.6823258,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "ledger.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 4432,
+      "mtime": 1796618443.99821,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "LICENSE",
+      "kind": "file",
+      "ext": "",
+      "bytes": 309,
+      "mtime": 1798121086.5656385,
+      "categoria": "Otro"
+    },
+    {
+      "name": "listo1 (1).mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 25013603,
+      "mtime": 1796616660.9674098,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "listo1.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 62231885,
+      "mtime": 1796615790.6448512,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "LLM-JEPA Large Language Models Meet Joint Embedding Predictive Architectures.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 1434741,
+      "mtime": 1796986241.0869558,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "LLM-jp A Cross-organizational Project for the Research and Development of Fully Open Japanese LLMs.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 480602,
+      "mtime": 1796986094.0911832,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Lo Que Aún Nos Une – Carín León & Kany García _ Emotional Latin Duet.mp3",
+      "kind": "file",
+      "ext": ".mp3",
+      "bytes": 57260436,
+      "mtime": 1795183410.2176843,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "logoo.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 210744,
+      "mtime": 1795519846.302814,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "logoplayandgo.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 839299,
+      "mtime": 1793942753.7507224,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "loss.synthetic.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 320,
+      "mtime": 1794947782.2736912,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "lounge-press-deck.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 7632120,
+      "mtime": 1794799772.7834778,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "luvvoice.com-20261118-MvabHq.mp3",
+      "kind": "file",
+      "ext": ".mp3",
+      "bytes": 285840,
+      "mtime": 1795040794.0996685,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "main.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 3981,
+      "mtime": 1795511861.9094307,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "Makefile",
+      "kind": "file",
+      "ext": "",
+      "bytes": 87,
+      "mtime": 1797133762.0423315,
+      "categoria": "Otro"
+    },
+    {
+      "name": "Manifiesto Oficial de TAMV Online Network (1).pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 196008,
+      "mtime": 1796903549.0620005,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Manifiesto Oficial de TAMV Online Network (2).pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 221830,
+      "mtime": 1796904988.2039902,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Manifiesto Oficial de TAMV Online Network (3).pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 204704,
+      "mtime": 1796907426.5853996,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Manifiesto Oficial de TAMV Online Network.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 187180,
+      "mtime": 1796902195.5988176,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Manifiesto_integridad_5_0.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 1260,
+      "mtime": 1794903079.8633475,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "Manual de integridad editorial TAMV.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 278596,
+      "mtime": 1796782920.8422449,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "MANUAL-CIERRE-100.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 17523,
+      "mtime": 1795145201.7831852,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "manual-metodologico-protocolo-doctorado-tamv.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 30573,
+      "mtime": 1794895328.516197,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "MANUAL.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 104543,
+      "mtime": 1796618620.6673355,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "Manual_Investigacion_TAMV_Compendio_5_0.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 321779,
+      "mtime": 1794903064.766057,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "manuscrito-fusionado-tamv-isabella-v3-0.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 139485,
+      "mtime": 1796762671.2867799,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "Mapa Transformativo 3D.html",
+      "kind": "file",
+      "ext": ".html",
+      "bytes": 88149,
+      "mtime": 1795437954.3645692,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "Mapa Transformativo 3D.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 1116,
+      "mtime": 1795437963.5464041,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "Mapa Transformativo TAMV.html",
+      "kind": "file",
+      "ext": ".html",
+      "bytes": 143121,
+      "mtime": 1795229044.9744463,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "Mapa Transformativo TAMV.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 21281,
+      "mtime": 1795232640.119953,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "Mapa_maestro_de_evidencia.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 712465,
+      "mtime": 1797827537.1676915,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "mapatamv.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 543472,
+      "mtime": 1795439199.853658,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Marco_regulatorio_de_la_IA.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 5590263,
+      "mtime": 1795758322.6604788,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "MASTER_DOCUMENT.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 37683,
+      "mtime": 1795447475.476384,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "Matriz_fuentes_e_identificadores_5_0.csv",
+      "kind": "file",
+      "ext": ".csv",
+      "bytes": 2412,
+      "mtime": 1794903048.6215997,
+      "categoria": "Otro"
+    },
+    {
+      "name": "Matriz_normativa_y_limites.csv",
+      "kind": "file",
+      "ext": ".csv",
+      "bytes": 1022,
+      "mtime": 1794903038.0273833,
+      "categoria": "Otro"
+    },
+    {
+      "name": "media-generation-tamv-embajadores-tecnologicos-0-000e91bd-8d62-4012-90a7-91c4cc083275.webp",
+      "kind": "file",
+      "ext": ".webp",
+      "bytes": 210744,
+      "mtime": 1795519809.249437,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "mendeley-reference-manager-2.151.0.exe",
+      "kind": "file",
+      "ext": ".exe",
+      "bytes": 299482096,
+      "mtime": 1795877260.1866074,
+      "categoria": "Otro"
+    },
+    {
+      "name": "miniatura-figshare-216x162-completa.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 57924,
+      "mtime": 1797408342.2151587,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "modelo1.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 19725,
+      "mtime": 1794450942.462108,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "modelo2.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 25289,
+      "mtime": 1794450953.037654,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "modelo3.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 9750,
+      "mtime": 1794450983.0901027,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "modelo4.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 34123,
+      "mtime": 1794451003.8720467,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "modelo5.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 56912,
+      "mtime": 1794451173.8236725,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "MSR-F-v2-documento-tecnico.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 8334,
+      "mtime": 1797133784.2505393,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "MSR-F-v2-documento-tecnico.tex",
+      "kind": "file",
+      "ext": ".tex",
+      "bytes": 8264,
+      "mtime": 1797133770.0225842,
+      "categoria": "Otro"
+    },
+    {
+      "name": "MSR-F-v2-protocolo-final.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 4854,
+      "mtime": 1797133276.6617522,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "msr_journal.c",
+      "kind": "file",
+      "ext": ".c",
+      "bytes": 2056,
+      "mtime": 1797133309.9087317,
+      "categoria": "Otro"
+    },
+    {
+      "name": "msr_journal.h",
+      "kind": "file",
+      "ext": ".h",
+      "bytes": 3668,
+      "mtime": 1797134011.5424578,
+      "categoria": "Otro"
+    },
+    {
+      "name": "msr_journal_V2.c",
+      "kind": "file",
+      "ext": ".c",
+      "bytes": 8716,
+      "mtime": 1797134039.7716365,
+      "categoria": "Otro"
+    },
+    {
+      "name": "msr_journal_V2.h",
+      "kind": "file",
+      "ext": ".h",
+      "bytes": 3668,
+      "mtime": 1797134064.9312623,
+      "categoria": "Otro"
+    },
+    {
+      "name": "msr_journal_V3.c",
+      "kind": "file",
+      "ext": ".c",
+      "bytes": 8716,
+      "mtime": 1797134130.827651,
+      "categoria": "Otro"
+    },
+    {
+      "name": "msr_journal_zephyr.c",
+      "kind": "file",
+      "ext": ".c",
+      "bytes": 1940,
+      "mtime": 1797133981.5237186,
+      "categoria": "Otro"
+    },
+    {
+      "name": "MSR_README.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 7610,
+      "mtime": 1796073334.7867258,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "Módulo Canónico de Gobernanza Integral_ LATAMV Governance System by TAMV Online Network.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 321102,
+      "mtime": 1795758996.337499,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Nanolize Code with Agents.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 3784586,
+      "mtime": 1796871043.6056843,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Navidad melancólica de Anubis.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 3498789,
+      "mtime": 1797932376.7001152,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "NotebookLM Mind Map (1).png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 155841,
+      "mtime": 1795667261.9979568,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "NotebookLM Mind Map (2).png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 266659,
+      "mtime": 1794773935.7113004,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "NotebookLM Mind Map.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 213919,
+      "mtime": 1794448581.6280227,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "nox_setup_v7.0.6.2_full_intl.exe",
+      "kind": "file",
+      "ext": ".exe",
+      "bytes": 598932728,
+      "mtime": 1798114930.3902225,
+      "categoria": "Otro"
+    },
+    {
+      "name": "nuevoreadme.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 31050,
+      "mtime": 1795153897.9964716,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "nul",
+      "kind": "file",
+      "ext": "",
+      "bytes": 0,
+      "mtime": 0.0,
+      "categoria": "Otro"
+    },
+    {
+      "name": "oceanframemusic-electronic-no-copyright-543808.mp3",
+      "kind": "file",
+      "ext": ".mp3",
+      "bytes": 5854464,
+      "mtime": 1796615100.2075388,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "OIP.webp",
+      "kind": "file",
+      "ext": ".webp",
+      "bytes": 16158,
+      "mtime": 1796546836.6969035,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "ollama-extracted.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 3530,
+      "mtime": 1795154059.0960417,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "ollama-test-extracted.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 2837,
+      "mtime": 1795154059.1002884,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "OllamaSetup.exe",
+      "kind": "file",
+      "ext": ".exe",
+      "bytes": 2044830112,
+      "mtime": 1797403138.1625688,
+      "categoria": "Otro"
+    },
+    {
+      "name": "On Exercising Governance Power in Decentralized Autonomous Organizations.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 688349,
+      "mtime": 1797331838.0013804,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "oooo.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 64303,
+      "mtime": 1795039279.7932134,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "OpenResearch-Setup.exe",
+      "kind": "file",
+      "ext": ".exe",
+      "bytes": 26672264,
+      "mtime": 1796841108.4028773,
+      "categoria": "Otro"
+    },
+    {
+      "name": "Operational Quantum Mechanics, Quantum Axiomatics and Quantum Structures.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 76286,
+      "mtime": 1797236596.9597626,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "osopanda1_repos.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 70595,
+      "mtime": 1797863234.434348,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "otra-vez-diciembre.mp3",
+      "kind": "file",
+      "ext": ".mp3",
+      "bytes": 9736377,
+      "mtime": 1798087950.8507035,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "package.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 430,
+      "mtime": 1797572910.0952473,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "paquetefinal.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 1035276,
+      "mtime": 1794711906.330056,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "para que sirve PuTTY.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 183483,
+      "mtime": 1793945961.0560863,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "Platonic Reasoning Open-World Multimodal Reasoning Without Training on Paired Data.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 5161983,
+      "mtime": 1796852385.797101,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "play-and-go-main (1).zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 30721605,
+      "mtime": 1798154945.1829886,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "play-and-go-main.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 30633890,
+      "mtime": 1794497589.0715418,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "Por_qué_el_marcador_sigue_en_cero.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 27700386,
+      "mtime": 1797440680.4488933,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "portada.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 274998,
+      "mtime": 1795804375.0305264,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "portafolio_ugc_editorial_marketing_empresarial.html",
+      "kind": "file",
+      "ext": ".html",
+      "bytes": 83371,
+      "mtime": 1796584235.895554,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "PPNeueMontreal-SemiBold.421b68ef.woff2",
+      "kind": "file",
+      "ext": ".woff2",
+      "bytes": 54256,
+      "mtime": 1798083353.9441211,
+      "categoria": "Otro"
+    },
+    {
+      "name": "pqc-envelope.yml",
+      "kind": "file",
+      "ext": ".yml",
+      "bytes": 263,
+      "mtime": 1797525924.664968,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "Presentación Épica Play & Go.pptx",
+      "kind": "file",
+      "ext": ".pptx",
+      "bytes": 214868,
+      "mtime": 1794106392.1811838,
+      "categoria": "Otro"
+    },
+    {
+      "name": "primary.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 913,
+      "mtime": 1798121288.358993,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "PRIMUS Identity, Governance, and Verification for Multi-Agent Federations.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 455426,
+      "mtime": 1797359267.4500508,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "ProgramGen Scalable Environment Construction for Long-Horizon Coding Agents (1).pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 1299435,
+      "mtime": 1797211398.1889682,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "ProgramGen Scalable Environment Construction for Long-Horizon Coding Agents.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 1299435,
+      "mtime": 1797204628.5582588,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "promo.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 72414044,
+      "mtime": 1795065722.843332,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "Pronunciamiento_Oficial_TAMV_Online_Network_CEIGB.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 44407,
+      "mtime": 1795695646.6055152,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "Pronunciamiento_TAMV_Online_Network_CEIGB.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 41283,
+      "mtime": 1795691580.6027734,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "Protocolos_experimentales_TAMV.csv",
+      "kind": "file",
+      "ext": ".csv",
+      "bytes": 6199,
+      "mtime": 1794903028.8007019,
+      "categoria": "Otro"
+    },
+    {
+      "name": "pyproject.toml",
+      "kind": "file",
+      "ext": ".toml",
+      "bytes": 313,
+      "mtime": 1798121270.7061803,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "Qoder-win-x64-user.exe",
+      "kind": "file",
+      "ext": ".exe",
+      "bytes": 268527720,
+      "mtime": 1794680115.8256283,
+      "categoria": "Otro"
+    },
+    {
+      "name": "QuaNTUM A Modular Quantum Communication Testbed for Scalable Fiber and Satellite Integration.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 568589,
+      "mtime": 1797236506.9461968,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 653021,
+      "mtime": 1797204586.2237618,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Quantum Computation and Quantum Information.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 352005,
+      "mtime": 1797236509.8700588,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Quantum error correction below the surface code threshold.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 3825803,
+      "mtime": 1797236532.1934638,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Quantum repeaters From quantum networks to the quantum internet.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 14420039,
+      "mtime": 1797236549.714712,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "que-es-el-contenido-ugc.webp",
+      "kind": "file",
+      "ext": ".webp",
+      "bytes": 55654,
+      "mtime": 1796599389.9702816,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "r.pkl",
+      "kind": "file",
+      "ext": ".pkl",
+      "bytes": 782,
+      "mtime": 1797939776.5601068,
+      "categoria": "Otro"
+    },
+    {
+      "name": "README.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 31050,
+      "mtime": 1794473750.2757792,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "README.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 2908,
+      "mtime": 1797311757.1335478,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "README_1.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 3950,
+      "mtime": 1797572909.4593081,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "README_TAMV_ONLINE_NETWORK_INSTITUCIONAL_FINAL.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 23993,
+      "mtime": 1798052636.011259,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "READMEnuevo2.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 17120,
+      "mtime": 1795447464.0071626,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "receipt.conformance.test.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 1787,
+      "mtime": 1797133229.4925559,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "receipt.conformance.test_V2.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 1787,
+      "mtime": 1797133921.6236544,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "receipt.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 4832,
+      "mtime": 1797133219.0081391,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "receipt_V2.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 4832,
+      "mtime": 1797133970.8789482,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "recovery.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 5281,
+      "mtime": 1795511508.4786272,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "RECUPERACION-GITHUB-OsoPanda1.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 4209,
+      "mtime": 1794449108.4721837,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "registry.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 5516,
+      "mtime": 1794473999.7371287,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "Reporte sobre la Arquitectura, Ecosistema y Soberanía Tecnológica de Anubis Villaseñor (Edwin Oswaldo Castillo Trejo).pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 145916,
+      "mtime": 1793952632.543577,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "request.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 216,
+      "mtime": 1794947775.3083844,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "respuestasenado.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 44407,
+      "mtime": 1795695254.656284,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "Resumen Ejecutivo.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 113975,
+      "mtime": 1794246157.2586267,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "ROADMAP.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 37336,
+      "mtime": 1795153908.2182782,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "ROADMAP.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 1121,
+      "mtime": 1794473795.2193265,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "rooms1.avif",
+      "kind": "file",
+      "ext": ".avif",
+      "bytes": 26874,
+      "mtime": 1794451399.1618578,
+      "categoria": "Otro"
+    },
+    {
+      "name": "rooms2.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 109920,
+      "mtime": 1794451416.1545863,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "rooms3.avif",
+      "kind": "file",
+      "ext": ".avif",
+      "bytes": 33682,
+      "mtime": 1794451457.2918303,
+      "categoria": "Otro"
+    },
+    {
+      "name": "Santuario digital futurista de TAMV.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 3245017,
+      "mtime": 1795669045.5003977,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "scab026.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 396841,
+      "mtime": 1797618397.1270344,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "Screenshot_20230103-234105-154.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 1021208,
+      "mtime": 1795861531.2006698,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Screenshot_20261206171948.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 824514,
+      "mtime": 1796599191.8653743,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Screenshot_20261206172046.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 430168,
+      "mtime": 1796599250.0735717,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Screenshot_20261206172117.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 694601,
+      "mtime": 1796599280.6216285,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "search-papers.bib",
+      "kind": "file",
+      "ext": ".bib",
+      "bytes": 100646,
+      "mtime": 1795845502.8345678,
+      "categoria": "Otro"
+    },
+    {
+      "name": "search-papers.ris",
+      "kind": "file",
+      "ext": ".ris",
+      "bytes": 84488,
+      "mtime": 1797351732.8370917,
+      "categoria": "Otro"
+    },
+    {
+      "name": "SECURITY.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 37925,
+      "mtime": 1795153922.6305392,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "SECURITY.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 1544,
+      "mtime": 1794473805.710541,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "serve.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 849,
+      "mtime": 1798121055.1799457,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "service.cpython-312.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 14854,
+      "mtime": 1798121436.9246373,
+      "categoria": "Otro"
+    },
+    {
+      "name": "service.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 10626,
+      "mtime": 1798121334.8531768,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "Set-Theoretic Blockchains.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 409070,
+      "mtime": 1797132053.1890147,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 300,
+      "mtime": 1794730795.3054283,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "SHA256SUMS_gateway_v1.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 186,
+      "mtime": 1797572959.423457,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "SHA256SUMS_gateway_v2.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 189,
+      "mtime": 1797573028.6800828,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "sim_results.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 1295,
+      "mtime": 1797525908.2319007,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "skills-loader.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 1326,
+      "mtime": 1794474011.063185,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "SKILLS.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 57885,
+      "mtime": 1795153932.5243318,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "SKILLS.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 1778,
+      "mtime": 1794473813.377559,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "Skynet Despertó_ Alerta vs Información.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 3068215,
+      "mtime": 1796976739.38694,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "Soberanía_digital_desde_Mineral_del_Monte.m4a",
+      "kind": "file",
+      "ext": ".m4a",
+      "bytes": 14572326,
+      "mtime": 1797358198.5893166,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "stress_memory.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 3039,
+      "mtime": 1796618557.1322541,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "stress_results.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 1183,
+      "mtime": 1796618546.0621934,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "stress_test.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 2437,
+      "mtime": 1796527207.8463829,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "Supersonic Fracture Proved From the Interatomic Potential.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 3330217,
+      "mtime": 1797204553.5222573,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "TAMV Creator Intelligence_ Innovación Soberana.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2533256,
+      "mtime": 1794772205.6584797,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "TAMV Enterprise_ paquete de implementación v1.0 (ZIP).zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 18624,
+      "mtime": 1798321567.3898237,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "TAMV MSR evolucionada_ versión 2.0.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 843846,
+      "mtime": 1796635903.4125395,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV Native Intelligence Ecosystem 2.0.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 98875,
+      "mtime": 1797939437.6128507,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV Online Network investigación unificada y tesis para Frontiers.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 478299,
+      "mtime": 1796105914.011217,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "TAMV Online Network — Investigación Unificada y Tesis para Frontiers Vol. II.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 32752,
+      "mtime": 1796167948.9006364,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV Online Network.html",
+      "kind": "file",
+      "ext": ".html",
+      "bytes": 5948665,
+      "mtime": 1795439300.9298325,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "TAMV Online – Sistema de Evolución Autónoma.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 128060,
+      "mtime": 1796704169.4603915,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV Online – Sistema de Evolución Autónoma.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 651183,
+      "mtime": 1796782900.8830233,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "tamv-audio-imagenes-archivos.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 2183031,
+      "mtime": 1797664078.3083396,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "tamv-cognitive-hardening.patch",
+      "kind": "file",
+      "ext": ".patch",
+      "bytes": 30537,
+      "mtime": 1798072530.495239,
+      "categoria": "Parche / diff"
+    },
+    {
+      "name": "tamv-core.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 36531,
+      "mtime": 1798050012.0692039,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "tamv-creator-intelligence-main (1).zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 368893,
+      "mtime": 1794590222.4427085,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "tamv-creator-intelligence-main (2).zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 863354,
+      "mtime": 1794760388.72144,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "tamv-creator-intelligence-main (3).zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 6314001,
+      "mtime": 1795115746.6854558,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "tamv-creator-intelligence-main.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 337604,
+      "mtime": 1794547351.5667272,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "tamv-creator-intelligence-v2.0.0.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 693685,
+      "mtime": 1794678519.7932992,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "tamv-creator-intelligence-v2.0.0.zip.sha256",
+      "kind": "file",
+      "ext": ".sha256",
+      "bytes": 104,
+      "mtime": 1794678520.4729712,
+      "categoria": "Otro"
+    },
+    {
+      "name": "tamv-creator-intelligence-v3.0.0.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 804679,
+      "mtime": 1794723652.1268668,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "tamv-creator-intelligence-v3.0.0.zip.sha256",
+      "kind": "file",
+      "ext": ".sha256",
+      "bytes": 102,
+      "mtime": 1794723656.2936554,
+      "categoria": "Otro"
+    },
+    {
+      "name": "tamv-creator-intelligence-v3.0.1.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 981910,
+      "mtime": 1794861710.2560997,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "tamv-creator-intelligence-v3.0.1.zip.sha256",
+      "kind": "file",
+      "ext": ".sha256",
+      "bytes": 104,
+      "mtime": 1794861714.955796,
+      "categoria": "Otro"
+    },
+    {
+      "name": "tamv-hcu-integration.bundle",
+      "kind": "file",
+      "ext": ".bundle",
+      "bytes": 88098,
+      "mtime": 1795145202.8308265,
+      "categoria": "Otro"
+    },
+    {
+      "name": "TAMV-literature-roadmap-v1.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 716877,
+      "mtime": 1797827442.7204638,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "tamv-msr-0.1.0.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 37939,
+      "mtime": 1796073317.635838,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "TAMV-multiuniverso-architecture-v1.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 703040,
+      "mtime": 1797827474.934844,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV-Native-Intelligence-Ecosystem-3.0.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 54273,
+      "mtime": 1797939788.7494192,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "tamv-native.test.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 787,
+      "mtime": 1795447521.23233,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "tamv-onex-native.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 7920,
+      "mtime": 1795511429.3762136,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "tamv-recovery.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 3902,
+      "mtime": 1795458003.4975424,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "TAMV-section-evidence-v1.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 703870,
+      "mtime": 1797827493.447254,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "tamv-test-after-setup.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 19632,
+      "mtime": 1794970522.0852573,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "tamv-test-baseline.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 13964,
+      "mtime": 1794969999.422859,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "tamv-test-current.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 15696,
+      "mtime": 1794969889.782995,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "tamv-test-final.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 572,
+      "mtime": 1794970904.3764582,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "tamv-test-with-art.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 6034,
+      "mtime": 1794970416.848514,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "TAMV-v4.0-Documento-Final.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 35656,
+      "mtime": 1796801890.687978,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV-v4.0-Parte-I.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 15399,
+      "mtime": 1796782531.842698,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV-v4.0-Parte-II.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 21240,
+      "mtime": 1796782974.0579805,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV-v4.0-Parte-III.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 18650,
+      "mtime": 1796783833.7976258,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV-v4.0-Parte-IV.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 17470,
+      "mtime": 1796787973.7334363,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV-v4.0-Parte-V.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 16021,
+      "mtime": 1796802008.7147317,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV-v4.0-Parte-VI.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 18723,
+      "mtime": 1796801100.907619,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "tamv1",
+      "kind": "file",
+      "ext": "",
+      "bytes": 13480640,
+      "mtime": 1796095660.6224344,
+      "categoria": "Otro"
+    },
+    {
+      "name": "tamv2026_01.docx.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 4133645,
+      "mtime": 1796717189.0760224,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "TAMV_ Construyamos el futuro juntos.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2498399,
+      "mtime": 1796102735.4617476,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "TAMV_ Ecosistema Digital Latinoamericano.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2453788,
+      "mtime": 1795830623.9422896,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "TAMV_ Inteligencia creadora del futuro.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2629561,
+      "mtime": 1794772079.0934017,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "TAMV_arquitectura_funcional_y_cuántica_viable.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 34630,
+      "mtime": 1795888034.315051,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV_Auditoria_Tecnica_Integral_2026-12-15.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 47715,
+      "mtime": 1797331387.7184033,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV_Central_v4_Source.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 20269,
+      "mtime": 1794756662.935633,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "TAMV_COMPENDIO_CANONICO_INTEGRAL_V1.0.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 109314,
+      "mtime": 1796030599.871084,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV_COMPENDIO_CANONICO_INTEGRALreal_V1.0.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 452772,
+      "mtime": 1796030621.964042,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "TAMV_Creator_Intelligence_Auditoria_Interna_Confidencial.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 51791,
+      "mtime": 1795116683.6596975,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "TAMV_Creator_Intelligence_Final_v1.0.0.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 18613,
+      "mtime": 1794738451.8687105,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "TAMV_Creator_Intelligence_Informe_Publico_Inversionistas.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 46606,
+      "mtime": 1795116669.964727,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "TAMV_Creator_Intelligence_v4_executable_reference.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 12552,
+      "mtime": 1795029895.80328,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "TAMV_Dossier_Profesional2_v1.1.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 71871,
+      "mtime": 1794730828.2770355,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV_Dossier_Profesional_v1.1.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 45541,
+      "mtime": 1794730793.6436307,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV_Dossier_Profesional_v1.1.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 17166,
+      "mtime": 1794730846.15264,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "TAMV_Dossier_Profesional_v1.1.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 62889,
+      "mtime": 1794730855.3492844,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "TAMV_Frontiers_Vol_II_Manuscrito_ES_v0.1.0.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 26957,
+      "mtime": 1795933127.1924124,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV_Gateway_v1.0_Fusion.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 106441,
+      "mtime": 1797573038.2746234,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "tamv_gateway_v1.0_fusion.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 27117,
+      "mtime": 1797572951.189644,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "TAMV_gobernanza_de_IA_y_soberania_digital (1).docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 26542,
+      "mtime": 1795883864.5934317,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV_gobernanza_de_IA_y_soberania_digital.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 26543,
+      "mtime": 1795876229.337561,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV_GovCore_3_executable_reference.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 13682,
+      "mtime": 1794947814.0678856,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "TAMV_Governance_Skills_Pack_v2.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 15782,
+      "mtime": 1794933940.6867526,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "TAMV_Hyper_Core_Turbo_Master.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 62991,
+      "mtime": 1797835141.2946472,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV_MD_X4_LATAMV_FRONTIERS_VOL2_DOSSIER_SOVEREIGN_FINAL.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 97103,
+      "mtime": 1795926414.151464,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV_MD_X4_LATAMV_FRONTIERS_VOL2_DOSSIER_SOVEREIGN_FINAL.pdf.crdownload",
+      "kind": "file",
+      "ext": ".crdownload",
+      "bytes": 288902,
+      "mtime": 1795934121.264809,
+      "categoria": "Otro"
+    },
+    {
+      "name": "TAMV_MSR_HYPER_DEFINITIVO_MODULO_COMPLETO.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 42893,
+      "mtime": 1796072434.9569242,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "TAMV_MSR_Isabella_Documento_Final.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 141591,
+      "mtime": 1796527144.5025895,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "TAMV_ONEX_NATIVE_SPEC.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 2839,
+      "mtime": 1795511470.0714214,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "TAMV_Online_Network_Investigacion_Frontiers.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 39235,
+      "mtime": 1794371885.315948,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TAMV_Online_Network_Investigacion_Frontiers.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 324218,
+      "mtime": 1794372310.703096,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "tamv_pack_audit_and_hardened_attribution_engine.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 2532,
+      "mtime": 1794548280.5717902,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "tamv_pqc_bridge_bundle.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 7136,
+      "mtime": 1797525917.4637868,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "TAMV_PQC_Bridge_Propuesta_Final.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 23290,
+      "mtime": 1797526053.485116,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "TAMV_PQC_Bridge_Propuesta_Final_v1.1.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 27083,
+      "mtime": 1797526008.551552,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "TAMV_PQC_Bridge_Propuesta_Final_v1.1.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 94514,
+      "mtime": 1797526016.0714874,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "TAMV_Que_es_hoy_TAMV_Online_Network_REESCRITO.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 102703,
+      "mtime": 1797331108.583935,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "TAMV_Skills_Specifications.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 8518,
+      "mtime": 1794778488.3484461,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "tamvlogo1.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 144810,
+      "mtime": 1793939938.1938426,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "tamvonline-deck.pdf",
+      "kind": "file",
+      "ext": ".pdf",
+      "bytes": 65232,
+      "mtime": 1797231352.5824287,
+      "categoria": "Documento (PDF)"
+    },
+    {
+      "name": "tamvonline-weboficial.com-main.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 472296,
+      "mtime": 1795625672.1072326,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "Tecnología_soberana_desde_Real_del_Monte.m4a",
+      "kind": "file",
+      "ext": ".m4a",
+      "bytes": 10413889,
+      "mtime": 1797440621.6154115,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "Telegram.apk",
+      "kind": "file",
+      "ext": ".apk",
+      "bytes": 81653599,
+      "mtime": 1795389759.752,
+      "categoria": "Otro"
+    },
+    {
+      "name": "tesis_doctoral_y_caso_de_estudio_gobernanza_tamv.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 69978,
+      "mtime": 1794903762.1749754,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "TESISTAMV2026.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 321779,
+      "mtime": 1794896106.210057,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TEST-RESULTS.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 2412,
+      "mtime": 1794947693.3219903,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "test.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 18,
+      "mtime": 1795542858.4138305,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "test.mjs",
+      "kind": "file",
+      "ext": ".mjs",
+      "bytes": 36519,
+      "mtime": 1797572898.3584948,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "test_1.mjs",
+      "kind": "file",
+      "ext": ".mjs",
+      "bytes": 15243,
+      "mtime": 1797572909.759205,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "test_all.cpython-312.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 13026,
+      "mtime": 1796618535.9649289,
+      "categoria": "Otro"
+    },
+    {
+      "name": "test_all.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 5926,
+      "mtime": 1796618516.4664648,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "test_canon_merkle.cpython-312-pytest-8.3.5.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 17152,
+      "mtime": 1798121363.6971328,
+      "categoria": "Otro"
+    },
+    {
+      "name": "test_chain.cpython-312-pytest-8.3.5.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 9302,
+      "mtime": 1796527264.8522465,
+      "categoria": "Otro"
+    },
+    {
+      "name": "test_chain.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 1235,
+      "mtime": 1796527229.374444,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "test_core.cpython-312-pytest-8.3.5.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 10583,
+      "mtime": 1798121383.1531322,
+      "categoria": "Otro"
+    },
+    {
+      "name": "test_govcore.cpython-312.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 19449,
+      "mtime": 1794947763.403095,
+      "categoria": "Otro"
+    },
+    {
+      "name": "test_gw1.cpython-312-pytest-8.3.5.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 78576,
+      "mtime": 1797572984.2529495,
+      "categoria": "Otro"
+    },
+    {
+      "name": "test_http_e2e.cpython-312-pytest-8.3.5.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 16231,
+      "mtime": 1798121391.0150378,
+      "categoria": "Otro"
+    },
+    {
+      "name": "test_http_e2e.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 3138,
+      "mtime": 1798121302.3860674,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "test_journal.c",
+      "kind": "file",
+      "ext": ".c",
+      "bytes": 6976,
+      "mtime": 1797134003.6289086,
+      "categoria": "Otro"
+    },
+    {
+      "name": "test_policy.cpython-312-pytest-8.3.5.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 39799,
+      "mtime": 1797572977.0527227,
+      "categoria": "Otro"
+    },
+    {
+      "name": "test_policy.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 9313,
+      "mtime": 1797572995.2890933,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "TEST_RESULTS.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 854,
+      "mtime": 1795511457.1272943,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "test_service.cpython-312-pytest-8.3.5.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 29317,
+      "mtime": 1798121251.0879016,
+      "categoria": "Otro"
+    },
+    {
+      "name": "test_service.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 6971,
+      "mtime": 1798121260.372267,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "test_tamv_onex.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 3475,
+      "mtime": 1795511515.6053386,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "test_tamv_pqc_v1.cpython-312-pytest-8.3.5.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 21376,
+      "mtime": 1797525895.4455647,
+      "categoria": "Otro"
+    },
+    {
+      "name": "test_tamv_pqc_v1.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 2884,
+      "mtime": 1797525873.051952,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "test_vectors.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 975,
+      "mtime": 1798121312.210706,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "timeup.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 4980,
+      "mtime": 1796618455.2178798,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "tjg.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 1045,
+      "mtime": 1795447501.0867245,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "TOIP-0.2-Documentacion-Completa.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 54633,
+      "mtime": 1798121071.0682473,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "TOIP-0.2-paquete.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 47157,
+      "mtime": 1798121063.4453566,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "toip-vectors-0.2.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 3512,
+      "mtime": 1798121325.994486,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "token-oracle.pg.test.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 4236,
+      "mtime": 1797133753.4765625,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "token-oracle.pg.test_V2.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 4236,
+      "mtime": 1797133889.3359385,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "token-oracle.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 7643,
+      "mtime": 1797133938.2931118,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "Topología_de_la_Malla_Heptafederada_F1–F7_y_Distribución_C.html",
+      "kind": "file",
+      "ext": ".html",
+      "bytes": 98811,
+      "mtime": 1797659436.1641173,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "toy.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 820,
+      "mtime": 1796618529.2816586,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "tpg.ts",
+      "kind": "file",
+      "ext": ".ts",
+      "bytes": 543,
+      "mtime": 1795447509.3028362,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "tr_iler_cinematogr_fico_aaa_3d_play_go.html",
+      "kind": "file",
+      "ext": ".html",
+      "bytes": 30751,
+      "mtime": 1794106647.404068,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "Trono de Anubis_ La Élite.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 3674297,
+      "mtime": 1796967278.226046,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "tts_evidence_bridge.cpython-312.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 3716,
+      "mtime": 1796527252.8100991,
+      "categoria": "Otro"
+    },
+    {
+      "name": "tts_evidence_bridge.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 1901,
+      "mtime": 1796527221.1196442,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "u_k9wiszrfee-notify-169186.mp3",
+      "kind": "file",
+      "ext": ".mp3",
+      "bytes": 138762,
+      "mtime": 1797657589.726021,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "universfield-new-notification-033-480571.mp3",
+      "kind": "file",
+      "ext": ".mp3",
+      "bytes": 93622,
+      "mtime": 1797657533.3952742,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "universfield-new-notification-036-485897.mp3",
+      "kind": "file",
+      "ext": ".mp3",
+      "bytes": 76904,
+      "mtime": 1797657512.0143168,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "v1-README.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 615,
+      "mtime": 1798121109.5236886,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "v2-02-PROTOCOLO.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 6280,
+      "mtime": 1798121220.95565,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "v2-04-API.md",
+      "kind": "file",
+      "ext": ".md",
+      "bytes": 2433,
+      "mtime": 1798121197.39345,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "v2-conftest.cpython-312-pytest-8.3.5.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 1270,
+      "mtime": 1798121352.6187217,
+      "categoria": "Otro"
+    },
+    {
+      "name": "v2-SHA256SUMS.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 407,
+      "mtime": 1797526039.7880936,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "v2-TAMV-Native-Intelligence-Ecosystem-3.0.docx",
+      "kind": "file",
+      "ext": ".docx",
+      "bytes": 54273,
+      "mtime": 1797939858.366964,
+      "categoria": "Documento (Word)"
+    },
+    {
+      "name": "v2-test_service.cpython-312-pytest-8.3.5.pyc",
+      "kind": "file",
+      "ext": ".pyc",
+      "bytes": 29317,
+      "mtime": 1798121418.7815185,
+      "categoria": "Otro"
+    },
+    {
+      "name": "V2_0030_msr_v2_federated_quorum.sql",
+      "kind": "file",
+      "ext": ".sql",
+      "bytes": 6005,
+      "mtime": 1797133299.7825792,
+      "categoria": "Base de datos (SQL)"
+    },
+    {
+      "name": "v2tamv_gateway_v1.0_fusion.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 25556,
+      "mtime": 1797573059.2618988,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "Valeria Bautista_ Conexión que convierte.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 2408821,
+      "mtime": 1796597224.5800693,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "validation_report.json",
+      "kind": "file",
+      "ext": ".json",
+      "bytes": 568,
+      "mtime": 1796618584.1304033,
+      "categoria": "Datos / config"
+    },
+    {
+      "name": "vercel-home-final.html",
+      "kind": "file",
+      "ext": ".html",
+      "bytes": 34537,
+      "mtime": 1794971091.2657864,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "vercel-home.html",
+      "kind": "file",
+      "ext": ".html",
+      "bytes": 34537,
+      "mtime": 1794969040.5304825,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "vercel-recovery-codes-ecastillotrejo1983@gmail.com.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 169,
+      "mtime": 1795155081.2125537,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "vercel-recovery-codes-tamvonlinenetwork@outlook.es.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 169,
+      "mtime": 1794886526.836187,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "verification (1).txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 202294,
+      "mtime": 1797910339.14939,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "verification.txt",
+      "kind": "file",
+      "ext": ".txt",
+      "bytes": 3049,
+      "mtime": 1797909714.831516,
+      "categoria": "Documento (md/txt)"
+    },
+    {
+      "name": "verify_reference.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 1306,
+      "mtime": 1797133244.4638538,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "verify_reference_V2.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 1306,
+      "mtime": 1797133857.777493,
+      "categoria": "Código fuente"
+    },
+    {
+      "name": "VID-20240405-WA0213.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 836432,
+      "mtime": 1794719564.9568815,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "VID-20250102-WA0070.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 2943601,
+      "mtime": 1794720395.6998186,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "Video Project 4.srt",
+      "kind": "file",
+      "ext": ".srt",
+      "bytes": 26983,
+      "mtime": 1796712565.5544183,
+      "categoria": "Otro"
+    },
+    {
+      "name": "videoframe_9419.png",
+      "kind": "file",
+      "ext": ".png",
+      "bytes": 170643,
+      "mtime": 1795667555.6021283,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "videoplayback.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 2009090,
+      "mtime": 1797923205.265724,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "watermark-2024-05-30-034602991.mp4",
+      "kind": "file",
+      "ext": ".mp4",
+      "bytes": 3748381,
+      "mtime": 1794719720.4757829,
+      "categoria": "Media (audio/video)"
+    },
+    {
+      "name": "watermarked_img_10147584531565725927.webp",
+      "kind": "file",
+      "ext": ".webp",
+      "bytes": 103384,
+      "mtime": 1795064067.4983175,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "watermarked_img_11357726513173431847.webp",
+      "kind": "file",
+      "ext": ".webp",
+      "bytes": 438548,
+      "mtime": 1797483458.6218653,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "watermarked_img_11738015093994631801.webp",
+      "kind": "file",
+      "ext": ".webp",
+      "bytes": 203836,
+      "mtime": 1796960097.059477,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "watermarked_img_15174232265457886154.webp",
+      "kind": "file",
+      "ext": ".webp",
+      "bytes": 270876,
+      "mtime": 1795602508.6508424,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "watermarked_img_5313461406948528163 (1).webp",
+      "kind": "file",
+      "ext": ".webp",
+      "bytes": 364546,
+      "mtime": 1798069017.348028,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "xclusive-by-TAMV-Online-main (1).zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 13675090,
+      "mtime": 1794586506.4550664,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "xclusive-by-TAMV-Online-main-updated-2026-11-16.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 13689169,
+      "mtime": 1794877379.5434256,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "xclusive-by-TAMV-Online-main.zip",
+      "kind": "file",
+      "ext": ".zip",
+      "bytes": 5768043,
+      "mtime": 1794445754.8340843,
+      "categoria": "Archivo comprimido"
+    },
+    {
+      "name": "YO.jpeg",
+      "kind": "file",
+      "ext": ".jpeg",
+      "bytes": 338423,
+      "mtime": 1794575892.2841005,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "yunnn.jpg",
+      "kind": "file",
+      "ext": ".jpg",
+      "bytes": 7372,
+      "mtime": 1795854512.7362497,
+      "categoria": "Imagen"
+    },
+    {
+      "name": "zo_c8.py",
+      "kind": "file",
+      "ext": ".py",
+      "bytes": 2460,
+      "mtime": 1796618465.7078018,
+      "categoria": "Código fuente"
+    }
+  ],
+  "meta": {
+    "titulo": "Corpus local de soporte TAMV",
+    "corte": "2026-12-26",
+    "base": "C:\\Users\\tamvo\\Downloads",
+    "nota": "Inventario de archivos y carpetas locales usados como evidencia y soporte de unificación. La propiedad y titularidad de todo el contenido pertenece exclusivamente a Edwin Oswaldo Castillo Trejo (Anubis Villaseñor).",
+    "total": 763,
+    "totalBytes": 18023720274,
+    "porCategoria": {
+      "Imagen": 159,
+      "Otro": 95,
+      "Código fuente": 90,
+      "Documento (md/txt)": 86,
+      "Documento (PDF)": 79,
+      "Documento (Word)": 68,
+      "Media (audio/video)": 61,
+      "Archivo comprimido": 58,
+      "Datos / config": 27,
+      "Proyecto TAMV": 15,
+      "Proyecto Isabella": 7,
+      "Parche / diff": 6,
+      "Carpeta": 5,
+      "Trabajo/soporte": 3,
+      "Base de datos (SQL)": 3,
+      "Hub de unificación": 1
+    }
+  }
+}

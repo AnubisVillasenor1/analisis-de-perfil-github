@@ -1,0 +1,158 @@
+{
+  "perfil": {
+    "login": "AnubisVillasenor1",
+    "name": "Edwin Oswaldo Castillo Trejo",
+    "company": "TAMV ONLINE NETWORK",
+    "blog": "https://portafolio-edwin.lovable.app/",
+    "location": "Mineral del Monte",
+    "bio": "Arquitecto de Sistemas & Full-Stack. Liderando METAVERSO TAMV y arquitecturas de soberanía digital. ORCID: 0009-0008-5050-1539",
+    "orcid": "0009-0008-5050-1539",
+    "public_repos": 14,
+    "created_at": "2026-10-16",
+    "updated_at": "2026-12-17",
+    "url": "https://github.com/AnubisVillasenor1"
+  },
+  "repos": [
+    {
+      "name": "analisis-de-perfil-github",
+      "language": "TypeScript",
+      "description": null,
+      "stars": 0,
+      "fork": false,
+      "url": "https://github.com/AnubisVillasenor1/analisis-de-perfil-github",
+      "pushed": "2026-12-26T21:55:13Z",
+      "size": 0
+    },
+    {
+      "name": "audita-chat-request",
+      "language": "TypeScript",
+      "description": null,
+      "stars": 0,
+      "fork": false,
+      "url": "https://github.com/AnubisVillasenor1/audita-chat-request",
+      "pushed": "2026-12-26T20:20:59Z",
+      "size": 30198
+    },
+    {
+      "name": "archivos-tamv",
+      "language": "TeX",
+      "description": "compilacion filosofica conceptual tecnica",
+      "stars": 0,
+      "fork": false,
+      "url": "https://github.com/AnubisVillasenor1/archivos-tamv",
+      "pushed": "2026-12-24T17:25:48Z",
+      "size": 49070
+    },
+    {
+      "name": "desarrollo-tamv-online-network",
+      "language": "TypeScript",
+      "description": "TAMV ONLINE Open Science, Plataforma independiente, open science latinoamericana, del pueblo para el pueblo, Apoya el proyeto hagamos visible la innovacion independiente",
+      "stars": 0,
+      "fork": true,
+      "url": "https://github.com/AnubisVillasenor1/desarrollo-tamv-online-network",
+      "pushed": "2026-12-25T02:49:18Z",
+      "size": 75051
+    },
+    {
+      "name": "tamv-creator-intelligence",
+      "language": "TypeScript",
+      "description": "Plataforma empresarial de gobernanza creativa para la red TAMV ONLINE NETWORK (PLAY & GO). Integra cuatro habilidades públicas, 37 contratos internos y una arquitectura basada en supervisión humana para transformar propuestas de inteligencia artificial en decisiones revisables, auditables y trazables.",
+      "stars": 0,
+      "fork": false,
+      "url": "https://github.com/AnubisVillasenor1/tamv-creator-intelligence",
+      "pushed": "2026-12-23T03:33:33Z",
+      "size": 7231
+    },
+    {
+      "name": "antihackeosocial",
+      "language": null,
+      "description": null,
+      "stars": 0,
+      "fork": false,
+      "url": "https://github.com/AnubisVillasenor1/antihackeosocial",
+      "pushed": "2026-11-18T23:06:10Z",
+      "size": 0
+    },
+    {
+      "name": "play-and-go",
+      "language": "TypeScript",
+      "description": "Plataforma propiedad de TAMV ONLINE NETWOEK Orgullosamente Realmontenses. ",
+      "stars": 0,
+      "fork": false,
+      "url": "https://github.com/AnubisVillasenor1/play-and-go",
+      "pushed": "2026-12-24T15:31:12Z",
+      "size": 31040
+    },
+    {
+      "name": "ISABELLA-VERSION-TERMINUS-V6",
+      "language": "TypeScript",
+      "description": "ISABELLA VILLASEÑOR AI, SISTEMA DE GOBERNANZA Y TRASABILIDAD AUDITABLE PARA CONTROL SEGURO MONITOREADO Y AUDITABLE PARA AGENTES DE AI ",
+      "stars": 0,
+      "fork": true,
+      "url": "https://github.com/AnubisVillasenor1/ISABELLA-VERSION-TERMINUS-V6",
+      "pushed": "2026-12-23T17:45:31Z",
+      "size": 60512
+    },
+    {
+      "name": "xclusive-by-TAMV-Online",
+      "language": "TypeScript",
+      "description": null,
+      "stars": 0,
+      "fork": false,
+      "url": "https://github.com/AnubisVillasenor1/xclusive-by-TAMV-Online",
+      "pushed": "2026-11-17T01:02:35Z",
+      "size": 99323
+    },
+    {
+      "name": "elegancia-nica",
+      "language": "TypeScript",
+      "description": null,
+      "stars": 0,
+      "fork": false,
+      "url": "https://github.com/AnubisVillasenor1/elegancia-nica",
+      "pushed": "2026-11-09T17:06:30Z",
+      "size": 363
+    },
+    {
+      "name": "anubisVillasenor1",
+      "language": null,
+      "description": "Orgullosamente Latinoamericano",
+      "stars": 0,
+      "fork": false,
+      "url": "https://github.com/AnubisVillasenor1/anubisVillasenor1",
+      "pushed": "2026-11-13T08:34:46Z",
+      "size": 20
+    },
+    {
+      "name": "compilacion-isabella",
+      "language": "HTML",
+      "description": "compilacion de investigacion documental conceptual filosofica y tecnica",
+      "stars": 0,
+      "fork": false,
+      "url": "https://github.com/AnubisVillasenor1/compilacion-isabella",
+      "pushed": "2026-12-24T08:39:13Z",
+      "size": 16592
+    },
+    {
+      "name": "proyecto-isabella-cero",
+      "language": "TypeScript",
+      "description": null,
+      "stars": 0,
+      "fork": false,
+      "url": "https://github.com/AnubisVillasenor1/proyecto-isabella-cero",
+      "pushed": "2026-12-24T15:32:25Z",
+      "size": 203
+    },
+    {
+      "name": "create-isabella-ai-do",
+      "language": "TypeScript",
+      "description": null,
+      "stars": 0,
+      "fork": false,
+      "url": "https://github.com/AnubisVillasenor1/create-isabella-ai-do",
+      "pushed": "2026-12-24T15:39:22Z",
+      "size": 93425
+    }
+  ],
+  "corte": "2026-12-26"
+}

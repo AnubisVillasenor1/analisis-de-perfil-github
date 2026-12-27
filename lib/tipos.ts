@@ -214,3 +214,95 @@ export interface Perfil {
   destacados: Destacado[]
   repos: Repo[]
 }
+
+/* Inventario literal / especificación */
+export interface Propiedad {
+  titular: string
+  nombreArtistico: string
+  declaracion: string
+  contactoPublico: string
+  orcid: string
+  isni: string
+}
+
+export interface RepoInventario {
+  nombre: string
+  stack: string
+  funcion: string
+  evidencia: string
+  estadoEvidencia: string
+}
+
+export interface ModuloInventario { nombre: string; funcion: string }
+export interface DependenciaInventario { origen: string; destino: string; detalle: string; evidencia: string }
+export interface Especificacion {
+  id: string
+  nombre: string
+  entradas: string[]
+  reglas: string[]
+  salidas: string[]
+  dependencias: string[]
+  noConsta: string
+}
+export interface Duplicidad { titulo: string; detalle: string; evidencia: string }
+export interface FasePlan { fase: number; nombre: string; acciones: string[] }
+
+export interface Inventario {
+  meta: { titulo: string; corte: string; fuente: string; nota: string }
+  propiedad: Propiedad
+  repositorios: RepoInventario[]
+  modulos: ModuloInventario[]
+  archivosDocumentados: string[]
+  ramas: { convencionales: string[]; especificas: string[] }
+  herramientas: { tipo: string; items: string[] }[]
+  dependencias: DependenciaInventario[]
+  especificaciones: Especificacion[]
+  planUnificacion: { duplicidades: Duplicidad[]; fases: FasePlan[]; faltantes: string[] }
+}
+
+/* Perfil Anubis */
+export interface RepoAnubis {
+  name: string
+  language: string | null
+  description: string | null
+  stars: number
+  fork: boolean
+  url: string
+  pushed: string
+  size: number
+}
+export interface PerfilAnubis {
+  perfil: {
+    login: string
+    name: string
+    company: string
+    blog: string
+    location: string
+    bio: string
+    orcid: string
+    public_repos: number
+    created_at: string
+    updated_at: string
+    url: string
+  }
+  repos: RepoAnubis[]
+  corte: string
+}
+
+/* Corpus local */
+export interface ItemLocal {
+  name: string
+  kind: 'dir' | 'file'
+  ext: string
+  bytes: number
+  mtime: number
+  categoria: string
+  bytesHuman: number
+}
+export interface LocalCorpus {
+  base: string
+  count: number
+  byExt: Record<string, number>
+  meta: { titulo: string; corte: string; base: string; nota: string; total: number; totalBytes: number; porCategoria: Record<string, number> }
+  items: ItemLocal[]
+}

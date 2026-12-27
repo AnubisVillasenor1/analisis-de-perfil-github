@@ -1,0 +1,422 @@
+{
+  "meta": {
+    "titulo": "Inventario literal y plan de unificación TAMV",
+    "corte": "2026-12-26",
+    "fuente": "Inventario literal proporcionado por el titular del proyecto (perfiles OsoPanda1 / AnubisVillasenor1, TAMV-ONLINE-NET) + fuentes públicas citadas + corpus local",
+    "nota": "Solo se incluyen elementos confirmados por la fuente. Cuando un dato no aparece en la fuente se marca como NO CONSTA EN LA FUENTE."
+  },
+  "propiedad": {
+    "titular": "Edwin Oswaldo Castillo Trejo",
+    "nombreArtistico": "Anubis Villaseñor",
+    "declaracion": "Proyecto y ecosistema TAMV de propiedad exclusiva de Edwin Oswaldo Castillo Trejo (conocido como Anubis Villaseñor). Ninguna otra persona figura ni debe figurar como propietaria, socia, copropietaria, cofundadora ni con titularidad similar sobre este proyecto, su código, su documentación o sus activos.",
+    "contactoPublico": "anubiscastillo@visitarealdelmonte.online",
+    "orcid": "0009-0008-5050-1539",
+    "isni": "0000000531699229"
+  },
+  "repositorios": [
+    {
+      "nombre": "OsoPanda1/OsoPanda1",
+      "stack": "Python",
+      "funcion": "Repositorio personal del perfil que almacena el README.md institucional con la declaración de Infraestructura Civilizatoria, topología de 5 capas, matriz de runtime, reglas de gobernanza técnica y plantillas de auditoría.",
+      "evidencia": "README institucional del perfil",
+      "estadoEvidencia": "declarado"
+    },
+    {
+      "nombre": "OsoPanda1/desarrollo-tamv-online-network",
+      "stack": "NO CONSTA EN LA FUENTE (menciona integración shadcn 4.23.1→4.24.1, stack Docker y Vercel PAT)",
+      "funcion": "Repositorio principal de desarrollo donde se consolidan PRs de infraestructura, unificación del runtime de Isabella AI, sidecars de monitoreo, bridges de Figshare, observatorio 3D HCU, consentimiento de ML y parches de autenticación.",
+      "evidencia": "PRs #133,#145,#152,#153,#155,#156,#157,#166,#167,#169,#171,#172,#173,#179,#201",
+      "estadoEvidencia": "declarado"
+    },
+    {
+      "nombre": "OsoPanda1/ugc-con-estilo",
+      "stack": "TypeScript",
+      "funcion": "Plataforma de experiencia UGC del ecosistema TAMV: CMS privado, biblioteca multimedia, testimonios moderados de clientes, gestión de tarifas/paquetes comerciales y flujos de integración con WhatsApp.",
+      "evidencia": "Ficha de repositorio",
+      "estadoEvidencia": "declarado"
+    },
+    {
+      "nombre": "OsoPanda1/VELIA-RUNWAY",
+      "stack": "TypeScript",
+      "funcion": "Aplicación para pasarela editorial visual, gestión de shortlist resiliente, validación de perfil, release gates, auditorías de seguridad en Supabase y pruebas de regresión.",
+      "evidencia": "PR #3, PR #5",
+      "estadoEvidencia": "declarado"
+    },
+    {
+      "nombre": "OsoPanda1/metaversotamv4",
+      "stack": "TypeScript",
+      "funcion": "Repositorio creado el 24 de diciembre de 2026. Su especificación funcional detallada NO CONSTA EN LA FUENTE.",
+      "evidencia": "Metadato de creación (2026-12-24)",
+      "estadoEvidencia": "declarado"
+    },
+    {
+      "nombre": "OsoPanda1/tamv-creator-intelligence (también citado como AnubisVillasenor1/tamv-creator-intelligence)",
+      "stack": "TypeScript",
+      "funcion": "SDK de inteligencia y gobernanza; exporta la función createPermitGovernance y los tipos de gobernanza para Supabase.",
+      "evidencia": "PR #60",
+      "estadoEvidencia": "declarado"
+    },
+    {
+      "nombre": "OsoPanda1/ISABELLA-VERSION-TERMINUS-V6 (también citado como AnubisVillasenor1/ISABELLA-VERSION-TERMINUS-V6)",
+      "stack": "NO CONSTA EN LA FUENTE",
+      "funcion": "Recuperación de corpus nativo de Isabella AI mediante RAG híbrido y auditorías de preparación para producción (production readiness audit).",
+      "evidencia": "PR #66",
+      "estadoEvidencia": "declarado"
+    },
+    {
+      "nombre": "OsoPanda1/isabella-ai-tina",
+      "stack": "NO CONSTA EN LA FUENTE",
+      "funcion": "Runtime operacional de producción de Isabella AI.",
+      "evidencia": "Ficha de repositorio",
+      "estadoEvidencia": "declarado"
+    },
+    {
+      "nombre": "OsoPanda1/isabella-s-core-intelligence",
+      "stack": "NO CONSTA EN LA FUENTE",
+      "funcion": "Repositorio del núcleo de inteligencia de Isabella.",
+      "evidencia": "Ficha de repositorio",
+      "estadoEvidencia": "declarado"
+    },
+    {
+      "nombre": "OsoPanda1/visitarealdelmonte",
+      "stack": "NO CONSTA EN LA FUENTE",
+      "funcion": "Repositorio del ecosistema territorial.",
+      "evidencia": "Ficha de repositorio",
+      "estadoEvidencia": "declarado"
+    }
+  ],
+  "modulos": [
+    {
+      "nombre": "MD-X4 (Kernel de Soberanía y Federación)",
+      "funcion": "Orquestación de nodos federados, contratos API, políticas de datos, control de migraciones y recuperación de fallos."
+    },
+    {
+      "nombre": "RDM-TOS (Sistema Operativo Territorial)",
+      "funcion": "Gestión de expedientes, eventos, alertas, dinámicas económicas locales y memoria operacional local."
+    },
+    {
+      "nombre": "Isabella AI / lib/isabella (ISA-API)",
+      "funcion": "Capa cognitiva gobernada, resolución de incertidumbre, procedencia de tools y runtime unificado de ejecución."
+    },
+    {
+      "nombre": "services/isabella (Terminus)",
+      "funcion": "Módulo mantenido como referencia de Isabella AI."
+    },
+    {
+      "nombre": "MSR / BookPI",
+      "funcion": "Grafo de trazabilidad causal que registra decisiones, código, evidencias, pruebas, rollbacks y despliegues."
+    },
+    {
+      "nombre": "TAMV Network / TAMV Online Network",
+      "funcion": "Superficie de contacto pública, repositorios, aplicaciones web/XR, experiencias multimedia y radio comunitaria."
+    },
+    {
+      "nombre": "LATIDO-G",
+      "funcion": "Sidecar de monitoreo y ejecución."
+    },
+    {
+      "nombre": "HCU Observatory",
+      "funcion": "Campo 3D unificado de observatorio."
+    },
+    {
+      "nombre": "TAMV MCP",
+      "funcion": "Módulo de presentación del Atlas de investigación / Alphaxiv MCP visual."
+    },
+    {
+      "nombre": "Figshare API Bridge",
+      "funcion": "Bridge privado y gobernado para la API de Figshare."
+    },
+    {
+      "nombre": "PAT Bridge",
+      "funcion": "Bridge encriptado y gobernado para tokens de acceso personal (PAT)."
+    }
+  ],
+  "archivosDocumentados": [
+    "README.md",
+    "docs/ARCHITECTURE.md",
+    "docs/ISABELLA.md",
+    "docs/GOVERNANCE.md",
+    "docs/CONTRIBUTING.md",
+    "docs/SECURITY.md",
+    "docs/BOOKPI.md",
+    "docs/CHANGE_MANAGEMENT.md",
+    "docs/OPERATIONS.md",
+    "docs/RUNBOOKS/",
+    "docs/decisions/ (ej. BPI-2026-XXXX.md / BPI-2026-0001.md)",
+    "docs/contracts/",
+    "lib/isabella (ISA-API)",
+    "services/isabella (Terminus)"
+  ],
+  "ramas": {
+    "convencionales": ["main", "release/", "feature/", "fix/", "security/", "audit/", "docs/", "experiment/"],
+    "especificas": [
+      "Claude/foro tamv comunidad nanolize",
+      "Feat/tamv alphaxiv mcp visual v1",
+      "Docs/readme institutional identity v1",
+      "Feat/isabella signed heartbeat runtime 2026 12 19",
+      "V0/project wiring hardening",
+      "Coderabbit/label triggered audit workflow/dd02a0b5"
+    ]
+  },
+  "herramientas": [
+    {
+      "tipo": "Construcción y CI/CD",
+      "items": ["Docker", "Vercel", "GitHub Actions / TAMV Actions", "CodeRabbit", "CodeQL"]
+    },
+    {
+      "tipo": "Plataformas de datos e identidad",
+      "items": ["Supabase", "ORCID (0009-0008-5050-1539)", "ISNI (0000000531699229)", "Figshare", "ResearchGate", "Odoo", "Groups.io"]
+    }
+  ],
+  "dependencias": [
+    {
+      "origen": "desarrollo-tamv-online-network",
+      "destino": "lib/isabella & services/isabella",
+      "detalle": "PR #133 (feat(isabella): unify runtime, add LATIDO-G sidecar and Docker stack) establece a lib/isabella (ISA-API) como único punto de ejecución del runtime, dejando a services/isabella (Terminus) como referencia.",
+      "evidencia": "PR #133"
+    },
+    {
+      "origen": "desarrollo-tamv-online-network",
+      "destino": "LATIDO-G & Docker",
+      "detalle": "PR #133 integra el sidecar LATIDO-G y la pila Docker en el entorno de desarrollo.",
+      "evidencia": "PR #133"
+    },
+    {
+      "origen": "desarrollo-tamv-online-network",
+      "destino": "Figshare API",
+      "detalle": "PR #179 (feat: add governed private Figshare API bridge) añade el puente privado gobernado hacia Figshare.",
+      "evidencia": "PR #179"
+    },
+    {
+      "origen": "desarrollo-tamv-online-network",
+      "destino": "PAT Bridge",
+      "detalle": "PR #145 y PR #152 conectan la gestión encriptada de PATs con Vercel y corrigen errores de compilación en TypeScript e Isabella.",
+      "evidencia": "PR #145, PR #152"
+    },
+    {
+      "origen": "desarrollo-tamv-online-network",
+      "destino": "ORCID",
+      "detalle": "PR #157 (feat(orcid): close profile-import gap...) integra la importación de perfiles de ORCID.",
+      "evidencia": "PR #157"
+    },
+    {
+      "origen": "desarrollo-tamv-online-network",
+      "destino": "HCU Observatory",
+      "detalle": "PR #169 (feat(hcu): unify the HCU observatory into one 3D field) consolida el observatorio HCU dentro de un solo campo 3D.",
+      "evidencia": "PR #169"
+    },
+    {
+      "origen": "desarrollo-tamv-online-network",
+      "destino": "GitHub Actions / CodeRabbit",
+      "detalle": "PRs #153, #155 y #156 agregan troubleshooting nativo, la gate reutilizable de gobernanza (reusable TAMV governance gate) y la ejecución nativa de pruebas. PR #201 vincula el flujo de auditoría mediante etiquetas con CodeRabbit.",
+      "evidencia": "PR #153,#155,#156,#201"
+    },
+    {
+      "origen": "tamv-creator-intelligence",
+      "destino": "Supabase",
+      "detalle": "PR #60 (fix(sdk,types): restore createPermitGovernance export and governance Supabase types) restablece la exportación de gobernanza y vinculación de tipos con Supabase.",
+      "evidencia": "PR #60"
+    },
+    {
+      "origen": "VELIA-RUNWAY",
+      "destino": "Supabase & CodeQL",
+      "detalle": "PR #3 añade verificación de TypeScript y CodeQL en CI, y PR #5 conecta auditorías de seguridad en vivo sobre Supabase.",
+      "evidencia": "PR #3, PR #5"
+    },
+    {
+      "origen": "ISABELLA-VERSION-TERMINUS-V6",
+      "destino": "RAG Híbrido",
+      "detalle": "PR #66 evoluciona la recuperación de corpus nativo mediante RAG híbrido.",
+      "evidencia": "PR #66"
+    },
+    {
+      "origen": "Flujo de topología causal (capas)",
+      "destino": "Territorio → Isabella → MD-X4 → RDM-TOS → MSR/BookPI",
+      "detalle": "Territorio envía identidad/necesidades/cultura/señales a Isabella; Isabella envía interpretación/verificación/coordinación a MD-X4; MD-X4 envía contratos/políticas/runtime/federación a RDM-TOS; RDM-TOS envía eventos/estados/expedientes/resultados a MSR/BookPI; MSR/BookPI retroalimenta evidencia/memoria/aprendizaje a MD-X4; MD-X4 retroalimenta contexto operativo y límites a Isabella; RDM-TOS entrega servicios/capacidades/retorno comunitario al Territorio.",
+      "evidencia": "Diagrama de topología causal declarado"
+    }
+  ],
+  "especificaciones": [
+    {
+      "id": "A",
+      "nombre": "MD-X4 (Kernel de Soberanía y Federación)",
+      "entradas": [
+        "Contratos de datos",
+        "Interfaces intermodulares",
+        "Solicitudes de federación de nodos",
+        "Peticiones de transmisión de datos"
+      ],
+      "reglas": [
+        "Firmar, versionar y validar contratos de datos e interfaces intermodulares.",
+        "Federar nodos imponiendo límites de aislamiento de fallos.",
+        "Controlar migraciones y compatibilidad.",
+        "Aplicar políticas de soberanía antes de transmitir cualquier dato.",
+        "Coordinar reintentos, timeouts, circuit breakers y degradación elegante."
+      ],
+      "salidas": [
+        "Transmisión de datos soberanos validados",
+        "Orquestación de contratos",
+        "Contención de regresiones"
+      ],
+      "dependencias": ["Nodos federados"],
+      "noConsta": "Configuración detallada de servidores: NO CONSTA EN LA FUENTE."
+    },
+    {
+      "id": "B",
+      "nombre": "RDM-TOS (Sistema Operativo Territorial)",
+      "entradas": [
+        "Flujos sociales, económicos, culturales",
+        "Eventos",
+        "Expedientes",
+        "Dinámicas comunitarias locales"
+      ],
+      "reglas": [
+        "Aplicación de políticas de acceso basadas en roles, contexto y gobernanza.",
+        "Conservación del contexto territorial sin descontextualizar la información.",
+        "Versionado, retención y preservación de datos."
+      ],
+      "salidas": [
+        "Expedientes estructurados",
+        "Gestión de casos",
+        "Alertas operativas",
+        "Registros económicos comunitarios"
+      ],
+      "dependencias": ["Base de datos/almacenamiento de expedientes"],
+      "noConsta": "Stack específico de DB en RDM-TOS: NO CONSTA EN LA FUENTE."
+    },
+    {
+      "id": "C",
+      "nombre": "Isabella AI (Capa Cognitiva Gobernada / lib/isabella / ISA-API)",
+      "entradas": [
+        "Indicaciones/prompts de usuario",
+        "Documentos recuperados del corpus",
+        "Contexto operativo",
+        "Solicitudes de herramientas"
+      ],
+      "reglas": [
+        "Transparencia de contexto: declaración explícita de información utilizada, fuentes consultadas y nivel de incertidumbre.",
+        "Control de herramientas: registro obligatorio de procedencia para toda ejecución de código o invocación externa.",
+        "Aislamiento de prompts: separación estricta de instrucciones del sistema respecto a entradas de usuario y contenido externo.",
+        "Escalamiento humano: autorización humana explícita para operaciones sensibles (Human-in-the-loop).",
+        "Verificación de consentimiento ML y payloads: verificación del consentimiento de entrenamiento de ML (Isabella ML training consent) y cuerpos de API acotados (bounded API bodies) (PR #166, #167)."
+      ],
+      "salidas": [
+        "Respuestas evaluables con procedencia",
+        "Registros de auditoría algorítmica",
+        "Heartbeat firmado (signed heartbeat runtime) (PR #199)"
+      ],
+      "dependencias": ["lib/isabella (ISA-API) como punto único de ejecución", "Docker stack", "Sidecar LATIDO-G"],
+      "noConsta": ""
+    },
+    {
+      "id": "D",
+      "nombre": "MSR / BookPI (Grafo Causal y Auditoría)",
+      "entradas": [
+        "Decisiones de arquitectura",
+        "Cambios de contratos",
+        "Análisis de causa raíz",
+        "Riesgos aceptados",
+        "Pruebas",
+        "Rollbacks",
+        "PRs y commits"
+      ],
+      "reglas": [
+        "Trazabilidad causal estricta: Decisión ↔ Cambio ↔ Código ↔ Evidencia ↔ Despliegue ↔ Resultado.",
+        "Plantilla obligatoria en docs/decisions/BPI-YYYY-XXXX.md con campos: id, title, status, date, context (problem, trigger, affected_components), decision (selected_option, rationale), risks (description, mitigation), validation (tests, evidence), rollback (procedure) y links (issues, pull_requests, commits).",
+        "Exigencia de registro BookPI para cambios de versión MAJOR (N.0.0) y análisis post-mortem dentro de 72 horas para HOTFIX / EMERGENCY."
+      ],
+      "salidas": ["Grafo inalterable de memoria técnica", "Evidencia de validación"],
+      "dependencias": ["Estructura de archivos del repositorio (docs/decisions/)"],
+      "noConsta": ""
+    },
+    {
+      "id": "E",
+      "nombre": "tamv-creator-intelligence (SDK de Gobernanza)",
+      "entradas": ["Contexto de permisos", "Consultas de Supabase"],
+      "reglas": ["Exportación de createPermitGovernance y cumplimiento de los tipos de Supabase (PR #60)."],
+      "salidas": ["Evaluación de permisos", "Interfaces tipadas para gobernanza del ecosistema"],
+      "dependencias": ["TypeScript", "Supabase"],
+      "noConsta": ""
+    },
+    {
+      "id": "F",
+      "nombre": "VELIA-RUNWAY",
+      "entradas": ["Perfiles y assets editoriales"],
+      "reglas": [
+        "Verificación de TypeScript y análisis estático con CodeQL en CI (PR #3).",
+        "Auditoría de seguridad en vivo sobre Supabase y tests contra regresiones (PR #5)."
+      ],
+      "salidas": ["Shortlist resiliente", "Validación de perfil a través de release gates"],
+      "dependencias": ["TypeScript", "Supabase", "CodeQL", "GitHub Actions"],
+      "noConsta": ""
+    }
+  ],
+  "planUnificacion": {
+    "duplicidades": [
+      {
+        "titulo": "Fragmentación del Runtime de Isabella AI",
+        "detalle": "Existen tres repositorios independientes (ISABELLA-VERSION-TERMINUS-V6, isabella-ai-tina e isabella-s-core-intelligence). El PR #133 en desarrollo-tamv-online-network inició la unificación estableciendo lib/isabella (ISA-API) como el punto de ejecución único y dejando services/isabella (Terminus) como referencia.",
+        "evidencia": "PR #133"
+      },
+      {
+        "titulo": "Fragmentación de SDKs y Tipos de Gobernanza",
+        "detalle": "El repositorio tamv-creator-intelligence contiene trabajo abierto (PR #60) para restaurar la exportación de createPermitGovernance y corregir los tipos de Supabase que consumen los módulos principales.",
+        "evidencia": "PR #60"
+      },
+      {
+        "titulo": "Registro con colisiones de migración de base de datos",
+        "detalle": "El PR #173 (refactor(db): deduplicate legacy migration collision registry) en desarrollo-tamv-online-network confirma la presencia de registros con colisiones en las migraciones heredadas.",
+        "evidencia": "PR #173"
+      },
+      {
+        "titulo": "Deuda técnica en autenticación y contratos",
+        "detalle": "El PR #171 (chore: reduce known technical debt in auth and API contracts) y el PR #172 (fix(auth): harden email links and canonical origin resolution) documentan deuda técnica pendiente en autenticación y resolución de orígenes canónicos.",
+        "evidencia": "PR #171, PR #172"
+      },
+      {
+        "titulo": "Errores de compilación y sintaxis",
+        "detalle": "Los PRs #152 y #154 corrigen fallos de TypeScript en Isabella, tokens PAT de Vercel y sintaxis malformada en la ruta Isabella LATAMV.",
+        "evidencia": "PR #152, PR #154"
+      }
+    ],
+    "fases": [
+      {
+        "fase": 1,
+        "nombre": "Saneamiento de Base de Datos y Contratos de Autenticación",
+        "acciones": [
+          "Ejecutar la deduplicación del registro de migraciones heredadas (PR #173).",
+          "Aplicar la reducción de deuda técnica en los contratos de la API y el endurecimiento de enlaces de correo en autenticación (PR #171, PR #172)."
+        ]
+      },
+      {
+        "fase": 2,
+        "nombre": "Consolidación del Runtime Cognitivo Unificado",
+        "acciones": [
+          "Ejecutar la unificación del runtime en lib/isabella (ISA-API) desacoplando services/isabella conforme al PR #133, y desplegar el sidecar LATIDO-G con su stack Docker.",
+          "Integrar la búsqueda de corpus con RAG híbrido procedente de ISABELLA-VERSION-TERMINUS-V6 (PR #66) dentro del runtime unificado."
+        ]
+      },
+      {
+        "fase": 3,
+        "nombre": "Integración del SDK de Gobernanza y Gates CI/CD",
+        "acciones": [
+          "Restaurar la exportación createPermitGovernance y los tipos de Supabase desde tamv-creator-intelligence (PR #60).",
+          "Habilitar la gate reutilizable de gobernanza en GitHub Actions (PR #155), integrando la auditoría de etiquetas de CodeRabbit (PR #201) y análisis CodeQL (PR #3 en VELIA-RUNWAY)."
+        ]
+      },
+      {
+        "fase": 4,
+        "nombre": "Consolidación de Interfaces y Módulos Específicos",
+        "acciones": [
+          "Integrar los módulos de ugc-con-estilo, VELIA-RUNWAY, metaversotamv4 y el campo 3D unificado del observatorio HCU (PR #169) bajo la superficie principal TAMV Online Network."
+        ]
+      }
+    ],
+    "faltantes": [
+      "Código fuente interno e implementaciones de funciones: la fuente presenta títulos de commits, números de PRs, diagramas de flujo textuales y archivos de documentación, pero NO CONSTA EN LA FUENTE el código fuente interno de los archivos .ts o .py.",
+      "Esquemas DDL de Base de Datos o Prisma Schema: salvo la mención de tablas en Supabase, migraciones heredadas y tipos de gobernanza, NO CONSTA EN LA FUENTE la definición DDL o esquemas de tablas de PostgreSQL.",
+      "Especificación OpenAPI / gRPC / JSON Schema completa: aparte de las descripciones de rutas como Isabella LATAMV route, NO CONSTA EN LA FUENTE la especificación formal de parámetros de entrada/salida de la API REST o gRPC.",
+      "Contenido interno del repositorio metaversotamv4: fue creado el 24 de diciembre de 2026 en TypeScript, pero sus módulos, exportaciones y código fuente interno NO CONSTAN EN LA FUENTE."
+    ]
+  }
+}
