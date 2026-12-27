@@ -126,7 +126,7 @@
       "descripcion": "Payload canónico BlockPI",
       "bytes": 1907,
       "sha256Origen": "26d063a48695ca4f13d47478e52b627b39a15080a2b4b63e9df102896786442d",
-      "sha256Destino": "ac68363d0fefa710afff7bb6e4796b5433e4230185e30110168b0d7fe1b3f18a",
+      "sha256Destino": "bbb7050dbbb48c68488fa6ab4dcc220f776333794653482b9b61f7b0e264511a",
       "estado": "M2-implementado-local",
       "ajusteImport": "./types -> ./lib-bookpi-types"
     },
