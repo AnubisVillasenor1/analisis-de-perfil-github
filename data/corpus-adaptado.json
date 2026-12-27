@@ -1,0 +1,494 @@
+{
+  "titularidad": "Edwin Oswaldo Castillo Trejo (Anubis Villaseñor)",
+  "reglaEvidencia": "especificado != implementado != probado != en producción; copy local = M2, tests locales = M3",
+  "aviso": "Código incorporado desde el corpus local con procedencia verificable. No se atribuyen despliegues productivos ni titularidad de terceros.",
+  "total": 48,
+  "porCategoria": {
+    "python": 15,
+    "sql": 18,
+    "typescript": 15
+  },
+  "archivos": [
+    {
+      "origen": "isabella-anubis/src/governance/deployment-gates.ts",
+      "destino": "lib/corpus-adaptado/ts/deployment-gates.ts",
+      "categoria": "typescript",
+      "descripcion": "Gates de despliegue fail-closed",
+      "bytes": 3433,
+      "sha256Origen": "eb2df1a47e69cfff7c5e733d86c5d158f9172f57fb9a3767cf129e56f23a117a",
+      "sha256Destino": "4c89f0673043993087b0c4590efefcdae3a0dc27693ff4b3e44b27eb76f4f219",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/lib/lib/governance/500-gates.ts",
+      "destino": "lib/corpus-adaptado/ts/gates-500.ts",
+      "categoria": "typescript",
+      "descripcion": "Matriz 20 dominios x 25 controles = 500 gates",
+      "bytes": 4692,
+      "sha256Origen": "c3d56eaa6cee5134d91a84154d3502ded6721b17777393bf9cdb0c65c76943c7",
+      "sha256Destino": "54dca0104f04dd93388485a9aee28d5bdef152ab40daac0134e9e59d64d0a5eb",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/federation/territory.ts",
+      "destino": "lib/corpus-adaptado/ts/territory.ts",
+      "categoria": "typescript",
+      "descripcion": "Paquetes territoriales con hash de contenido",
+      "bytes": 1004,
+      "sha256Origen": "38506b3ccfc90e64ec6da6ac29da09f635338fd3d69d608f1c5a66e8ac9932f1",
+      "sha256Destino": "d9f571a4a7efa8ea918a0850bb31299b642c9f78548506fceb4323257b0fc7c9",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/lib/sha256.ts",
+      "destino": "lib/corpus-adaptado/ts/sha256.ts",
+      "categoria": "typescript",
+      "descripcion": "Huella SHA-256 canónica",
+      "bytes": 1007,
+      "sha256Origen": "5c316810d0352f8ddffecb710464ac70bf630ec41ca1871596fb3dbfa7defc96",
+      "sha256Destino": "f5b5df5b0ce3a7a32616d6a91dbd6d1b9777012fdf97c9b449423e07d2ddf0cb",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/bookpi/transparency.ts",
+      "destino": "lib/corpus-adaptado/ts/bookpi-transparency.ts",
+      "categoria": "typescript",
+      "descripcion": "Transparency Log Merkle, inclusión y consistencia",
+      "bytes": 8999,
+      "sha256Origen": "f2b82d683b2462da5e4f97b0829b2b0cc578cfab5f2d69616d94d61b61fed164",
+      "sha256Destino": "beff9c29d3396142cb497172f7b625634cfa7b34d6d6944097fe16229095920a",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/bookpi/types.ts",
+      "destino": "lib/corpus-adaptado/ts/bookpi-types.ts",
+      "categoria": "typescript",
+      "descripcion": "Contratos de tipos BookPI",
+      "bytes": 2250,
+      "sha256Origen": "d5d4d44b43c851b87cde88d11bca8fbcb771cf91cce9e761cb0c28ebbb8d6079",
+      "sha256Destino": "8fd87573fb909e9c99f723a0a2e46327b42911598131fdf2b02c2acd1fe4d268",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/lib/lib/governance/decision-ledger.ts",
+      "destino": "lib/corpus-adaptado/ts/decision-ledger.ts",
+      "categoria": "typescript",
+      "descripcion": "Ledger encadenado de decisiones",
+      "bytes": 2189,
+      "sha256Origen": "357acf30acbb33ffa074d0a040162c72c8090a8fee715aa5a62ecf3bcd7d07af",
+      "sha256Destino": "b939b7e0de3cb0e8ab9839fd3d8991734ed73f6a78affff225d26b1cd5c1011d",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/lib/lib/governance/ai-disclosure.ts",
+      "destino": "lib/corpus-adaptado/ts/ai-disclosure.ts",
+      "categoria": "typescript",
+      "descripcion": "Divulgación de riesgo de decisión asistida",
+      "bytes": 1834,
+      "sha256Origen": "468812b1d9ece42804eda0ea0b29fa73648d2cb7b9ba23aa7ba4b8a9c15855ee",
+      "sha256Destino": "2b8a8140495a70c07e6e9145805ae0eab1719ca9eea44bf0a8d94afed94af15b",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/lib/lib/policy/constitution.ts",
+      "destino": "lib/corpus-adaptado/ts/constitution.ts",
+      "categoria": "typescript",
+      "descripcion": "Evaluación constitucional de readiness",
+      "bytes": 4269,
+      "sha256Origen": "a0f5c77446d73d6b998d006dda9a1fb7ac25cdc988fc58295911542221803548",
+      "sha256Destino": "644fc1785e74455ee96ac691019e2bc1bb5d47e7712b6a640acc7c438d104cc5",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/lib/lib/rbac.ts",
+      "destino": "lib/corpus-adaptado/ts/rbac.ts",
+      "categoria": "typescript",
+      "descripcion": "Matriz RBAC y permisos",
+      "bytes": 10083,
+      "sha256Origen": "febc1f879a6cea137e38e237bbc17e6ef53389f67c5d2041b3d94303135278e6",
+      "sha256Destino": "c3f24990b348379e51c026554682019d76b090146d20cb0f01b767e2cae2062a",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/lib/lib/abac.ts",
+      "destino": "lib/corpus-adaptado/ts/abac.ts",
+      "categoria": "typescript",
+      "descripcion": "Políticas ABAC por atributos",
+      "bytes": 4683,
+      "sha256Origen": "1284307348f4b4ca7ed5637d1330eed4056f0e7afa4d26b71b1a590f055eaf69",
+      "sha256Destino": "c84c5aa15d270f79591389f1429d51d7784e373e68fa1264aa056cb3f8e2231a",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/lib/lib/bookpi/canonical-payload.ts",
+      "destino": "lib/corpus-adaptado/ts/bookpi-canonical-payload.ts",
+      "categoria": "typescript",
+      "descripcion": "Payload canónico BlockPI",
+      "bytes": 1907,
+      "sha256Origen": "26d063a48695ca4f13d47478e52b627b39a15080a2b4b63e9df102896786442d",
+      "sha256Destino": "ac68363d0fefa710afff7bb6e4796b5433e4230185e30110168b0d7fe1b3f18a",
+      "estado": "M2-implementado-local",
+      "ajusteImport": "./types -> ./lib-bookpi-types"
+    },
+    {
+      "origen": "isabella-anubis/src/lib/lib/bookpi/types.ts",
+      "destino": "lib/corpus-adaptado/ts/lib-bookpi-types.ts",
+      "categoria": "typescript",
+      "descripcion": "Tipos canónicos BlockPI",
+      "bytes": 1135,
+      "sha256Origen": "e3fc558f024c0cf2077ea22262ee66276315de5584ebe6357dd55241fcdd6ce9",
+      "sha256Destino": "e6024e2f85777fcc3b17a9e4f7b448b635046abeedb5ab00d136358649b94280",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "tamv-creator-intelligence-skill/core/governance/contracts.ts",
+      "destino": "lib/corpus-adaptado/ts/governance-contracts.ts",
+      "categoria": "typescript",
+      "descripcion": "Contratos de madurez y evidencia TAMV",
+      "bytes": 6541,
+      "sha256Origen": "ab3424257b9a41b1c7609b4d3d4c5e508fb7fae8e0d04a1c9620f999aab162d2",
+      "sha256Destino": "63a8cc189e6cbc15ae100cb9779d01b86fa49ea811e7498c396d3569cdd5c4cf",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "_zip-tci/tamv-creator-intelligence-main/tamv-pack/core/tamv-sovereign-core.ts",
+      "destino": "lib/corpus-adaptado/ts/sovereign-core.ts",
+      "categoria": "typescript",
+      "descripcion": "Sobre PBKDF2-SHA384 + HMAC-SHA384",
+      "bytes": 9774,
+      "sha256Origen": "edb10e15903e0fc34120a846df0bc878e198e16624725a8dc9b1e76ac147a5b4",
+      "sha256Destino": "3bc51dedd813706451d6ce0e92e3c6b63a07ff37733514e75da4655dd701611e",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/ige-omega/migrations/0001_create_memory.sql",
+      "destino": "lib/corpus-adaptado/sql/ige-omega-0001_create_memory.sql",
+      "categoria": "sql",
+      "descripcion": "Migración SQL (isabella-anubis/ige-omega/migrations)",
+      "bytes": 849,
+      "sha256Origen": "6ec53dffe2654554be95a61a86111d5156e1de9f2b5e416897e1d2e769c0c3d2",
+      "sha256Destino": "225101ded38b1330596644b9f7398b19ab934b963dddb182bac2922febf0d0c7",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/ige-omega/migrations/0002_create_world_model.sql",
+      "destino": "lib/corpus-adaptado/sql/ige-omega-0002_create_world_model.sql",
+      "categoria": "sql",
+      "descripcion": "Migración SQL (isabella-anubis/ige-omega/migrations)",
+      "bytes": 1257,
+      "sha256Origen": "539e6753fa2c3841dfa959bb9ff3f437107b394281bdaa7810daff5c76c8c130",
+      "sha256Destino": "dfb6ac3889c934492fcf4d2b49c46061e5451598029d07fa2f67152c33126eb9",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/ige-omega/migrations/0003_create_abx_decisions.sql",
+      "destino": "lib/corpus-adaptado/sql/ige-omega-0003_create_abx_decisions.sql",
+      "categoria": "sql",
+      "descripcion": "Migración SQL (isabella-anubis/ige-omega/migrations)",
+      "bytes": 757,
+      "sha256Origen": "130f7bd7055ccc269767aa95b507146fc29793d89abccf5f370ce835a609c3ad",
+      "sha256Destino": "145ac81923dba376d30605ace6e8439512799da8de8b566adc81f4d694ca30c1",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/ige-omega/migrations/0004_create_bookpi_events.sql",
+      "destino": "lib/corpus-adaptado/sql/ige-omega-0004_create_bookpi_events.sql",
+      "categoria": "sql",
+      "descripcion": "Migración SQL (isabella-anubis/ige-omega/migrations)",
+      "bytes": 809,
+      "sha256Origen": "93890acc4175c8f2af55687b7bfe54dc4e4eee8fe7f8b54e5c9994506a128563",
+      "sha256Destino": "641708837990093bb05e89e6a8cf27c4bfadc8d5f49a73eeaf0eb1ee692f96ce",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/ige-omega/migrations/0005_audit_immutability_and_memory_indexes.sql",
+      "destino": "lib/corpus-adaptado/sql/ige-omega-0005_audit_immutability_and_memory_indexes.sql",
+      "categoria": "sql",
+      "descripcion": "Migración SQL (isabella-anubis/ige-omega/migrations)",
+      "bytes": 1398,
+      "sha256Origen": "c712859ff6cae26d394c0809f1267b6cde097e883f24f43bd32692b738dd04d0",
+      "sha256Destino": "87b0b70ad93b1a3e608bf0a3d279bca3d632b5a45c0d406340451865104d0b86",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/ige-omega/migrations/0006_world_model_tenant_integrity.sql",
+      "destino": "lib/corpus-adaptado/sql/ige-omega-0006_world_model_tenant_integrity.sql",
+      "categoria": "sql",
+      "descripcion": "Migración SQL (isabella-anubis/ige-omega/migrations)",
+      "bytes": 2218,
+      "sha256Origen": "252f88ddcf1cf5d9052fe6bd08563d1a30019487ce6aab6dfc04c997ee34c27e",
+      "sha256Destino": "3c02af5bf56c5f20c585d94d236b0a491c4bec631204931424f294d7d4d66653",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/ige-omega/migrations/0007_abx_decision_actor.sql",
+      "destino": "lib/corpus-adaptado/sql/ige-omega-0007_abx_decision_actor.sql",
+      "categoria": "sql",
+      "descripcion": "Migración SQL (isabella-anubis/ige-omega/migrations)",
+      "bytes": 523,
+      "sha256Origen": "bb236cdbd2e5b11884f7eacd24b38d03782b34bd28adf2f3289d33b414fce193",
+      "sha256Destino": "0ec0669b3e8ed8fe27ae360d90fb2b2766c4a4758ec4785ef1f24289a57275f8",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/ige-omega/migrations/0008_session_scoped_memory.sql",
+      "destino": "lib/corpus-adaptado/sql/ige-omega-0008_session_scoped_memory.sql",
+      "categoria": "sql",
+      "descripcion": "Migración SQL (isabella-anubis/ige-omega/migrations)",
+      "bytes": 1010,
+      "sha256Origen": "6395c677f2282634ca6ab3393bc176257f2c05a3c811788e079c90ed6175676d",
+      "sha256Destino": "4a8d6c51a0f213d59a4a7cb65d9ae367691482ddb5b760840f52797b2a3f4530",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/ige-omega/migrations/0009_memory_database_constraints.sql",
+      "destino": "lib/corpus-adaptado/sql/ige-omega-0009_memory_database_constraints.sql",
+      "categoria": "sql",
+      "descripcion": "Migración SQL (isabella-anubis/ige-omega/migrations)",
+      "bytes": 1242,
+      "sha256Origen": "8e16e307291d6732cc6d8fc30d2f43c6df95f22dc131b2de403d8f013513e4f4",
+      "sha256Destino": "82a6c857d710257eecd48b67f1fc953472955556f4655c5b32d8f00b1a6c8476",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/ige-omega/migrations/0010_world_model_database_constraints.sql",
+      "destino": "lib/corpus-adaptado/sql/ige-omega-0010_world_model_database_constraints.sql",
+      "categoria": "sql",
+      "descripcion": "Migración SQL (isabella-anubis/ige-omega/migrations)",
+      "bytes": 1273,
+      "sha256Origen": "b9237057029c603a2f91443d2f9b756f4a607967dd9e0246b1fb0e969428bc00",
+      "sha256Destino": "c9c090984b62ac5bd4c51e314c1dd4a27891f2677a89cb21546fbc11cb297677",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/infra/db/migrations/001_create_bookpi_events.sql",
+      "destino": "lib/corpus-adaptado/sql/db-001_create_bookpi_events.sql",
+      "categoria": "sql",
+      "descripcion": "Migración SQL (isabella-anubis/infra/db/migrations)",
+      "bytes": 2309,
+      "sha256Origen": "537dd772b88eb4082358303465beb43fcf94dc4a6416287a36c8a5fb22742a21",
+      "sha256Destino": "e7f5abfb0e2314a3132ead550a363c265cd94a3a54ddb4b4316c335665c1b2db",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/infra/db/migrations/002_bookpi_canonical_immutability.sql",
+      "destino": "lib/corpus-adaptado/sql/db-002_bookpi_canonical_immutability.sql",
+      "categoria": "sql",
+      "descripcion": "Migración SQL (isabella-anubis/infra/db/migrations)",
+      "bytes": 2326,
+      "sha256Origen": "940895eb66df3b59388b396b5a19b46bc8f769d37b1c9bb3ad4d61a6fc0f19c0",
+      "sha256Destino": "36ef6614b9139d95fd51244c8171de6f2ecce28bf52b70bfc3df8ff2bd23d39a",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/infra/db/migrations/003_commerce_tenant_isolation_rls.sql",
+      "destino": "lib/corpus-adaptado/sql/db-003_commerce_tenant_isolation_rls.sql",
+      "categoria": "sql",
+      "descripcion": "Migración SQL (isabella-anubis/infra/db/migrations)",
+      "bytes": 4303,
+      "sha256Origen": "e57e0e64a601b4f7658a48e8cfde30614cdf8dddb68ed7804a7748442ff3c7be",
+      "sha256Destino": "b6c02523349db3287f185f329dd6ab526459a28257923965dbb741effca60147",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/infra/db/migrations/004_commerce_webhook_idempotency.sql",
+      "destino": "lib/corpus-adaptado/sql/db-004_commerce_webhook_idempotency.sql",
+      "categoria": "sql",
+      "descripcion": "Migración SQL (isabella-anubis/infra/db/migrations)",
+      "bytes": 1371,
+      "sha256Origen": "24b93d140124d747817543a506add82308b047891f434525f1936dde5b886e68",
+      "sha256Destino": "85f9c9040c29250c768da0ebe9dfac6488d5ff0d047230c69c7be9e75715e866",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/infra/db/migrations/005_commerce_persistent_subscriptions.sql",
+      "destino": "lib/corpus-adaptado/sql/db-005_commerce_persistent_subscriptions.sql",
+      "categoria": "sql",
+      "descripcion": "Migración SQL (isabella-anubis/infra/db/migrations)",
+      "bytes": 1553,
+      "sha256Origen": "12b402dedc8be333faeb6d18a72cc28ac4d376488eccecd7f8df54790437aa36",
+      "sha256Destino": "a172b19b5272557a3b82c16a492597bf127f4781df145cfbca32084d30fa38e9",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/economy/revenue-fabric/migrations/001_initial_schema.sql",
+      "destino": "lib/corpus-adaptado/sql/revenue-fabric-001_initial_schema.sql",
+      "categoria": "sql",
+      "descripcion": "Migración SQL (isabella-anubis/src/economy/revenue-fabric/migrations)",
+      "bytes": 14270,
+      "sha256Origen": "ad0126fb5478b0f27500e8b05bad22f99a3ae8b0d7e21471783d73e6c1cc9a54",
+      "sha256Destino": "d3e12063bff0f8382a5b6c3710d581fbce9c2108a48c725d018a2fd2a1b7b84f",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/economy/revenue-fabric/migrations/002_creator_share_policy.sql",
+      "destino": "lib/corpus-adaptado/sql/revenue-fabric-002_creator_share_policy.sql",
+      "categoria": "sql",
+      "descripcion": "Migración SQL (isabella-anubis/src/economy/revenue-fabric/migrations)",
+      "bytes": 2155,
+      "sha256Origen": "d6b4dd49b88f9f681afde8c783b3e5699732ff19a3195e9cc74a9317e02a823e",
+      "sha256Destino": "3d4752b41d0762be1f25aec2e90a4919e59a87fb71f71e7d1977454c92bfa31c",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/src/commerce/migrations/002_persistent_subscriptions.sql",
+      "destino": "lib/corpus-adaptado/sql/commerce-002_persistent_subscriptions.sql",
+      "categoria": "sql",
+      "descripcion": "Migración SQL (isabella-anubis/src/commerce/migrations)",
+      "bytes": 1548,
+      "sha256Origen": "12b402dedc8be333faeb6d18a72cc28ac4d376488eccecd7f8df54790437aa36",
+      "sha256Destino": "30fcf0b5a51efdae7976383d2511265f3759f7c356a17395d7cb0d89ee8fa1a3",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/latam-aegis-x/src/latam_aegis/__init__.py",
+      "destino": "lib/corpus-adaptado/python/latam_aegis/__init__.py",
+      "categoria": "python",
+      "descripcion": "Motor AEGIS de evaluación de seguridad",
+      "bytes": 266,
+      "sha256Origen": "5384bfdb2df380b6557cc7a71d16891415bccaa87699406e236f752c6415389f",
+      "sha256Destino": "a63951dbd0560d9eff50f871d7d009e3f2e4cce8538e1acc6d267588528e11b4",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/latam-aegis-x/src/latam_aegis/api.py",
+      "destino": "lib/corpus-adaptado/python/latam_aegis/api.py",
+      "categoria": "python",
+      "descripcion": "Motor AEGIS de evaluación de seguridad",
+      "bytes": 41104,
+      "sha256Origen": "b97cdf1e67333fb6b789e2de1a0ea0ea6d2d8696e67e01a14760b1840b0f443c",
+      "sha256Destino": "8e43fd6b2cd79794df573afabe6e1b34a7d23d0742facabf8a19ea9021bccb83",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/latam-aegis-x/src/latam_aegis/audit.py",
+      "destino": "lib/corpus-adaptado/python/latam_aegis/audit.py",
+      "categoria": "python",
+      "descripcion": "Motor AEGIS de evaluación de seguridad",
+      "bytes": 1866,
+      "sha256Origen": "c7bbe156217a5172208093cf7459738ce78637b30427878f9d5b1f857ebe100f",
+      "sha256Destino": "1f375fa9d188a7d83a11d650a605a4b6e12b1be3cf1c0ca3a9690e1028ec2496",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/latam-aegis-x/src/latam_aegis/config.py",
+      "destino": "lib/corpus-adaptado/python/latam_aegis/config.py",
+      "categoria": "python",
+      "descripcion": "Motor AEGIS de evaluación de seguridad",
+      "bytes": 1673,
+      "sha256Origen": "89a7ef99f903003417194a7058ea6d7cf37532f6400ba4a620f4f4f022dcacdb",
+      "sha256Destino": "cb7bb2967b6c2ee65428abec7e82583bec08c24a2f20252d0440ae5dadc13bfa",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/latam-aegis-x/src/latam_aegis/domain.py",
+      "destino": "lib/corpus-adaptado/python/latam_aegis/domain.py",
+      "categoria": "python",
+      "descripcion": "Motor AEGIS de evaluación de seguridad",
+      "bytes": 2447,
+      "sha256Origen": "f7276eda7c3b52329879e1d85dfe42abed54d7a91ac4dff34e35c43c1cc4cfa4",
+      "sha256Destino": "74926af102bc73bcbd6b3f86d89c1596ccc4f22bb01346499897c11a9f3561dc",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/latam-aegis-x/src/latam_aegis/main.py",
+      "destino": "lib/corpus-adaptado/python/latam_aegis/main.py",
+      "categoria": "python",
+      "descripcion": "Motor AEGIS de evaluación de seguridad",
+      "bytes": 286,
+      "sha256Origen": "b7a838060b200d655704787f396f9cbce72973c0e154e837e705bb57594fb1db",
+      "sha256Destino": "64177c6fc9b31cee9fdba2e54c8c315eddb628f2792e80b0e39fd41a9d7ac2be",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/latam-aegis-x/src/latam_aegis/ml.py",
+      "destino": "lib/corpus-adaptado/python/latam_aegis/ml.py",
+      "categoria": "python",
+      "descripcion": "Motor AEGIS de evaluación de seguridad",
+      "bytes": 2457,
+      "sha256Origen": "3c63d47034462a8776cd0e36f867e300e6707b39bf76c27adc1d68199dc2d0de",
+      "sha256Destino": "252968d44c2720f78be0c0f5a3ba4000a584eabc691344f01d48dded2140aa5b",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/latam-aegis-x/src/latam_aegis/pipeline.py",
+      "destino": "lib/corpus-adaptado/python/latam_aegis/pipeline.py",
+      "categoria": "python",
+      "descripcion": "Motor AEGIS de evaluación de seguridad",
+      "bytes": 3753,
+      "sha256Origen": "0446e4ed999ba39e9dc5c133b51ba1eefcea698d51ccd5a5ca760bb02f674343",
+      "sha256Destino": "4ae4d0b30b49d0659a9d47a51e87dc934f1a8deb3cfa0a8ce900515ed65d69c6",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/latam-aegis-x/src/latam_aegis/privacy.py",
+      "destino": "lib/corpus-adaptado/python/latam_aegis/privacy.py",
+      "categoria": "python",
+      "descripcion": "Motor AEGIS de evaluación de seguridad",
+      "bytes": 1558,
+      "sha256Origen": "9ffa96f531b9803b81e0eaa44d360cee03a85602988faede957a45751f6fcb82",
+      "sha256Destino": "11b70b0311d72103183731f67ea726bf4cef141aae908c1520ccd5475867d3f4",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/latam-aegis-x/src/latam_aegis/quantum.py",
+      "destino": "lib/corpus-adaptado/python/latam_aegis/quantum.py",
+      "categoria": "python",
+      "descripcion": "Motor AEGIS de evaluación de seguridad",
+      "bytes": 768,
+      "sha256Origen": "824373a8c8e78dc3bf24c4310349be63481caa2815b9a59b4bdcc30a3f1992f9",
+      "sha256Destino": "6251877475fd441a7a4cb6ce1094944ec52f3d1c83fe83dbc9678268d0a9767a",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/latam-aegis-x/src/latam_aegis/rules.py",
+      "destino": "lib/corpus-adaptado/python/latam_aegis/rules.py",
+      "categoria": "python",
+      "descripcion": "Motor AEGIS de evaluación de seguridad",
+      "bytes": 1088,
+      "sha256Origen": "fa8e5fa5e9a09fd6fc210dc7e0c4b94e6711510af9429a0c6cc9eb9c9b9bf27c",
+      "sha256Destino": "05c0c471cdf29fd541475bcedc1b3a2e597f48727345e64aa260838911ffb7cc",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/latam-aegis-x/src/latam_aegis/run_pipeline.py",
+      "destino": "lib/corpus-adaptado/python/latam_aegis/run_pipeline.py",
+      "categoria": "python",
+      "descripcion": "Motor AEGIS de evaluación de seguridad",
+      "bytes": 1997,
+      "sha256Origen": "0f9fde68dd29b19d46edde005a321197d40fd65a0a2a2e23575ee103141373a4",
+      "sha256Destino": "20f53705782e73d37d16c0f8668128c1d27d48b13ef14a1cb73290eddd9abd4e",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/latam-aegis-x/src/latam_aegis/wall.py",
+      "destino": "lib/corpus-adaptado/python/latam_aegis/wall.py",
+      "categoria": "python",
+      "descripcion": "Motor AEGIS de evaluación de seguridad",
+      "bytes": 1810,
+      "sha256Origen": "0085a926547cdaee78e6b60f60567bd621ddd74afd86f701f72acdf1fe50e82f",
+      "sha256Destino": "d5c8a23132fa2ba6d73e1c8a9ef88b1860d1a77b2ab880fe7d5a5d22fae7e5bd",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/latam-aegis-x/README.md",
+      "destino": "lib/corpus-adaptado/python/README.md",
+      "categoria": "python",
+      "descripcion": "Documentación AEGIS",
+      "bytes": 734,
+      "sha256Origen": "1dfa35c9c47d0f2873f687858dc7c20c60a4e88e4845fee898d7dc6b2564504a",
+      "sha256Destino": "1dfa35c9c47d0f2873f687858dc7c20c60a4e88e4845fee898d7dc6b2564504a",
+      "estado": "M2-implementado-local"
+    },
+    {
+      "origen": "isabella-anubis/latam-aegis-x/pyproject.toml",
+      "destino": "lib/corpus-adaptado/python/latam-aegis-pyproject.toml",
+      "categoria": "python",
+      "descripcion": "Manifiesto de dependencias AEGIS",
+      "bytes": 611,
+      "sha256Origen": "b88524056eaef3e9254ad222a720d65c689eed7b2a19592926e5adcfb2dc80fa",
+      "sha256Destino": "b88524056eaef3e9254ad222a720d65c689eed7b2a19592926e5adcfb2dc80fa",
+      "estado": "M2-implementado-local"
+    }
+  ]
+}

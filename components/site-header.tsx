@@ -6,10 +6,13 @@ import { useEffect, useState } from 'react'
 
 const NAV = [
   { href: '/', etiqueta: 'Inicio' },
-  { href: '/perfil', etiqueta: 'Perfil' },
+  { href: '/perfil', etiqueta: 'Perfiles' },
   { href: '/ecosistema', etiqueta: 'Ecosistema' },
   { href: '/federaciones', etiqueta: 'Federaciones' },
   { href: '/isabella', etiqueta: 'Isabella' },
+  { href: '/inventario', etiqueta: 'Inventario' },
+  { href: '/corpus', etiqueta: 'Corpus local' },
+  { href: '/nucleo', etiqueta: 'Núcleo' },
   { href: '/estado', etiqueta: 'Estado' },
 ]
 

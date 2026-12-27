@@ -22,11 +22,14 @@ export const metadata: Metadata = {
     template: '%s · TAMV ONLINE NETWORK',
   },
   description:
-    'Hub unificado del ecosistema TAMV a partir del perfil público de GitHub OsoPanda1: 27 proyectos, 7 federaciones, 24 subsistemas TRKI y 57 funciones con su nivel de evidencia.',
+    'Hub unificado del ecosistema TAMV (propiedad de Edwin Oswaldo Castillo Trejo / Anubis Villaseñor) a partir de los perfiles públicos de GitHub OsoPanda1 y AnubisVillasenor1: 27 proyectos, 7 federaciones, 24 subsistemas TRKI, 57 funciones y corpus local de evidencia.',
   generator: 'v0.app',
   keywords: [
     'TAMV Online Network',
     'OsoPanda1',
+    'AnubisVillasenor1',
+    'Edwin Oswaldo Castillo Trejo',
+    'Anubis Villaseñor',
     'Isabella Villaseñor AI',
     'RDM Digital Hub',
     'Real del Monte',
@@ -36,7 +39,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'TAMV ONLINE NETWORK — Hub unificado del ecosistema',
     description:
-      'Un solo ecosistema descrito en 149 repositorios: proyectos, federaciones, Isabella y el estado real de cada función.',
+      'Un solo ecosistema TAMV unificado: perfiles, proyectos, federaciones, Isabella, inventario literal y corpus local. Propiedad exclusiva de Edwin Oswaldo Castillo Trejo (Anubis Villaseñor).',
     type: 'website',
     locale: 'es_MX',
   },

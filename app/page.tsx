@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import { Constelacion } from '@/components/constelacion'
 import { EscalaEvidencia } from '@/components/evidencia'
-import { ecosistema, federaciones, fundador, perfil, totales } from '@/lib/datos'
+import { anubis, ecosistema, federaciones, fundador, inventario, localCorpus, perfil, totales } from '@/lib/datos'
 import { CAPAS, RUBRICA } from '@/lib/unificacion'
 
 const proyectosPorSlug = new Map(ecosistema.proyectos.map((p) => [p.slug, p]))
@@ -49,7 +49,7 @@ export default function Inicio() {
           <div className="mx-auto grid max-w-6xl gap-12 px-5 pb-16 pt-14 sm:px-8 lg:grid-cols-[1.12fr_0.88fr] lg:gap-16 lg:pb-20 lg:pt-20">
             <div className="anim-aparecer">
               <p className="rotulo">
-                perfil OsoPanda1 · {perfil.metricas.repos} repositorios · corte 26 · 12 · 2026
+                perfiles OsoPanda1 + AnubisVillasenor1 · 163 repos públicos · corpus local 763 elementos · corte 26 · 12 · 2026
               </p>
               <h1 className="mt-6 text-[clamp(2.75rem,7vw,4.75rem)] font-bold leading-[0.92] tracking-[-0.03em] text-balance">
                 TAMV
@@ -60,14 +60,16 @@ export default function Inicio() {
               </h1>
               <p className="mt-6 max-w-xl text-lg leading-relaxed text-plata text-pretty">
                 Tecnología Avanzada Mexicana Versátil. Un ecosistema descrito en{' '}
-                <span className="text-foreground">{perfil.metricas.repos} repositorios</span>, leído
-                aquí como una sola arquitectura: kernel, gobernanza, evidencia, territorio y
-                academia.
+                <span className="text-foreground">{perfil.metricas.repos} repositorios</span> (OsoPanda1) +{' '}
+                <span className="text-foreground">{anubis.perfil.public_repos} repositorios</span>{' '}
+                (AnubisVillasenor1), unificado aquí como una sola arquitectura: kernel, gobernanza,
+                evidencia, territorio y academia.
               </p>
               <p className="mt-4 max-w-xl text-sm leading-relaxed text-muted-foreground">
-                Infraestructura digital soberana y ciencia abierta desde Real del Monte, Hidalgo. El
-                hub no promete lo que los repositorios no declaran: cada dato lleva su nivel de
-                evidencia.
+                Infraestructura digital soberana y ciencia abierta desde Real del Monte, Hidalgo.
+                Propiedad exclusiva de Edwin Oswaldo Castillo Trejo (Anubis Villaseñor). Sin socios ni
+                copropietarios. El hub no promete lo que los repositorios no declaran: cada dato lleva
+                su nivel de evidencia.
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-3">
@@ -81,7 +83,19 @@ export default function Inicio() {
                   href="/perfil"
                   className="inline-flex h-11 items-center gap-2 border border-linea-fuerte px-5 font-mono text-[12px] uppercase tracking-[0.14em] text-plata transition-colors hover:border-teal hover:text-teal"
                 >
-                  Análisis del perfil
+                  Análisis de perfiles
+                </Link>
+                <Link
+                  href="/inventario"
+                  className="inline-flex h-11 items-center gap-2 border border-linea-fuerte px-5 font-mono text-[12px] uppercase tracking-[0.14em] text-plata transition-colors hover:border-teal hover:text-teal"
+                >
+                  Inventario y plan
+                </Link>
+                <Link
+                  href="/corpus"
+                  className="inline-flex h-11 items-center gap-2 border border-linea-fuerte px-5 font-mono text-[12px] uppercase tracking-[0.14em] text-plata transition-colors hover:border-teal hover:text-teal"
+                >
+                  Corpus local
                 </Link>
               </div>
 
@@ -97,6 +111,10 @@ export default function Inicio() {
                 <div>
                   <dt className="sr-only">ISNI</dt>
                   <dd>ISNI {fundador.isni}</dd>
+                </div>
+                <div>
+                  <dt className="sr-only">Titularidad</dt>
+                  <dd className="text-teal">Propietario único: {inventario.propiedad.titular}</dd>
                 </div>
               </dl>
             </div>

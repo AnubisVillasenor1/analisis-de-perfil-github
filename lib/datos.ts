@@ -2,12 +2,18 @@ import ecosistemaJson from '@/data/ecosistema.json'
 import federacionesJson from '@/data/federaciones.json'
 import funcionesJson from '@/data/funciones.json'
 import perfilJson from '@/data/perfil.json'
-import type { Ecosistema, Federaciones, Funciones, Madurez, Perfil } from './tipos'
+import inventarioJson from '@/data/inventario.json'
+import anubisJson from '@/data/anubis.json'
+import localJson from '@/data/local.json'
+import type { Ecosistema, Federaciones, Funciones, Inventario, LocalCorpus, Madurez, Perfil, PerfilAnubis } from './tipos'
 
 export const ecosistema = ecosistemaJson as Ecosistema
 export const federaciones = federacionesJson as Federaciones
 export const funciones = funcionesJson as Funciones
 export const perfil = perfilJson as Perfil
+export const inventario = inventarioJson as unknown as Inventario
+export const anubis = anubisJson as unknown as PerfilAnubis
+export const localCorpus = localJson as unknown as LocalCorpus
 
 export const MADUREZ: Record<Madurez, { etiqueta: string; descripcion: string }> = {
   core: { etiqueta: 'Núcleo', descripcion: 'Piezas estructurales del ecosistema' },

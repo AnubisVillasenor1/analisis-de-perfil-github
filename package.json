@@ -2,11 +2,18 @@
   "name": "my-project",
   "version": "0.1.0",
   "private": true,
+  "type": "module",
   "packageManager": "pnpm@12.3.4",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "tamv": "node scripts/tamv.mjs",
+    "corpus:sync": "python scripts/sincronizar-corpus.py",
+    "verificar": "node scripts/tamv.mjs verificar",
+    "capacidades": "node scripts/tamv.mjs capacidades"
   },
   "dependencies": {
     "@base-ui/react": "^1.5.0",
