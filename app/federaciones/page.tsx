@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { EvidenciaTicks } from '@/components/evidencia'
-import { federaciones, nivelDeSubsistema, totales } from '@/lib/datos'
+import { entregas, federaciones, nivelDeSubsistema, totales } from '@/lib/datos'
 
 export const metadata: Metadata = {
   title: 'Federaciones F1–F7',
@@ -138,6 +139,28 @@ export default function FederacionesPage() {
               </li>
             ))}
           </ol>
+        </div>
+      </section>
+
+      {/* LECTURA DESDE LA ENTREGA */}
+      <section className="border-b border-linea">
+        <div className="mx-auto max-w-6xl px-5 py-10 sm:px-8">
+          <div className="flex flex-col gap-5 border border-linea bg-panel p-6 md:flex-row md:items-start md:justify-between md:gap-10">
+            <div className="max-w-3xl">
+              <p className="rotulo text-teal">
+                Lectura desde la entrega técnica v1.0 · {entregas.meta.fecha}
+              </p>
+              <p className="mt-3 text-sm leading-relaxed text-plata text-pretty">
+                {entregas.aplicaA.federaciones}
+              </p>
+            </div>
+            <Link
+              href="/entregas"
+              className="inline-flex shrink-0 items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-teal hover:text-foreground"
+            >
+              Ver la entrega <span aria-hidden="true">→</span>
+            </Link>
+          </div>
         </div>
       </section>
 

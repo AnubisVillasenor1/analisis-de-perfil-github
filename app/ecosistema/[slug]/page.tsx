@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { EtiquetaMadurez } from '@/components/evidencia'
-import { MADUREZ, ecosistema } from '@/lib/datos'
+import { MADUREZ, ecosistema, entregaDeProyecto } from '@/lib/datos'
 
 interface Props {
   params: Promise<{ slug: string }>
@@ -27,6 +27,8 @@ export default async function ProyectoPage({ params }: Props) {
   const proyecto = ecosistema.proyectos.find((p) => p.slug === slug)
 
   if (!proyecto) notFound()
+
+  const entregaReciente = entregaDeProyecto(proyecto.slug)
 
   const mismos = ecosistema.proyectos.filter(
     (p) => p.slug !== proyecto.slug && p.madurez === proyecto.madurez,
@@ -75,6 +77,26 @@ export default async function ProyectoPage({ params }: Props) {
               <p className="mt-3 whitespace-pre-line text-sm leading-relaxed text-plata">
                 {proyecto.limites}
               </p>
+            </section>
+          )}
+
+          {entregaReciente && (
+            <section
+              className="mt-10 border border-linea bg-panel p-6"
+              aria-labelledby="entrega-reciente"
+            >
+              <h2 id="entrega-reciente" className="rotulo text-teal">
+                Entrega técnica v1.0 · 26 dic 2026
+              </h2>
+              <p className="mt-3 text-sm leading-relaxed text-plata text-pretty">
+                {entregaReciente.nota}
+              </p>
+              <Link
+                href="/entregas"
+                className="mt-4 inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-teal hover:text-foreground"
+              >
+                Ver inventario y verificación <span aria-hidden="true">→</span>
+              </Link>
             </section>
           )}
 

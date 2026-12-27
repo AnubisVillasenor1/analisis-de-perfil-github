@@ -99,8 +99,69 @@ export interface Funciones {
     corte: string
     total: number
     conteo: Record<string, number>
+    nota?: string
   }
   funciones: Funcion[]
+}
+
+export interface HechoVerificado {
+  hecho: string
+  resultado: string
+}
+
+export interface PaqueteEntrega {
+  id: string
+  titulo: string
+  nombreArchivo: string
+  url: string
+  zip: string
+  sha256: string
+  bytes: number
+  archivos: number
+  archivosFuente?: number
+  version: string
+  lenguaje: string
+  resumen: string
+  contenido: string[]
+  declaradoValidado: string[]
+  declaradoNoComprobado: string[]
+  verificadoHub: HechoVerificado[]
+  noVerificado: string[]
+  avisos: string[]
+  nivel: 0 | 1 | 2 | 3
+  nivelNota: string
+  aplicaA: string[]
+}
+
+export interface EntregaProyecto {
+  slug: string
+  nota: string
+}
+
+export interface Entregas {
+  meta: {
+    titulo: string
+    entrega: string
+    fecha: string
+    corte: string
+    regla: string
+    dictamen: string
+    avisoSeguridad: string
+    nota: string
+  }
+  verificacion: {
+    fecha: string
+    entorno: string
+    metodo: string
+    nota: string
+  }
+  paquetes: PaqueteEntrega[]
+  pendientes: string[]
+  aplicaA: {
+    proyectos: EntregaProyecto[]
+    federaciones: string
+    isabella: string
+  }
 }
 
 export interface Repo {

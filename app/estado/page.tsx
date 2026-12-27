@@ -1,14 +1,14 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Barras } from '@/components/barras'
+import { EvidenciaTicks } from '@/components/evidencia'
 import { FuncionesTabla } from '@/components/funciones-tabla'
-import { ESTADO_FUNCION_CORTO, federaciones, funciones, totales } from '@/lib/datos'
+import { ESTADO_FUNCION_CORTO, entregas, federaciones, funciones, totales } from '@/lib/datos'
 import { RUBRICA } from '@/lib/unificacion'
 
 export const metadata: Metadata = {
   title: 'Estado y evidencia',
-  description:
-    'El registro versionado de funciones del hub TAMV: 57 funciones, 43 construidas, 8 comprobadas en servidor local, la rúbrica operativa de 54/100 y las brechas declaradas.',
+  description: `El registro versionado de funciones del hub TAMV: ${totales.funciones} funciones, ${totales.funcionesConstruidas} construidas, ${totales.funcionesLocales} comprobadas en servidor local, la rúbrica operativa de 54/100, las brechas declaradas y ${entregas.paquetes.length} entregas técnicas verificadas en local.`,
 }
 
 const ORDEN = [
@@ -45,6 +45,9 @@ const PARCIALES = [
   'MSR-F: anclaje HWM monotónico y rechazo N5',
   'Estado federativo persistido y consulta autenticada F1–F7',
   'BookPI: adaptador PostgreSQL append-only con runtime pendiente',
+  'Entrega v1.0: evaluación estática CROWN informativa, sin enforcement sobre mutaciones',
+  'Entrega v1.0: MD-X4 como catálogo de rutas y LATIDO-G como contadores SQLite',
+  'Entrega v1.0: empaquetado con Dockerfile, CI y scripts (Docker no ejecutado)',
 ]
 
 const COMANDOS = [
@@ -86,7 +89,8 @@ export default function EstadoPage() {
           </p>
           <p className="mt-4 max-w-3xl font-mono text-[11px] leading-relaxed text-muted-foreground">
             El conteo no está ponderado por tamaño ni importancia y no mide por sí solo el estado de
-            producción. Fuente: bloque functional-status del README del hub.
+            producción. Fuente: bloque functional-status del README del hub más {entregas.paquetes.length}{' '}
+            entregas técnicas del {entregas.meta.fecha}, verificadas por separado en local.
           </p>
         </div>
       </section>
@@ -183,7 +187,7 @@ export default function EstadoPage() {
 
           <div className="mt-10 rejilla lg:grid-cols-2">
             <div className="bg-background p-7">
-              <h3 className="rotulo text-alerta">No implementadas · 7</h3>
+              <h3 className="rotulo text-alerta">No implementadas · {NO_IMPLEMENTADAS.length}</h3>
               <ul className="mt-4 grid gap-2">
                 {NO_IMPLEMENTADAS.map((x) => (
                   <li key={x} className="flex gap-3 border-b border-linea pb-2 text-sm text-plata last:border-b-0">
@@ -194,7 +198,7 @@ export default function EstadoPage() {
               </ul>
             </div>
             <div className="bg-background p-7">
-              <h3 className="rotulo text-oro">Parciales · 7</h3>
+              <h3 className="rotulo text-oro">Parciales · {PARCIALES.length}</h3>
               <ul className="mt-4 grid gap-2">
                 {PARCIALES.map((x) => (
                   <li key={x} className="flex gap-3 border-b border-linea pb-2 text-sm text-plata last:border-b-0">
@@ -220,6 +224,89 @@ export default function EstadoPage() {
               Ver detalle <span aria-hidden="true">→</span>
             </Link>
           </div>
+        </div>
+      </section>
+
+      {/* ENTREGAS */}
+      <section className="border-b border-linea">
+        <div className="mx-auto max-w-6xl px-5 py-16 sm:px-8">
+          <div className="flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
+            <div>
+              <p className="rotulo">Evidencia nueva · entrega {entregas.meta.fecha}</p>
+              <h2 className="mt-3 max-w-2xl text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
+                {entregas.meta.entrega}
+              </h2>
+            </div>
+            <Link
+              href="/entregas"
+              className="inline-flex shrink-0 items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-teal hover:text-foreground"
+            >
+              Inventario y SHA-256 <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+
+          <blockquote className="mt-8 max-w-3xl border-l-2 border-teal pl-6">
+            <p className="text-lg leading-relaxed text-plata text-pretty">
+              «{entregas.meta.dictamen}»
+            </p>
+            <footer className="mt-3 font-mono text-[11px] uppercase tracking-[0.14em] text-muted-foreground">
+              Dictamen de la entrega · {entregas.meta.fecha}
+            </footer>
+          </blockquote>
+
+          <div className="mt-8 grid gap-4 lg:grid-cols-2">
+            {entregas.paquetes.map((p) => (
+              <div key={p.id} className="flex flex-col border border-linea bg-background p-6">
+                <div className="flex flex-wrap items-center justify-between gap-3">
+                  <h3 className="text-lg font-semibold tracking-tight text-balance">{p.titulo}</h3>
+                  <EvidenciaTicks nivel={p.nivel} etiqueta />
+                </div>
+                <p className="mt-3 flex-1 text-sm leading-relaxed text-plata text-pretty">{p.resumen}</p>
+                <dl className="mt-4 grid gap-1.5 border-t border-linea pt-4 font-mono text-[11px] leading-relaxed text-muted-foreground">
+                  <div className="flex gap-3">
+                    <dt className="w-20 shrink-0">SHA-256</dt>
+                    <dd className="break-all text-plata">{p.sha256}</dd>
+                  </div>
+                  <div className="flex gap-3">
+                    <dt className="w-20 shrink-0">Reproducido</dt>
+                    <dd className="text-plata">{p.verificadoHub.length} hechos comprobados en local</dd>
+                  </div>
+                  <div className="flex gap-3">
+                    <dt className="w-20 shrink-0">Sin comprobar</dt>
+                    <dd className="text-plata">{p.noVerificado.length} frentes declarados</dd>
+                  </div>
+                </dl>
+                <Link
+                  href={`/entregas#${p.id}`}
+                  className="mt-4 inline-flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.14em] text-teal hover:text-foreground"
+                >
+                  Ver detalle <span aria-hidden="true">→</span>
+                </Link>
+              </div>
+            ))}
+          </div>
+
+          <div className="mt-6 flex flex-col gap-3 border border-alerta/40 bg-alerta/5 p-5 sm:flex-row sm:items-center sm:justify-between">
+            <p className="max-w-3xl text-sm leading-relaxed text-plata">
+              <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-alerta">
+                Aviso ·{' '}
+              </span>
+              {entregas.meta.avisoSeguridad}
+            </p>
+            <Link
+              href="/entregas"
+              className="inline-flex shrink-0 items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-teal hover:text-foreground"
+            >
+              Leer la entrega <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+
+          <p className="mt-4 max-w-4xl font-mono text-[11px] leading-relaxed text-muted-foreground">
+            {entregas.pendientes.length} pendientes declarados por la propia entrega: Isabella AI Genesis,
+            heptafederación y sus siete dominios, runtimes multimodales duales, Hyper Core Turbo, HAAL,
+            MD-X4 federado, CROWN obligatoria, autenticación multiusuario, RAG híbrido, Supabase,
+            LATIDO-G con observabilidad, BookPI con preservación externa, frontend y XR.
+          </p>
         </div>
       </section>
 

@@ -24,6 +24,11 @@ const ACTA = [
     nota: `0 completos · ${totales.subsistemasParciales} parciales · ${totales.subsistemasEspecificados} especificados`,
   },
   {
+    clave: 'Entregas técnicas',
+    valor: String(entregas.paquetes.length),
+    nota: `paquetes Python del ${entregas.meta.fecha} · verificados en local, ninguno en producción`,
+  },
+  {
     clave: 'Federaciones',
     valor: '7',
     nota: 'F1–F7 · dos lecturas reconciliadas',

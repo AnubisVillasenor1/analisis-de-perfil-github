@@ -37,7 +37,8 @@ no se inventan esquemas, código interno ni despliegues.
 | --- | --- | --- |
 | `data/ecosistema.json` | `desarrollo-tamv-online-network/data/seed/hub-content.json` (27 proyectos y 6 temas) | 2026-11-23 |
 | `data/federaciones.json` | `docs/isabella/heptafederacion.md` + `lib/trki/contract.ts` | 2026-12-22 |
-| `data/funciones.json` | Bloque `functional-status` del README del hub | 2026-12-24 |
+| `data/funciones.json` | Bloque `functional-status` del README del hub (57 filas) + 9 filas de la entrega técnica v1.0 | 2026-12-26 |
+| `data/entregas.json` | Entrega «TAMV ONLINE NETWORK — Entrega de código, APIs, skills, tools e infraestructura»: 2 ZIP con URL, SHA-256 y verificación reproducida | 2026-12-26 |
 | `data/perfil.json` | API pública de GitHub del usuario `OsoPanda1` | 2026-12-26 |
 | `data/anubis.json` | API pública de GitHub del usuario `AnubisVillasenor1` | 2026-12-26 |
 | `data/inventario.json` | Inventario literal, especificación funcional y plan de unificación proporcionados por el titular | 2026-12-26 |
