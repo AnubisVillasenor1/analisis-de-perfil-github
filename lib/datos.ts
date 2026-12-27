@@ -6,7 +6,7 @@ import perfilJson from '@/data/perfil.json'
 import inventarioJson from '@/data/inventario.json'
 import anubisJson from '@/data/anubis.json'
 import localJson from '@/data/local.json'
-import type { Ecosistema, Federaciones, Funciones, Inventario, LocalCorpus, Madurez, Perfil, PerfilAnubis } from './tipos'
+import type { Ecosistema, Entregas, Federaciones, Funciones, Inventario, LocalCorpus, Madurez, Perfil, PerfilAnubis } from './tipos'
 
 export const ecosistema = ecosistemaJson as Ecosistema
 export const entregas = entregasJson as Entregas
