@@ -112,3 +112,24 @@ pnpm dev
 - El corpus local original no se modifica; el hub trabaja sobre copias verificadas en `lib/corpus-adaptado/`.
 - `next.config.mjs` añade cabeceras de seguridad y una CSP en modo report-only.
 - Este hub cita el estado declarado en origen; no certifica despliegue ni revisión independiente.
+
+
+## Isabella Native ML / TPG — integración de gobernanza
+
+La especificación de integración y el esquema de manifiestos TPG se encuentran en:
+
+- `docs/architecture/TAMV-Isabella-NativeML-Master-v1.0.md` — arquitectura, contrato ML, F1–F7, consentimiento, MLOps, BookPI, criptografía y gates de release.
+- `schemas/tpg-dataset-manifest.schema.json` — contrato JSON Schema 2020-12 para procedencia de datasets.
+- `lib/corpus-adaptado/python/latam_aegis/native_ml_governance.py` — compuertas fail-closed, comprobación local de evidencia de consentimiento y cadena local SHA3-512.
+- `lib/corpus-adaptado/python/tests/test_native_ml_governance.py` — pruebas con la biblioteca estándar de Python.
+- `.github/workflows/native-ml-governance.yml` — CI dedicado a esas pruebas.
+
+Estas utilidades complementan `lib/corpus-adaptado/ts/governed-ml.ts`, `lib/tamv/consentimiento.ts`, `lib/tamv/gobernanza.ts`, `lib/tamv/bookpi.ts` y `lib/nucleo/isabella.mjs`; no duplican ni reemplazan sus registros y contratos.
+
+**Límites:** el esquema valida estructura, no consentimiento real ni firmas. La cadena SHA3-512 nueva es un verificador local en memoria, no un ledger durable o distribuido. La autorización Python no consulta automáticamente el registro de identidad, políticas o consentimiento. No declarar producción sin CI aprobada, persistencia durable, integración autoritativa, claves verificadas y despliegue comprobado.
+
+Pruebas Python locales:
+
+```bash
+PYTHONPATH=lib/corpus-adaptado/python python -m unittest discover -s lib/corpus-adaptado/python/tests -p "test_*.py" -v
+```
