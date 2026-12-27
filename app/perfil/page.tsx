@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import { Barras } from '@/components/barras'
+import { AnalizadorPerfilGithub } from '@/components/analizador-perfil-github'
 import { ReposExplorador } from '@/components/repos-explorador'
 import { anubis, perfil, inventario } from '@/lib/datos'
 
@@ -79,6 +80,8 @@ export default function PerfilPage() {
           </div>
         </div>
       </section>
+
+      <AnalizadorPerfilGithub />
 
       {/* DOS PERFILES */}
       <section className="border-b border-linea">

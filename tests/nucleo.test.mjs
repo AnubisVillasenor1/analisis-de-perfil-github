@@ -203,8 +203,16 @@ test('CLI reales hf/gh: ejecución allow-listada y rechazo de operaciones fuera 
     const r = adaptadorGH('version')
     assert.equal(r.ok, true)
     assert.match(r.stdout, /gh version/)
-    const usuario = adaptadorGH('usuario')
-    assert.equal(usuario.ok, true)
-    assert.match(usuario.stdout.trim(), /AnubisVillasenor1/)
+
+    // GitHub-hosted runners may provide gh without an authenticated user session.
+    // Validate identity only when the runner explicitly has a working auth context.
+    const auth = adaptadorGH('auth')
+    if (auth.ok) {
+      const usuario = adaptadorGH('usuario')
+      assert.equal(usuario.ok, true)
+      assert.match(usuario.stdout.trim(), /AnubisVillasenor1/)
+    } else {
+      assert.match(`${auth.stderr || ''} ${auth.error || ''}`, /not logged in|authenticate|token|login|no authentication/i)
+    }
   }
 })
